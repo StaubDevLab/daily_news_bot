@@ -1,0 +1,456 @@
+
+    <!DOCTYPE html>
+    <html lang="fr">
+    <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Votre Brief Matinal - 29/11/2026</title>
+      <style>
+        /* Reset & Base */
+        body { 
+          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+          line-height: 1.6; 
+          color: #374151; 
+          margin: 0; 
+          padding: 0; 
+          background-color: #f3f4f6; 
+        }
+        .wrapper { padding: 40px 20px; }
+        .container { 
+          max-width: 640px; 
+          margin: 0 auto; 
+          background-color: #ffffff; 
+          border-radius: 24px; 
+          overflow: hidden;
+          box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Header */
+        .header { 
+          padding: 50px 30px; 
+          text-align: center; 
+          background: linear-gradient(135deg, #4f46e5 0%, #3b82f6 100%); 
+          color: white; 
+        }
+        .header h1 { 
+          margin: 0; 
+          font-size: 32px; 
+          font-weight: 800;
+          letter-spacing: -1px; 
+        }
+        .header .date { 
+          margin: 10px 0 0; 
+          opacity: 0.9; 
+          font-size: 16px; 
+          font-weight: 500;
+          text-transform: capitalize; 
+        }
+        .weather-badge { 
+          margin-top: 25px; 
+          background: rgba(255,255,255,0.2); 
+          padding: 10px 20px; 
+          border-radius: 9999px; 
+          display: inline-block; 
+          font-weight: 600; 
+          font-size: 14px; 
+          border: 1px solid rgba(255,255,255,0.3); 
+        }
+        
+        /* Highlight Cards (Coach & Summary) */
+        .highlights {
+          padding: 30px 30px 10px;
+          background-color: #fafbfc;
+          border-bottom: 1px solid #f3f4f6;
+        }
+        .card { 
+          border-radius: 16px; 
+          padding: 24px; 
+          margin-bottom: 20px; 
+        }
+        .card-summary { 
+          background: linear-gradient(to right bottom, #f0fdf4, #dcfce7); 
+          border: 1px solid #bbf7d0; 
+          color: #166534;
+        }
+        .card-summary h2 { color: #15803d; }
+        
+        .card-coach { 
+          background: linear-gradient(to right bottom, #fffbeb, #fef3c7); 
+          border: 1px solid #fde68a; 
+          color: #92400e;
+        }
+        .card-coach h2 { color: #b45309; }
+        
+        .card h2 { 
+          margin: 0 0 10px 0; 
+          font-size: 15px; 
+          text-transform: uppercase; 
+          letter-spacing: 1.5px; 
+        }
+        .card p { 
+          margin: 0; 
+          font-size: 16px; 
+          line-height: 1.6;
+        }
+        .card-coach p { font-style: italic; font-weight: 500; }
+
+        /* Categories & Articles */
+        .news-section { padding: 20px 0 30px; }
+        .category-title { 
+          font-size: 22px; 
+          font-weight: 800; 
+          color: #111827; 
+          padding: 0 30px;
+          margin: 30px 0 20px; 
+        }
+        .article-card { 
+          margin: 0 30px 25px;
+          border-radius: 16px;
+          border: 1px solid #e5e7eb;
+          background: #ffffff;
+          overflow: hidden;
+          box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+        }
+        .article-img { 
+          width: 100%; 
+          height: 220px; 
+          object-fit: cover; 
+          background-color: #f3f4f6; 
+          display: block;
+        }
+        .article-content { 
+          padding: 24px; 
+        }
+        .article-title { 
+          font-size: 20px; 
+          font-weight: 700; 
+          margin: 0 0 12px 0; 
+          color: #111827; 
+          line-height: 1.3; 
+        }
+        .article-title a {
+          color: inherit;
+          text-decoration: none;
+        }
+        .article-summary { 
+          color: #4b5563; 
+          font-size: 16px; 
+          margin-bottom: 20px; 
+          line-height: 1.6;
+        }
+        .read-more { 
+          display: inline-block;
+          background-color: #eff6ff;
+          color: #2563eb; 
+          font-weight: 600; 
+          font-size: 14px; 
+          text-decoration: none; 
+          padding: 10px 20px;
+          border-radius: 8px;
+        }
+        
+        /* Footer */
+        .footer { 
+          padding: 40px 30px; 
+          text-align: center; 
+          font-size: 13px; 
+          color: #9ca3af; 
+          background-color: #f9fafb; 
+          border-top: 1px solid #f3f4f6; 
+        }
+        .footer p { margin: 5px 0; }
+        .footer b { color: #6b7280; }
+        
+        /* Web specific for the archive page */
+        .archives-link { margin-top: 15px; color: #6366f1; font-weight: bold; text-decoration: none; display: inline-block; }
+        .archives-link:hover { text-decoration: underline; }
+      </style>
+    </head>
+    <body>
+      <div class="wrapper">
+        <div class="container">
+          <div style="text-align: center; margin-bottom: 15px;">
+            <a href="https://staubdevlab.github.io/daily_news_bot/" style="color: #6b7280; font-size: 13px; text-decoration: underline;">Visionner le contenu sur une page web</a>
+          </div>
+          <div class="header">
+            <h1>🗞️ Votre Brief Matinal</h1>
+            <p class="date">dimanche 29 novembre • Saint Saturnin</p>
+            <div class="weather-badge">
+              🌧️ Pluie (6.3°C / 10.7°C) &nbsp;|&nbsp; ☀️ UV: 1.2 &nbsp;|&nbsp; 💧 100%
+            </div>
+          </div>
+
+          <div class="highlights">
+            <div class="card card-summary">
+              <h2>☕ L'essentiel du jour</h2>
+              <p>L'actualité mondiale et nationale est marquée par des enjeux complexes : le Mali fait face à un blocus djihadiste tandis que la RDC connaît des turbulences politiques, et la France s'implique dans des appels à des élections en Palestine. Sur le front intérieur, des récits de vie bouleversés par des travaux urbains côtoient les débats politiques houleux et la richesse d'événements culturels. 
+Dans le monde de la tech, les innovations continuent de fasciner, des imprimantes 3D aux critiques de séries futuristes, tout en révélant les défis éthiques comme le retrait des musiques générées par IA et les batailles pour la cybersécurité des entreprises. Le sport n'est pas en reste, avec l'exploit de Wembanyama en NBA, mais aussi les ombres du dopage qui planent sur l'athlétisme mondial et français, et les débats sur l'équité des Jeux Olympiques, dressant le portrait d'un monde en constante évolution.</p>
+            </div>
+            
+            <div class="card card-coach">
+              <h2>🏃‍♂️ Le Conseil du Coach</h2>
+              <p>"Chers athlètes, une journée pluvieuse s'annonce (🌧️) avec des températures fraîches (6.3°C à 10.7°C). Mais un vrai champion ne recule jamais ! Équipez-vous chaudement et d'un bon imperméable. L'indice UV est faible (1.2), donc pas de souci pour la peau. Le moment idéal pour votre course ? Visez le milieu de journée, entre 12h00 et 14h00, pour profiter des températures les plus douces. Transformez cette météo en une opportunité de renforcer votre mental. Sortez, respirez et faites de cette session un succès !"</p>
+            </div>
+          </div>
+
+          <div class="news-section">
+            
+              <div class="category-title">🌍 Monde</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://s.france24.com/media/display/f47b2456-eb18-11f1-b740-174dac1c1bf0/w:1024/p:16x9/FR-20261127-214328-214642-CS.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.france24.com/fr/vid%C3%A9o/20261128-mali-les-djihadistes-imposent-un-blocus-%C3%A0-tonka" target="_blank">Blocus djihadiste au Mali</a>
+                    </h3>
+                    <p class="article-summary">Les djihadistes intensifient la pression en imposant un blocus crucial à Tonka, exacerbant les tensions régionales.</p>
+                    <a href="https://www.france24.com/fr/vid%C3%A9o/20261128-mali-les-djihadistes-imposent-un-blocus-%C3%A0-tonka" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://s.france24.com/media/display/53caeedc-eb19-11f1-af04-81bc2b1dcd65/w:1024/p:16x9/FR-20261127-214650-214911-CS.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.france24.com/fr/vid%C3%A9o/20261128-rdc-des-cadres-de-l-unc-d%C3%A9savouent-leur-pr%C3%A9sident" target="_blank">RDC : Crise politique à l'UNC</a>
+                    </h3>
+                    <p class="article-summary">Des cadres de l'UNC se désolidarisent publiquement de leur président, révélant de profondes divisions internes en RDC.</p>
+                    <a href="https://www.france24.com/fr/vid%C3%A9o/20261128-rdc-des-cadres-de-l-unc-d%C3%A9savouent-leur-pr%C3%A9sident" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://cdn-s-www.vosgesmatin.fr/images/9DB2B4B5-7E44-4188-8AA8-A14ED3120AFE/NW_listB/avez-vous-deja-commence-vos-achats-de-noel-1795884528.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.vosgesmatin.fr/economie/2026/11/28/avez-vous-deja-commence-vos-achats-de-noel" target="_blank">Achats de Noël : Êtes-vous prêts ?</a>
+                    </h3>
+                    <p class="article-summary">La saison des fêtes approche, et la question des achats de Noël anticipés se pose, notamment dans les Vosges.</p>
+                    <a href="https://www.vosgesmatin.fr/economie/2026/11/28/avez-vous-deja-commence-vos-achats-de-noel" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">🇫🇷 France</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://img.lemde.fr/2026/11/28/452/0/5617/2808/644/322/60/0/2fe53bb_upload-1-snoyx2gz5wgi-2026-06-03t181825z-778153767-rc26mlaem0z0-rtrmadp-3-palestinians-politics.JPG" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.lemonde.fr/international/article/2026/11/28/palestine-huit-pays-dont-la-france-et-le-royaume-uni-appellent-a-l-organisation-d-elections-presidentielle-et-legislatives-au-premier-trimestre-2027_6816138_3210.html" target="_blank">Palestine : Appel à des élections en 2027</a>
+                    </h3>
+                    <p class="article-summary">La France et sept autres nations exhortent à l'organisation d'élections en Palestine début 2027 pour stabiliser la région.</p>
+                    <a href="https://www.lemonde.fr/international/article/2026/11/28/palestine-huit-pays-dont-la-france-et-le-royaume-uni-appellent-a-l-organisation-d-elections-presidentielle-et-legislatives-au-premier-trimestre-2027_6816138_3210.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://static.actu.fr/uploads/2026/11/image-chatgpt-28-nov-2026-08-45-37-1024x557.png" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://actu.fr/ile-de-france/neuilly-plaisance_93049/il-passait-une-retraite-paisible-dans-sa-maison-de-seine-saint-denis-mais-des-travaux-dans-sa-rue-ont-tout-bouleverse_65113082.html" target="_blank">Retraite perturbée par les travaux</a>
+                    </h3>
+                    <p class="article-summary">Des travaux inattendus en Seine-Saint-Denis bouleversent la vie paisible d'un retraité, illustrant les défis urbains.</p>
+                    <a href="https://actu.fr/ile-de-france/neuilly-plaisance_93049/il-passait-une-retraite-paisible-dans-sa-maison-de-seine-saint-denis-mais-des-travaux-dans-sa-rue-ont-tout-bouleverse_65113082.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://images.lanouvellerepublique.fr/image/upload/v1795882431/6b0b17af0aaf46af428b462e" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.lanouvellerepublique.fr/tours/les-femmes-et-le-vin-a-l-honneur-de-la-10e-edition-du-salon-du-polar-sur-loire-a-tours-1795889072" target="_blank">Salon du Polar : Femmes et Vin à l'honneur</a>
+                    </h3>
+                    <p class="article-summary">Le salon du polar de Tours célèbre sa 10e édition en mettant en lumière les femmes et le monde du vin.</p>
+                    <a href="https://www.lanouvellerepublique.fr/tours/les-femmes-et-le-vin-a-l-honneur-de-la-10e-edition-du-salon-du-polar-sur-loire-a-tours-1795889072" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">📱 Tech</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://cdn.lesnumeriques.com/optim/test/26/267766/c99d0f39-blade-runner-2099__800_800__107-85-1120-1098.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.lesnumeriques.com/cine-svod/la-critique-du-serie-blade-runner-2099-a-rejoint-nouvelle-critique-a-rejoint-notre-catalogue-n268867.html" target="_blank">Blade Runner 2099 : La critique est là</a>
+                    </h3>
+                    <p class="article-summary">La très attendue série Blade Runner 2099 rejoint le catalogue, une critique est désormais disponible.</p>
+                    <a href="https://www.lesnumeriques.com/cine-svod/la-critique-du-serie-blade-runner-2099-a-rejoint-nouvelle-critique-a-rejoint-notre-catalogue-n268867.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2024/09/frandroid-p1022435.jpg?resize=1600,900&key=7ae0fba1" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.frandroid.com/guide-dachat/2385364_quelle-imprimante-3d-choisir-pour-debuter-notre-selection" target="_blank">Choisir son imprimante 3D en 2026</a>
+                    </h3>
+                    <p class="article-summary">Un guide essentiel pour les débutants souhaitant acquérir une imprimante 3D, avec une sélection actualisée.</p>
+                    <a href="https://www.frandroid.com/guide-dachat/2385364_quelle-imprimante-3d-choisir-pour-debuter-notre-selection" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://sf2.autojournal.fr/wp-content/uploads/autojournal/2026/11/ford-ranger-1.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.autojournal.fr/actu/insolites-actu/ford-ranger-electrique-1997-pick-up-branche-432753.html" target="_blank">Le Ford Ranger électrique de 1997</a>
+                    </h3>
+                    <p class="article-summary">Un vieux Ford Ranger rappelle que les pick-ups électriques existaient bien avant l'engouement actuel pour les VE.</p>
+                    <a href="https://www.autojournal.fr/actu/insolites-actu/ford-ranger-electrique-1997-pick-up-branche-432753.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">📈 Business</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://cdn-s-www.dna.fr/images/5AD23018-F515-4628-B94B-28ADA0789585/NW_listB/notre-maison-va-finir-par-tomber-en-ruine-des-habitants-du-polygone-desesperes-par-les-malfacons-1795875055.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.dna.fr/economie/2026/11/28/notre-maison-va-finir-par-tomber-en-ruine-des-habitants-du-polygone-desesperes-par-les-malfacons" target="_blank">Malfaçons à Strasbourg : Maisons en péril</a>
+                    </h3>
+                    <p class="article-summary">Des habitants de Strasbourg expriment leur désespoir face à des malfaçons menaçant leurs maisons.</p>
+                    <a href="https://www.dna.fr/economie/2026/11/28/notre-maison-va-finir-par-tomber-en-ruine-des-habitants-du-polygone-desesperes-par-les-malfacons" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://focus.huffingtonpost.fr/2026/11/28/0/0/5184/2916/0/0/60/0/388e354_upload-1-kewieou57ki6-afp-20261111-hl-bohier-3378033-v1-highres-francepoliticseuronavalrnvillepinte.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.huffingtonpost.fr/politique/article/antisemitisme-lisnard-affaires-la-semaine-compliquee-de-marine-le-pen_366369.html" target="_blank">Marine Le Pen : Semaine mouvementée</a>
+                    </h3>
+                    <p class="article-summary">Marine Le Pen fait face à une semaine complexe, marquée par des accusations d'antisémitisme et diverses affaires politiques.</p>
+                    <a href="https://www.huffingtonpost.fr/politique/article/antisemitisme-lisnard-affaires-la-semaine-compliquee-de-marine-le-pen_366369.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://www.journaldugeek.com/app/uploads/2025/07/hacker-pirate-internet-1280x853.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.journaldugeek.com/2026/11/28/cyberattaques-a-repetition-ce-que-les-deputes-volent-imposer-a-plus-de-18-000-entreprises-et-organismes-publics/" target="_blank">Cyberattaques : Nouvelle législation</a>
+                    </h3>
+                    <p class="article-summary">Des propositions parlementaires visent à renforcer la cybersécurité de 18 000 entreprises face aux cyberattaques croissantes.</p>
+                    <a href="https://www.journaldugeek.com/2026/11/28/cyberattaques-a-repetition-ce-que-les-deputes-volent-imposer-a-plus-de-18-000-entreprises-et-organismes-publics/" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">📍 Local (Bordeaux)</div>
+              
+              
+                <div class="article-card">
+                  
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.sudouest.fr/gironde/bordeaux/manifestation-a-bordeaux-de-nouvelles-echauffourees-a-la-dispersion-du-cortege-au-moins-11-interpellations-31709910.php" target="_blank">Bordeaux : Échauffourées en manifestation</a>
+                    </h3>
+                    <p class="article-summary">Une manifestation à Bordeaux a été marquée par de nouvelles échauffourées et au moins 11 interpellations.</p>
+                    <a href="https://www.sudouest.fr/gironde/bordeaux/manifestation-a-bordeaux-de-nouvelles-echauffourees-a-la-dispersion-du-cortege-au-moins-11-interpellations-31709910.php" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.sudouest.fr/gironde/bordeaux/bordeaux-itineraire-reduit-et-cortege-moins-fourni-pour-ce-nouveau-samedi-de-manifestation-et-toujours-des-heurts-31709107.php" target="_blank">Bordeaux : Cortège réduit, heurts persistants</a>
+                    </h3>
+                    <p class="article-summary">Malgré un itinéraire raccourci et un cortège moins dense, les manifestations bordelaises ont de nouveau connu des heurts.</p>
+                    <a href="https://www.sudouest.fr/gironde/bordeaux/bordeaux-itineraire-reduit-et-cortege-moins-fourni-pour-ce-nouveau-samedi-de-manifestation-et-toujours-des-heurts-31709107.php" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.sudouest.fr/redaction/ephemeride/jacques-chirac-ancien-president-de-la-republique-proche-des-francais-etait-ne-le-29-novembre-1932-31667999.php" target="_blank">Anniversaire de Jacques Chirac</a>
+                    </h3>
+                    <p class="article-summary">Hommage à Jacques Chirac, l'ancien président né un 29 novembre, salué pour sa proximité avec les Français.</p>
+                    <a href="https://www.sudouest.fr/redaction/ephemeride/jacques-chirac-ancien-president-de-la-republique-proche-des-francais-etait-ne-le-29-novembre-1932-31667999.php" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">🎮 Tech & Innovation</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://www.journaldugeek.com/app/uploads/2026/06/tidal-1280x853.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.journaldugeek.com/2026/11/28/tidal-va-virer-des-millions-de-morceaux-generes-par-ia/" target="_blank">Tidal : L'IA musicale bannie</a>
+                    </h3>
+                    <p class="article-summary">La plateforme Tidal purge des millions de titres générés par intelligence artificielle, redéfinissant le catalogue musical.</p>
+                    <a href="https://www.journaldugeek.com/2026/11/28/tidal-va-virer-des-millions-de-morceaux-generes-par-ia/" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://www.journaldugeek.com/app/uploads/2025/05/mozilla-firefox-app-smartphone-1280x853.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.journaldugeek.com/2026/11/28/sur-iphone-firefox-et-chrome-veulent-changer-de-moteur-mais-apple-leur-complique-la-vie/" target="_blank">Guerre des moteurs sur iPhone</a>
+                    </h3>
+                    <p class="article-summary">Firefox et Chrome se heurtent à Apple pour implanter leurs propres moteurs de navigation sur les iPhones.</p>
+                    <a href="https://www.journaldugeek.com/2026/11/28/sur-iphone-firefox-et-chrome-veulent-changer-de-moteur-mais-apple-leur-complique-la-vie/" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">🏆 Sport</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/P6DpYlxygfkv-pj4-RMAGejiHg4=/0x5:768x437/800x0/images/Le-basketteur-francais-Victor-Wembanyama-lors-d-un-match-de-NBA-des-San-Antonio-Spurs-contre-les-Chicago-Bulls-le-11-novembre-2026-2383987.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://rmcsport.bfmtv.com/basket/nba/le-choc-de-la-nuit-en-nba-les-spurs-de-wembanyama-font-tomber-les-lakers-de-doncic_AV-202611280191.html" target="_blank">Wembanyama domine les Lakers</a>
+                    </h3>
+                    <p class="article-summary">Les Spurs de Wembanyama créent la surprise en s'imposant face aux Lakers de Doncic dans un match palpitant.</p>
+                    <a href="https://rmcsport.bfmtv.com/basket/nba/le-choc-de-la-nuit-en-nba-les-spurs-de-wembanyama-font-tomber-les-lakers-de-doncic_AV-202611280191.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/k__suOoIzOE8GqSnKRRd7X9cS54=/0x106:2048x1258/800x0/images/Peres-Jepchirchir-en-septembre-2025-2386703.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://rmcsport.bfmtv.com/athletisme/la-kenyane-peres-jepchirchir-championne-du-monde-du-marathon-suspendue-trois-ans-pour-dopage_AN-202611190376.html" target="_blank">Dopage : Championne du monde suspendue</a>
+                    </h3>
+                    <p class="article-summary">La marathonienne kényane Peres Jepchirchir écope de trois ans de suspension pour dopage, secouant l'athlétisme.</p>
+                    <a href="https://rmcsport.bfmtv.com/athletisme/la-kenyane-peres-jepchirchir-championne-du-monde-du-marathon-suspendue-trois-ans-pour-dopage_AN-202611190376.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/MTMWJ9muD77Y1PT0r5q73umvV4M=/0x0:1920x1080/800x0/images/Marina-Ferrari-ministre-des-Sports-de-la-Jeunesse-et-de-la-Vie-associative-2292168.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://rmcsport.bfmtv.com/jeux-olympiques/tests-de-feminite-aux-jo-2028-marina-ferrari-souhaite-un-front-commun-contre-le-cio_AV-202611200834.html" target="_blank">JO 2028 : Contre les tests de féminité</a>
+                    </h3>
+                    <p class="article-summary">La ministre Marina Ferrari appelle à un front uni contre les tests de féminité controversés proposés pour les JO de 2028.</p>
+                    <a href="https://rmcsport.bfmtv.com/jeux-olympiques/tests-de-feminite-aux-jo-2028-marina-ferrari-souhaite-un-front-commun-contre-le-cio_AV-202611200834.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+          </div>
+
+          <div class="footer">
+            <p>Généré avec l'Intelligence Artificielle (<b>Gemini 2.5 Flash</b>)</p>
+            <p>Bordeaux, France • 2026</p>
+          </div>
+        </div>
+      </div>
+    </body>
+    </html>
+  
