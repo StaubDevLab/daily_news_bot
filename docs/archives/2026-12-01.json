@@ -1,0 +1,133 @@
+{
+  "ephemeride": "Sainte Florence",
+  "global_summary": "L'actualité de ce jour est marquée par une toile complexe de tensions géopolitiques et de défis nationaux. Sur la scène internationale, Taïwan fait preuve d'une résilience optimiste face aux pressions chinoises, tandis que l'Europe s'inquiète de l'ingérence iranienne et que l'Espagne voit l'extrême droite s'approcher du pouvoir. Ces dynamiques soulignent une période de mutation et d'incertitude dans l'équilibre mondial.\n\nEn France, les débats autour de la justice et de l'éthique continuent de faire les gros titres, notamment avec l'affaire Nicolas Sarkozy, tandis que des mouvements sociaux se mobilisent pour défendre les services publics essentiels. Le monde de la technologie, lui, continue d'innover avec l'IA réinventant le commerce, mais aussi de susciter des questions fondamentales sur notre univers. Enfin, le sport nous offre des exploits inouïs, comme le duel Wembanyama-Doncic, tout en étant éclaboussé par des scandales de dopage qui rappellent l'importance de l'intégrité.",
+  "running_advice": "Aujourd'hui, Sainte Florence nous pousse vers l'excellence, et la météo est votre alliée pour une session running réussie ! Avec des températures fraîches oscillant entre 4.6°C et 8.6°C et un risque de pluie minime de 8%, l'air est vif et parfait pour oxygéner vos poumons. Le brouillard (🌫️) peut réduire la visibilité, alors équipez-vous de vêtements clairs ou réfléchissants pour rester en sécurité. L'indice UV est très faible (1.85), donc pas besoin de crème solaire. Le créneau idéal pour chausser vos baskets ? Je vous recommande une sortie en fin de matinée ou début d'après-midi, entre 10h00 et 15h00, quand la brume aura eu le temps de se dissiper et que la lumière du jour est la plus présente. C'est le moment parfait pour vous dépasser et ressentir cette énergie qui vous propulse ! Allez, on lâche rien, chaque foulée compte !",
+  "weather_string": "🌫️ Brouillard (4.6°C / 8.6°C)",
+  "weather_stats": {
+    "temp": "8.6°C",
+    "rain": "8%",
+    "uv": "1.85"
+  },
+  "categories": [
+    {
+      "label": "Monde",
+      "emoji": "🌍",
+      "articles": [
+        {
+          "title": "Taïwan: Optimisme face aux menaces chinoises",
+          "summary": "L'île démontre une résilience forte face à l'impérialisme chinois, renforçant sa position stratégique mondiale.",
+          "url": "https://www.nouvelobs.com/le-grand-desordre-mondial/20261130.OBS121473/pourquoi-taiwan-reste-optimiste-face-aux-menaces-de-l-imperialisme-chinois.html",
+          "image": "https://focus.nouvelobs.com/2026/11/30/0/0/6000/4000/0/0/60/0/873d0fb_upload-1-5jzjzbjlxggh-afp-20261018-aa-18102026-2999806-v1-highres-ralliesfortaipeimayoralcandidatepum.jpg"
+        },
+        {
+          "title": "Iran: Gardiens de la Révolution déguisés en diplomates",
+          "summary": "Des agents iraniens opèrent sous couverture diplomatique en Europe, suscitant l'inquiétude des renseignements.",
+          "url": "https://www.lepoint.fr/monde/iran-ces-gardians-de-la-revolution-deguises-en-diplomates-en-europe-Q6CXLEUOINBTTGEA3T7OOBLE4A/",
+          "image": "https://www.lepoint.fr/resizer/v2/X7GFC3CSQVJFZFPPWWMMGJCWOE.jpg?auth=bdbd966c382455012e051c761e550f2bc1ec111ffcb88fe46f58cbabb8887d35&smart=true&width=1200&height=900"
+        },
+        {
+          "title": "Espagne: L'extrême droite Vox aux portes du pouvoir",
+          "summary": "Le parti Vox impose son idéologie et menace de bouleverser le paysage politique espagnol et européen.",
+          "url": "https://www.france24.com/fr/europe/20261130-espagne-vox-impose-ligne-id%C3%A9ologique-extr%C3%AAme-droite-portes-pouvoir",
+          "image": "https://s.france24.com/media/display/cd832284-ecd7-11f1-97fd-7f8fe5b7a3f8/w:1024/p:16x9/2026-11-29T233820Z-596870946-RC2TXOAXA55S-RTRMADP-3-SPAIN-ELECTION.jpg"
+        }
+      ]
+    },
+    {
+      "label": "France",
+      "emoji": "🇫🇷",
+      "articles": [
+        {
+          "title": "Sarkozy: Condamnation morale, clémence pénale",
+          "summary": "L'ex-Président reçoit une sanction pénale réduite mais un jugement moral implacable, selon Le Figaro.",
+          "url": "https://www.lefigaro.fr/actualite-france/nicolas-sarkozy-une-condamnation-moins-severe-sur-le-plan-penal-mais-intraitable-sur-le-plan-moral-20261130",
+          "image": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/11/30/1ca9d439868ceeaf4acb930d7bfc266e08ca3e4d35f06d79d5c978dbac4d9e03.jpg"
+        },
+        {
+          "title": "Morbihan: Mobilisation contre fermeture d'unité psychiatrique",
+          "summary": "Une forte mobilisation locale dénonce la fermeture de l'unité de psychiatrie de Pontivy, craignant plus de détresse.",
+          "url": "https://actu.fr/bretagne/pontivy_56178/morbihan-moins-de-soins-plus-de-detresse-la-mobilisation-contre-la-fermeture-de-lunite-de-psychiatrie-de-pontivy_65120522.html",
+          "image": "https://static.actu.fr/uploads/2026/11/df8ca8d78d0b6c39ca8d78d0b289cav-1024x557.jpg"
+        },
+        {
+          "title": "Financement Libyen: L'entourage de Sarkozy étrillé",
+          "summary": "La cour critique sévèrement Woerth, Guéant et Hortefeux dans le dossier de financement libyen.",
+          "url": "https://www.sudouest.fr/justice/financement-libyen-woerth-gueant-hortefeux-la-cour-etrille-l-entourage-de-nicolas-sarkozy-31735796.php",
+          "image": null
+        }
+      ]
+    },
+    {
+      "label": "Tech & Sciences",
+      "emoji": "💡",
+      "articles": [
+        {
+          "title": "Anthropic repousse la sortie de son IA Claude",
+          "summary": "Le lancement du prochain modèle d'IA de Claude est volontairement retardé pour des raisons stratégiques.",
+          "url": "https://www.journaldugeek.com/2026/11/30/anthropic-repousse-volontairement-la-sortie-de-son-prochain-modele-dia-pour-claude-voici-la-raison/",
+          "image": "https://www.journaldugeek.com/app/uploads/2026/06/Claude-Mythos-Anthropic-1-1280x853.jpg"
+        },
+        {
+          "title": "Sonde quantique simulée au cœur d'un trou noir",
+          "summary": "Des physiciens simulent l'envoi d'une sonde quantique pour percer les mystères des trous noirs.",
+          "url": "https://www.journaldugeek.com/2026/11/30/que-se-passe-t-il-coeur-trou-noir-pour-savoir-physiciens-simule-lenvoi-sonde-quantique-linterieur/",
+          "image": "https://www.journaldugeek.com/app/uploads/2026/11/Trou-noir-2-1280x853.jpg"
+        },
+        {
+          "title": "Auchan réinvente l'hypermarché grâce à l'IA",
+          "summary": "Le géant de la distribution teste l'intelligence artificielle à Bordeaux-Bouliac pour moderniser ses magasins.",
+          "url": "https://www.larevuedudigital.com/auchan-semploie-a-reinventer-lhyper-marche-grace-a-lia-a-bordeaux-bouliac/",
+          "image": "https://www.larevuedudigital.com/wp-content/uploads/2026/11/Auchan-100-BF2-.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Économie & Société",
+      "emoji": "📈",
+      "articles": [
+        {
+          "title": "Grève aéronautique: Ne pas payer pour travailler",
+          "summary": "Troisième jour de grève sur un site aéronautique, les employés refusent de payer pour leurs trajets.",
+          "url": "https://actu.fr/nouvelle-aquitaine/marmande_47157/ne-pas-payer-pour-venir-travailler-troisieme-jour-de-greve-pour-ce-site-dun-grand-groupe-aeronautique_65119628.html",
+          "image": "https://static.actu.fr/uploads/2026/11/ce5689a0ad0b6436689a0ad0b17668v-1024x557.jpg"
+        },
+        {
+          "title": "Ministre Viala écoute les élus ruraux du Gard",
+          "summary": "Le ministre Arnaud Viala échange avec les maires ruraux, cherchant des solutions pour leurs territoires.",
+          "url": "https://www.midilibre.fr/2026/11/30/ici-le-maire-est-heureux-dans-le-gard-le-ministre-arnaud-viala-a-lecoute-des-elus-ruraux-a-ales-et-vezenobres-13678728.php",
+          "image": "https://images.midilibre.fr/api/v1/images/view/6b0daad8121729c8a40fd080/standard/image.jpg?v=2"
+        },
+        {
+          "title": "Châteaubernard: Bras de fer foncier pour piste cyclable",
+          "summary": "Un conflit foncier retarde la construction d'une future piste cyclable rue de l’Anisserie.",
+          "url": "https://www.charentelibre.fr/charente/rue-de-l-anisserie-a-chateaubernard-bras-de-fer-foncier-autour-de-la-future-piste-cyclable-31728618.php",
+          "image": "https://media.charentelibre.fr/31728618/1200x-1/travaux-rue-anisserie.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Sport",
+      "emoji": "🏅",
+      "articles": [
+        {
+          "title": "Wembanyama-Doncic: Duel MVP historique en NBA",
+          "summary": "Leur affrontement pour le titre de MVP est sans précédent, surpassant même Jordan ou LeBron.",
+          "url": "https://rmcsport.bfmtv.com/basket/nba/mieux-que-jordan-le-bron-ou-kobe-pourquoi-le-duel-wembanyama-doncic-pour-le-titre-de-mvp-est-du-jamais-vu-dans-l-histoire_AV-202611300474.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/yGh2utjrkxXX1At3MvtC8R0TnNU=/0x8:2048x1160/800x0/images/Luka-Doncic-et-Victor-Wembanyama-lors-du-match-NBA-entre-les-Lakers-et-les-Spurs-le-05-11-2025-2176643.jpg"
+        },
+        {
+          "title": "Basket: Les Bleus évitent le fiasco face à la Suède",
+          "summary": "L'équipe de France s'impose au bout de trois prolongations, évitant un match catastrophique.",
+          "url": "https://rmcsport.bfmtv.com/basket/championnats-du-monde/basket-les-bleus-evitent-un-fiasco-au-bout-d-un-match-de-folie-et-trois-prolongations_AV-202611300908.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/dw0vGIjz1HfrcBNjjdN7rmtxC1M=/0x106:2048x1258/800x0/images/Sylvain-Francisco-au-tir-lors-de-France-Suede-le-30-novembre-2026-2393438.jpg"
+        },
+        {
+          "title": "Dopage: Gressier charge les \"tricheurs\" kényans",
+          "summary": "Jimmy Gressier dénonce la tricherie après la suspension de la championne du monde du marathon pour dopage.",
+          "url": "https://rmcsport.bfmtv.com/athletisme/pendant-pas-mal-d-annees-on-a-ete-bernes-jimmy-gressier-charge-les-tricheurs-kenyans-apres-la-suspension-pour-dopage-de-la-championne-du-monde-du-marathon_AV-202611190558.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/lJFKUfnmeOm2v4h2US62qv_r1tA=/0x30:2048x1182/800x0/images/Jimmy-Gressier-lors-de-l-Urban-Trail-de-Lille-le-4-avril-2026-2283627.jpg"
+        }
+      ]
+    }
+  ]
+}
