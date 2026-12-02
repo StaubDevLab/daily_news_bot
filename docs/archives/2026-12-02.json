@@ -1,12 +1,12 @@
 {
   "ephemeride": "Sainte Viviane",
-  "global_summary": "L'actualité de ce début de mois est marquée par de profonds bouleversements économiques et sociétaux, entre l'assaut de la Cour des comptes européenne contre le greenwashing et les rachats majeurs dans l'industrie du luxe. Sur le plan technologique et culturel, l'intelligence artificielle continue de bousculer les secteurs créatifs, poussant plateformes et créateurs à revoir leurs copies face aux dérives du contenu automatisé. Côté sport, l'excellence française brille de mille feux avec l'impressionnante ascension de Victor Wembanyama en NBA, tout en restant vigilante face aux affaires de dopage et de tricherie qui secouent l'athlétisme mondial. C'est le moment plus que jamais de garder le cap, d'exiger l'excellence dans vos projets et de ne rien lâcher, peu importe les intempéries sur votre route !",
-  "running_advice": "Équipe-toi bien, champion ! Avec une fraîcheur entre 6.5°C et 10.2°C et une petite pluie fine au programme (10% de risque), c'est une météo idéale pour se surpasser sans surchauffer. Enfile une veste imperméable et respirante, et file fouler le bitume vers 12h30 pour profiter d'une luminosité optimale entre le lever du jour à 08:21 et la nuit qui tombe à 17:22. L'indice UV de 1.95 ne nécessite pas de crème solaire, mais ta détermination, elle, doit brûler au maximum. On chausse les baskets et on y va !",
-  "weather_string": "🌧️ Pluie (6.5°C / 10.2°C)",
+  "global_summary": "L'actualité de ce début de mois de décembre est marquée par une exigence d'excellence et de rigueur, qu'il s'agisse de dénoncer les dérives financières avec l'affaire des obligations vertes européennes ou d'admirer les performances hors normes de nos sportifs d'élite. Sur tous les fronts, de la tech aux parquets de NBA avec un Wembanyama étincelant, la pression monte et exige de nous la même discipline de fer. Pas question de fléchir : c'est le moment de canaliser cette énergie pour tout donner dans vos projets et vos entraînements.",
+  "running_advice": "Équipe, les conditions météo manquent à l'appel aujourd'hui, mais cela ne doit en aucun cas être une excuse pour zapper l'effort ! Enfilez vos baskets, allez humer l'air frais et faites monter le cardio. Peu importe le thermomètre, la seule vraie variable, c'est votre mental. Allez chercher cette foulée, repoussez vos limites et transformez cette journée en victoire !",
+  "weather_string": "undefined undefined (undefined°C / undefined°C)",
   "weather_stats": {
-    "temp": "10.2°C",
-    "rain": "10%",
-    "uv": "1.95"
+    "temp": "undefined°C",
+    "rain": "undefined%",
+    "uv": "undefined"
   },
   "categories": [
     {
@@ -14,8 +14,8 @@
       "emoji": "🌍",
       "articles": [
         {
-          "title": "Gaza, laboratoire d’un monde sans droit",
-          "summary": "Une analyse percutante sur la situation à Gaza, devenue le symbole d'un effondrement des règles internationales.",
+          "title": "Gaza face à l'effondrement du droit international",
+          "summary": "Une analyse percutante sur la situation à Gaza, qualifiée de laboratoire d'un monde tragiquement dépourvu de règles juridiques.",
           "url": "https://www.lemonde.fr/idees/article/2026/12/01/gaza-laboratoire-d-un-monde-sans-droit_6817269_3232.html",
           "image": "https://img.lemde.fr/2026/11/05/160/0/1920/960/644/322/60/0/c474aa2_upload-1-szvubcgpppa2-etrange-aveuglement.jpg"
         }
@@ -26,8 +26,8 @@
       "emoji": "🇫🇷",
       "articles": [
         {
-          "title": "5 milliards d’euros de greenwashing européen",
-          "summary": "La Cour des comptes de l’UE étrille sévèrement les obligations vertes, pointant des milliards d’euros d’abus.",
+          "title": "5 milliards d'euros de greenwashing européen épinglés",
+          "summary": "La Cour des comptes de l'UE étrille sévèrement les obligations vertes, révélant des milliards d'euros de fausses promesses écologiques.",
           "url": "https://www.humanite.fr/social-et-economie/finance/5-m milliards-deuros-de-greenwashing-la-cour-des-comptes-de-lue-etrille-les-obligations-vertes-europeennes",
           "image": "https://www.humanite.fr/wp-content/uploads/2026/12/p7-Cours-des-comptes_MER.jpg?w=1200"
         }
@@ -38,10 +38,16 @@
       "emoji": "💻",
       "articles": [
         {
-          "title": "Steam annule son Next Fest à cause de l’IA",
-          "summary": "Face à la déferlante de contenus générés par IA de piètre qualité, Steam prend une décision radicale.",
+          "title": "Steam annule son Next Fest à cause de l'IA",
+          "summary": "Submergé par le fléau de l'IA slop, la plateforme Steam prend une décision radicale pour son festival de février.",
           "url": "https://www.journaldugeek.com/2026/12/02/a-cause-de-lai-slop-steam-annule-son-next-fest-de-fevrier/",
           "image": "https://www.journaldugeek.com/app/uploads/2026/09/leak-steam--1280x853.jpg"
+        },
+        {
+          "title": "Le réalisme bluffant de la physique dans GTA VI",
+          "summary": "Un physicien met en lumière le souci du détail extraordinaire et souvent invisible intégré par les développeurs dans GTA VI.",
+          "url": "https://www.lepoint.fr/high-tech-internet/dans-gta-vi-il-y-a-un-souci-du-detail-extreme-le-constat-dun-physicien-qui-a-echappe-a-la-plupart-WC7ZAIYME5ABDETFZFH5MHWARE/",
+          "image": "https://www.lepoint.fr/resizer/v2/4HERNZFCSNAVRMOFMQDHL4YIHQ.jpg?auth=1bfc03667cea1b1227c50113e864a761655983e8843fbf70ea1d640aab9bdda7&smart=true&width=1200&height=900"
         }
       ]
     },
@@ -51,7 +57,7 @@
       "articles": [
         {
           "title": "Le groupe Prada devient 1913 Group après Versace",
-          "summary": "Le géant du luxe acte un tournant historique en changeant de nom suite au rachat retentissant de Versace.",
+          "summary": "Le géant du luxe franchit une étape historique en se rebaptisant 1913 Group suite au rachat stratégique de Versace.",
           "url": "https://www.lesechos.fr/industrie-services/mode-luxe/luxe-le-groupe-prada-devient-1913-group-apres-le-rachat-de-versace-2265590",
           "image": "https://media.lesechos.com/api/v1/images/view/6b0f0b5116ce121b19079900/1280x720/02102864667737-web-tete.jpg"
         }
@@ -62,10 +68,16 @@
       "emoji": "⚡",
       "articles": [
         {
-          "title": "Premier trophée NBA pour un Wembanyama étincelant",
-          "summary": "Début de saison canon récompensé pour notre prodige français Victor Wembanyama, qui rafle un premier trophée prestigieux.",
+          "title": "Premier trophée en NBA pour un Wembanyama flamboyant",
+          "summary": "Victor Wembanyama décroche sa première distinction individuelle après un début de saison absolument stratosphérique avec les Spurs.",
           "url": "https://rmcsport.bfmtv.com/basket/nba/nba-un-premier-trophee-pour-wembanyama-apres-son-debut-de-saison-fabuleux_AV-202612010965.html",
           "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/BNwKoRn4Fjf0kA2wRRW4mP6_ONE=/0x86:2048x1238/800x0/images/Victor-Wembanyama-et-le-coach-des-Spurs-Mitch-Johnson-face-a-Houston-le-23-octobre-2026-a-Austin-2371424.jpg"
+        },
+        {
+          "title": "Antoine Dupont vise les JO 2028 avec le rugby à 7",
+          "summary": "Notre champion tricolore affiche clairement son ambition de replonger dans l'aventure olympique pour les Jeux de 2028.",
+          "url": "https://rmcsport.bfmtv.com/rugby/xv-de-france/la-volonte-est-la-antoine-dupont-veut-encore-disputer-les-jo-2028-avec-l-equipe-de-france-de-rugby-a-7_AV-202612010859.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/tvaQi7Jcv7DRXaGh8EHmpojHw2U=/0x183:2032x1326/800x0/images/Antoine-Dupont-croque-la-medaille-d-or-olympique-apres-le-sacre-de-l-equipe-de-France-du-rugby-a-7-aux-JO-de-Paris-2024-le-27-juillet-2024-1934895.jpg"
         }
       ]
     }
