@@ -1,0 +1,85 @@
+{
+  "ephemeride": "Saint François-Xavier",
+  "global_summary": "L'actualité internationale est marquée par des mutations politiques majeures en Espagne et en Israël, augurant de nouveaux équilibres géopolitiques complexes. Sur le plan technologique et scientifique, l'intensification de la course spatiale et l'innovation automobile illustrent une accélération fulgurante de la compétition mondiale.",
+  "running_advice": "C'est une magnifique journée pour aller enfiler vos baskets ! Avec un mercure oscillant entre 6,4°C et 12,6°C et un ciel peu nuageux, les conditions sont optimales pour performer sans surchauffer. Je vous conseille de chausser vos the running shoes vers 11h00 pour profiter de la douceur du zénith, ou en fin d'après-midi avant la nuit tombée à 17h21. Pas besoin de crème solaire avec un indice UV à 1,9, mais n'oubliez pas un petit coupe-vent respirant pour le début de l'effort. Allez, on se retrousse les manches et on lâche rien !",
+  "weather_string": "🌤️ Peu nuageux (6.4°C / 12.6°C)",
+  "weather_stats": {
+    "temp": "12.6°C",
+    "rain": "3%",
+    "uv": "1.9"
+  },
+  "categories": [
+    {
+      "label": "Monde",
+      "emoji": "🌍",
+      "articles": [
+        {
+          "title": "Vers la fin de l’ère Netanyahu ?",
+          "summary": "L'avenir politique d'Israël vacille face à des contestations croissantes, menaçant de clore une décennie de pouvoir.",
+          "url": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261202-isra%C3%ABl-vers-la-fin-de-l-%C3%A8re-netanyahu",
+          "image": "https://s.france24.com/media/display/7ed39cb6-ee78-11f1-9ce7-bb901a9e300d/w:1024/p:16x9/FR-20261202-181804-182715-CS.jpg"
+        },
+        {
+          "title": "Le féminisme espagnol à l'épreuve",
+          "summary": "L'alliance politique PP-Vox au pouvoir en Espagne fait trembler les acquis historiques en matière de droits des femmes.",
+          "url": "https://www.france24.com/fr/europe/20261202-espagne-acquis-f%C3%A9ministes-%C3%A9preuve-arriv%C3%A9e-alliance-pp-vox-pouvoir",
+          "image": "https://s.france24.com/media/display/a3c8333e-ee72-11f1-97e7-39135063a4e7/w:1024/p:16x9/AP24068665631415.jpg"
+        },
+        {
+          "title": "Drame mortel à Crans-Montana",
+          "summary": "Un terrible incendie ravage un bar en Suisse, provoquant l'émoi et une vive émotion au sein de la station.",
+          "url": "https://www.bfmtv.com/international/europe/suisse/incendie-mortel-d-un-bar-a-crans-montana_DN-202601010278.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/9h0O5w0-nLtTEhnSSYpYTM69614=/0x106:2048x1258/800x0/images/Des-secouristes-et-des-personnes-sur-le-site-de-l-explosion-qui-a-ravage-un-bar-a-Crans-Montana-le-1er-janvier-2026-2209165.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Tech",
+      "emoji": "💻",
+      "articles": [
+        {
+          "title": "Arme spatiale chinoise : le Pentagone s'alarme",
+          "summary": "Pékin teste avec succès une redoutable technologie capable d'anéantir des satellites en orbite terrestre.",
+          "url": "https://www.journaldugeek.com/2026/12/02/chine-vient-tester-arme-spatiale-capable-detruire-satellites-orbite-autour-terre-pentagone-craint-pire/",
+          "image": "https://www.journaldugeek.com/app/uploads/2026/12/Arme-chinoise-Concept-IA-1280x853.jpg"
+        },
+        {
+          "title": "Chauffer l'habitacle grâce aux freins",
+          "summary": "Un constructeur automobile innove en récupérant la chaleur cinétique des freins pour chauffer l'intérieur des électriques.",
+          "url": "https://www.autojournal.fr/high-tech/voiture-electrique-ce-constructeur-veut-utiliser-la-chaleur-des-freins-pour-chauffer-lhabitacle-433111.html",
+          "image": "https://sf2.autojournal.fr/wp-content/uploads/autojournal/2025/08/freinage-autonome-marche-arriere-efficace-3.jpg"
+        },
+        {
+          "title": "Le système solaire XXL à Lyon",
+          "summary": "Immersion dans les coulisses de l'installation monumentale de la place Bellecour pour la Fête des Lumières.",
+          "url": "https://www.leprogres.fr/culture-loisirs/2026/12/02/fete-des-lumieres-planetes-astres-et-etoiles-dans-les-coulisses-du-systeme-solaire-xxl-qui-investit-la-place-bellecour",
+          "image": "https://cdn-s-www.leprogres.fr/images/1E0544B3-4173-42F6-830D-4F1678CB213F/MF_contenu/fete-des-lumieres-planetes-astres-et-etoiles-dans-les-coulisses-du-systeme-solaire-xxl-qui-investit-la-place-bellecour-1796228244.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Sport",
+      "emoji": "⚡",
+      "articles": [
+        {
+          "title": "Wembanyama enflamme à nouveau la NBA",
+          "summary": "De retour sur les parquets, le prodige français porte brillamment les Spurs vers la victoire aux côtés de Dylan Harper.",
+          "url": "https://rmcsport.bfmtv.com/basket/nba/nba-de-retour-victor-wembanyama-porte-les-spurs-avec-dylan-harper_AV-202612030154.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/1DjElOdArGy_WWjdhvuKQtGJebE=/8x29:1048x614/800x0/images/Victor-Wembanyama-lors-de-la-victoire-de-San-Antonio-contre-Toronto-120-109-le-2-decembre-2026-2394851.jpg"
+        },
+        {
+          "title": "Coup dur pour le XV de France",
+          "summary": "Victime d'une grave blessure, Louis Bielle-Biarrey va subir une intervention chirurgicale et sera éloigné des terrains quatre mois.",
+          "url": "https://rmcsport.bfmtv.com/rugby/xv-de-france/xv-de-france-louis-bielle-biarrey-va-se-faire-operer-et-manquera-quatre-mois-de-competition_AV-202612020371.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/XDmlv52pel7xQUQzthGqzr9pmQk=/0x42:2048x1194/800x0/images/Louis-Bielle-Biarrey-evacue-apres-sa-blessure-lors-de-France-Afrique-du-Sud-40-34-championnat-des-Nations-le-29-novembre-2026-2394346.jpg"
+        },
+        {
+          "title": "Scandale mondial du dopage sur marathon",
+          "summary": "Jimmy Gressier monte au créneau pour dénoncer la tricherie après la suspension de la championne du monde kényane Peres Jepchirchir.",
+          "url": "https://rmcsport.bfmtv.com/athletisme/pendant-pas-mal-d-annees-on-a-ete-bernes-jimmy-gressier-charge-les-tricheurs-kenyans-apres-la-suspension-pour-dopage-de-la-championne-du-monde-du-marathon_AV-202611190558.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/lJFKUfnmeOm2v4h2US62qv_r1tA=/0x30:2048x1182/800x0/images/Jimmy-Gressier-lors-de-l-Urban-Trail-de-Lille-le-4-avril-2026-2283627.jpg"
+        }
+      ]
+    }
+  ]
+}

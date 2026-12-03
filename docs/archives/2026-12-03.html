@@ -1,0 +1,318 @@
+
+    <!DOCTYPE html>
+    <html lang="fr">
+    <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Votre Brief Matinal - 03/12/2026</title>
+      <style>
+        /* Reset & Base */
+        body { 
+          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+          line-height: 1.6; 
+          color: #374151; 
+          margin: 0; 
+          padding: 0; 
+          background-color: #f3f4f6; 
+        }
+        .wrapper { padding: 40px 20px; }
+        .container { 
+          max-width: 640px; 
+          margin: 0 auto; 
+          background-color: #ffffff; 
+          border-radius: 24px; 
+          overflow: hidden;
+          box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Header */
+        .header { 
+          padding: 50px 30px; 
+          text-align: center; 
+          background: linear-gradient(135deg, #4f46e5 0%, #3b82f6 100%); 
+          color: white; 
+        }
+        .header h1 { 
+          margin: 0; 
+          font-size: 32px; 
+          font-weight: 800;
+          letter-spacing: -1px; 
+        }
+        .header .date { 
+          margin: 10px 0 0; 
+          opacity: 0.9; 
+          font-size: 16px; 
+          font-weight: 500;
+          text-transform: capitalize; 
+        }
+        .weather-badge { 
+          margin-top: 25px; 
+          background: rgba(255,255,255,0.2); 
+          padding: 10px 20px; 
+          border-radius: 9999px; 
+          display: inline-block; 
+          font-weight: 600; 
+          font-size: 14px; 
+          border: 1px solid rgba(255,255,255,0.3); 
+        }
+        
+        /* Highlight Cards (Coach & Summary) */
+        .highlights {
+          padding: 30px 30px 10px;
+          background-color: #fafbfc;
+          border-bottom: 1px solid #f3f4f6;
+        }
+        .card { 
+          border-radius: 16px; 
+          padding: 24px; 
+          margin-bottom: 20px; 
+        }
+        .card-summary { 
+          background: linear-gradient(to right bottom, #f0fdf4, #dcfce7); 
+          border: 1px solid #bbf7d0; 
+          color: #166534;
+        }
+        .card-summary h2 { color: #15803d; }
+        
+        .card-coach { 
+          background: linear-gradient(to right bottom, #fffbeb, #fef3c7); 
+          border: 1px solid #fde68a; 
+          color: #92400e;
+        }
+        .card-coach h2 { color: #b45309; }
+        
+        .card h2 { 
+          margin: 0 0 10px 0; 
+          font-size: 15px; 
+          text-transform: uppercase; 
+          letter-spacing: 1.5px; 
+        }
+        .card p { 
+          margin: 0; 
+          font-size: 16px; 
+          line-height: 1.6;
+        }
+        .card-coach p { font-style: italic; font-weight: 500; }
+
+        /* Categories & Articles */
+        .news-section { padding: 20px 0 30px; }
+        .category-title { 
+          font-size: 22px; 
+          font-weight: 800; 
+          color: #111827; 
+          padding: 0 30px;
+          margin: 30px 0 20px; 
+        }
+        .article-card { 
+          margin: 0 30px 25px;
+          border-radius: 16px;
+          border: 1px solid #e5e7eb;
+          background: #ffffff;
+          overflow: hidden;
+          box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+        }
+        .article-img { 
+          width: 100%; 
+          height: 220px; 
+          object-fit: cover; 
+          background-color: #f3f4f6; 
+          display: block;
+        }
+        .article-content { 
+          padding: 24px; 
+        }
+        .article-title { 
+          font-size: 20px; 
+          font-weight: 700; 
+          margin: 0 0 12px 0; 
+          color: #111827; 
+          line-height: 1.3; 
+        }
+        .article-title a {
+          color: inherit;
+          text-decoration: none;
+        }
+        .article-summary { 
+          color: #4b5563; 
+          font-size: 16px; 
+          margin-bottom: 20px; 
+          line-height: 1.6;
+        }
+        .read-more { 
+          display: inline-block;
+          background-color: #eff6ff;
+          color: #2563eb; 
+          font-weight: 600; 
+          font-size: 14px; 
+          text-decoration: none; 
+          padding: 10px 20px;
+          border-radius: 8px;
+        }
+        
+        /* Footer */
+        .footer { 
+          padding: 40px 30px; 
+          text-align: center; 
+          font-size: 13px; 
+          color: #9ca3af; 
+          background-color: #f9fafb; 
+          border-top: 1px solid #f3f4f6; 
+        }
+        .footer p { margin: 5px 0; }
+        .footer b { color: #6b7280; }
+        
+        /* Web specific for the archive page */
+        .archives-link { margin-top: 15px; color: #6366f1; font-weight: bold; text-decoration: none; display: inline-block; }
+        .archives-link:hover { text-decoration: underline; }
+      </style>
+    </head>
+    <body>
+      <div class="wrapper">
+        <div class="container">
+          <div style="text-align: center; margin-bottom: 15px;">
+            <a href="https://staubdevlab.github.io/daily_news_bot/" style="color: #6b7280; font-size: 13px; text-decoration: underline;">Visionner le contenu sur une page web</a>
+          </div>
+          <div class="header">
+            <h1>🗞️ Votre Brief Matinal</h1>
+            <p class="date">jeudi 3 décembre • Saint François-Xavier</p>
+            <div class="weather-badge">
+              🌤️ Peu nuageux (6.4°C / 12.6°C) &nbsp;|&nbsp; ☀️ UV: 1.9 &nbsp;|&nbsp; 💧 3%
+            </div>
+          </div>
+
+          <div class="highlights">
+            <div class="card card-summary">
+              <h2>☕ L'essentiel du jour</h2>
+              <p>L'actualité internationale est marquée par des mutations politiques majeures en Espagne et en Israël, augurant de nouveaux équilibres géopolitiques complexes. Sur le plan technologique et scientifique, l'intensification de la course spatiale et l'innovation automobile illustrent une accélération fulgurante de la compétition mondiale.</p>
+            </div>
+            
+            <div class="card card-coach">
+              <h2>🏃‍♂️ Le Conseil du Coach</h2>
+              <p>"C'est une magnifique journée pour aller enfiler vos baskets ! Avec un mercure oscillant entre 6,4°C et 12,6°C et un ciel peu nuageux, les conditions sont optimales pour performer sans surchauffer. Je vous conseille de chausser vos the running shoes vers 11h00 pour profiter de la douceur du zénith, ou en fin d'après-midi avant la nuit tombée à 17h21. Pas besoin de crème solaire avec un indice UV à 1,9, mais n'oubliez pas un petit coupe-vent respirant pour le début de l'effort. Allez, on se retrousse les manches et on lâche rien !"</p>
+            </div>
+          </div>
+
+          <div class="news-section">
+            
+              <div class="category-title">🌍 Monde</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://s.france24.com/media/display/7ed39cb6-ee78-11f1-9ce7-bb901a9e300d/w:1024/p:16x9/FR-20261202-181804-182715-CS.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.france24.com/fr/%C3%A9missions/questions-directes/20261202-isra%C3%ABl-vers-la-fin-de-l-%C3%A8re-netanyahu" target="_blank">Vers la fin de l’ère Netanyahu ?</a>
+                    </h3>
+                    <p class="article-summary">L'avenir politique d'Israël vacille face à des contestations croissantes, menaçant de clore une décennie de pouvoir.</p>
+                    <a href="https://www.france24.com/fr/%C3%A9missions/questions-directes/20261202-isra%C3%ABl-vers-la-fin-de-l-%C3%A8re-netanyahu" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://s.france24.com/media/display/a3c8333e-ee72-11f1-97e7-39135063a4e7/w:1024/p:16x9/AP24068665631415.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.france24.com/fr/europe/20261202-espagne-acquis-f%C3%A9ministes-%C3%A9preuve-arriv%C3%A9e-alliance-pp-vox-pouvoir" target="_blank">Le féminisme espagnol à l'épreuve</a>
+                    </h3>
+                    <p class="article-summary">L'alliance politique PP-Vox au pouvoir en Espagne fait trembler les acquis historiques en matière de droits des femmes.</p>
+                    <a href="https://www.france24.com/fr/europe/20261202-espagne-acquis-f%C3%A9ministes-%C3%A9preuve-arriv%C3%A9e-alliance-pp-vox-pouvoir" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/9h0O5w0-nLtTEhnSSYpYTM69614=/0x106:2048x1258/800x0/images/Des-secouristes-et-des-personnes-sur-le-site-de-l-explosion-qui-a-ravage-un-bar-a-Crans-Montana-le-1er-janvier-2026-2209165.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.bfmtv.com/international/europe/suisse/incendie-mortel-d-un-bar-a-crans-montana_DN-202601010278.html" target="_blank">Drame mortel à Crans-Montana</a>
+                    </h3>
+                    <p class="article-summary">Un terrible incendie ravage un bar en Suisse, provoquant l'émoi et une vive émotion au sein de la station.</p>
+                    <a href="https://www.bfmtv.com/international/europe/suisse/incendie-mortel-d-un-bar-a-crans-montana_DN-202601010278.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">💻 Tech</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://www.journaldugeek.com/app/uploads/2026/12/Arme-chinoise-Concept-IA-1280x853.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.journaldugeek.com/2026/12/02/chine-vient-tester-arme-spatiale-capable-detruire-satellites-orbite-autour-terre-pentagone-craint-pire/" target="_blank">Arme spatiale chinoise : le Pentagone s'alarme</a>
+                    </h3>
+                    <p class="article-summary">Pékin teste avec succès une redoutable technologie capable d'anéantir des satellites en orbite terrestre.</p>
+                    <a href="https://www.journaldugeek.com/2026/12/02/chine-vient-tester-arme-spatiale-capable-detruire-satellites-orbite-autour-terre-pentagone-craint-pire/" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://sf2.autojournal.fr/wp-content/uploads/autojournal/2025/08/freinage-autonome-marche-arriere-efficace-3.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.autojournal.fr/high-tech/voiture-electrique-ce-constructeur-veut-utiliser-la-chaleur-des-freins-pour-chauffer-lhabitacle-433111.html" target="_blank">Chauffer l'habitacle grâce aux freins</a>
+                    </h3>
+                    <p class="article-summary">Un constructeur automobile innove en récupérant la chaleur cinétique des freins pour chauffer l'intérieur des électriques.</p>
+                    <a href="https://www.autojournal.fr/high-tech/voiture-electrique-ce-constructeur-veut-utiliser-la-chaleur-des-freins-pour-chauffer-lhabitacle-433111.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://cdn-s-www.leprogres.fr/images/1E0544B3-4173-42F6-830D-4F1678CB213F/MF_contenu/fete-des-lumieres-planetes-astres-et-etoiles-dans-les-coulisses-du-systeme-solaire-xxl-qui-investit-la-place-bellecour-1796228244.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.leprogres.fr/culture-loisirs/2026/12/02/fete-des-lumieres-planetes-astres-et-etoiles-dans-les-coulisses-du-systeme-solaire-xxl-qui-investit-la-place-bellecour" target="_blank">Le système solaire XXL à Lyon</a>
+                    </h3>
+                    <p class="article-summary">Immersion dans les coulisses de l'installation monumentale de la place Bellecour pour la Fête des Lumières.</p>
+                    <a href="https://www.leprogres.fr/culture-loisirs/2026/12/02/fete-des-lumieres-planetes-astres-et-etoiles-dans-les-coulisses-du-systeme-solaire-xxl-qui-investit-la-place-bellecour" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">⚡ Sport</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/1DjElOdArGy_WWjdhvuKQtGJebE=/8x29:1048x614/800x0/images/Victor-Wembanyama-lors-de-la-victoire-de-San-Antonio-contre-Toronto-120-109-le-2-decembre-2026-2394851.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://rmcsport.bfmtv.com/basket/nba/nba-de-retour-victor-wembanyama-porte-les-spurs-avec-dylan-harper_AV-202612030154.html" target="_blank">Wembanyama enflamme à nouveau la NBA</a>
+                    </h3>
+                    <p class="article-summary">De retour sur les parquets, le prodige français porte brillamment les Spurs vers la victoire aux côtés de Dylan Harper.</p>
+                    <a href="https://rmcsport.bfmtv.com/basket/nba/nba-de-retour-victor-wembanyama-porte-les-spurs-avec-dylan-harper_AV-202612030154.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/XDmlv52pel7xQUQzthGqzr9pmQk=/0x42:2048x1194/800x0/images/Louis-Bielle-Biarrey-evacue-apres-sa-blessure-lors-de-France-Afrique-du-Sud-40-34-championnat-des-Nations-le-29-novembre-2026-2394346.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://rmcsport.bfmtv.com/rugby/xv-de-france/xv-de-france-louis-bielle-biarrey-va-se-faire-operer-et-manquera-quatre-mois-de-competition_AV-202612020371.html" target="_blank">Coup dur pour le XV de France</a>
+                    </h3>
+                    <p class="article-summary">Victime d'une grave blessure, Louis Bielle-Biarrey va subir une intervention chirurgicale et sera éloigné des terrains quatre mois.</p>
+                    <a href="https://rmcsport.bfmtv.com/rugby/xv-de-france/xv-de-france-louis-bielle-biarrey-va-se-faire-operer-et-manquera-quatre-mois-de-competition_AV-202612020371.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/lJFKUfnmeOm2v4h2US62qv_r1tA=/0x30:2048x1182/800x0/images/Jimmy-Gressier-lors-de-l-Urban-Trail-de-Lille-le-4-avril-2026-2283627.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://rmcsport.bfmtv.com/athletisme/pendant-pas-mal-d-annees-on-a-ete-bernes-jimmy-gressier-charge-les-tricheurs-kenyans-apres-la-suspension-pour-dopage-de-la-championne-du-monde-du-marathon_AV-202611190558.html" target="_blank">Scandale mondial du dopage sur marathon</a>
+                    </h3>
+                    <p class="article-summary">Jimmy Gressier monte au créneau pour dénoncer la tricherie après la suspension de la championne du monde kényane Peres Jepchirchir.</p>
+                    <a href="https://rmcsport.bfmtv.com/athletisme/pendant-pas-mal-d-annees-on-a-ete-bernes-jimmy-gressier-charge-les-tricheurs-kenyans-apres-la-suspension-pour-dopage-de-la-championne-du-monde-du-marathon_AV-202611190558.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+          </div>
+
+          <div class="footer">
+            <p>Généré avec l'Intelligence Artificielle (<b>Gemini 2.5 Flash</b>)</p>
+            <p>Bordeaux, France • 2026</p>
+          </div>
+        </div>
+      </div>
+    </body>
+    </html>
+  
