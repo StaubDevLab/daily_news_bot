@@ -1,0 +1,311 @@
+
+    <!DOCTYPE html>
+    <html lang="fr">
+    <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Votre Brief Matinal - 04/12/2026</title>
+      <style>
+        /* Reset & Base */
+        body { 
+          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+          line-height: 1.6; 
+          color: #374151; 
+          margin: 0; 
+          padding: 0; 
+          background-color: #f3f4f6; 
+        }
+        .wrapper { padding: 40px 20px; }
+        .container { 
+          max-width: 640px; 
+          margin: 0 auto; 
+          background-color: #ffffff; 
+          border-radius: 24px; 
+          overflow: hidden;
+          box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Header */
+        .header { 
+          padding: 50px 30px; 
+          text-align: center; 
+          background: linear-gradient(135deg, #4f46e5 0%, #3b82f6 100%); 
+          color: white; 
+        }
+        .header h1 { 
+          margin: 0; 
+          font-size: 32px; 
+          font-weight: 800;
+          letter-spacing: -1px; 
+        }
+        .header .date { 
+          margin: 10px 0 0; 
+          opacity: 0.9; 
+          font-size: 16px; 
+          font-weight: 500;
+          text-transform: capitalize; 
+        }
+        .weather-badge { 
+          margin-top: 25px; 
+          background: rgba(255,255,255,0.2); 
+          padding: 10px 20px; 
+          border-radius: 9999px; 
+          display: inline-block; 
+          font-weight: 600; 
+          font-size: 14px; 
+          border: 1px solid rgba(255,255,255,0.3); 
+        }
+        
+        /* Highlight Cards (Coach & Summary) */
+        .highlights {
+          padding: 30px 30px 10px;
+          background-color: #fafbfc;
+          border-bottom: 1px solid #f3f4f6;
+        }
+        .card { 
+          border-radius: 16px; 
+          padding: 24px; 
+          margin-bottom: 20px; 
+        }
+        .card-summary { 
+          background: linear-gradient(to right bottom, #f0fdf4, #dcfce7); 
+          border: 1px solid #bbf7d0; 
+          color: #166534;
+        }
+        .card-summary h2 { color: #15803d; }
+        
+        .card-coach { 
+          background: linear-gradient(to right bottom, #fffbeb, #fef3c7); 
+          border: 1px solid #fde68a; 
+          color: #92400e;
+        }
+        .card-coach h2 { color: #b45309; }
+        
+        .card h2 { 
+          margin: 0 0 10px 0; 
+          font-size: 15px; 
+          text-transform: uppercase; 
+          letter-spacing: 1.5px; 
+        }
+        .card p { 
+          margin: 0; 
+          font-size: 16px; 
+          line-height: 1.6;
+        }
+        .card-coach p { font-style: italic; font-weight: 500; }
+
+        /* Categories & Articles */
+        .news-section { padding: 20px 0 30px; }
+        .category-title { 
+          font-size: 22px; 
+          font-weight: 800; 
+          color: #111827; 
+          padding: 0 30px;
+          margin: 30px 0 20px; 
+        }
+        .article-card { 
+          margin: 0 30px 25px;
+          border-radius: 16px;
+          border: 1px solid #e5e7eb;
+          background: #ffffff;
+          overflow: hidden;
+          box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+        }
+        .article-img { 
+          width: 100%; 
+          height: 220px; 
+          object-fit: cover; 
+          background-color: #f3f4f6; 
+          display: block;
+        }
+        .article-content { 
+          padding: 24px; 
+        }
+        .article-title { 
+          font-size: 20px; 
+          font-weight: 700; 
+          margin: 0 0 12px 0; 
+          color: #111827; 
+          line-height: 1.3; 
+        }
+        .article-title a {
+          color: inherit;
+          text-decoration: none;
+        }
+        .article-summary { 
+          color: #4b5563; 
+          font-size: 16px; 
+          margin-bottom: 20px; 
+          line-height: 1.6;
+        }
+        .read-more { 
+          display: inline-block;
+          background-color: #eff6ff;
+          color: #2563eb; 
+          font-weight: 600; 
+          font-size: 14px; 
+          text-decoration: none; 
+          padding: 10px 20px;
+          border-radius: 8px;
+        }
+        
+        /* Footer */
+        .footer { 
+          padding: 40px 30px; 
+          text-align: center; 
+          font-size: 13px; 
+          color: #9ca3af; 
+          background-color: #f9fafb; 
+          border-top: 1px solid #f3f4f6; 
+        }
+        .footer p { margin: 5px 0; }
+        .footer b { color: #6b7280; }
+        
+        /* Web specific for the archive page */
+        .archives-link { margin-top: 15px; color: #6366f1; font-weight: bold; text-decoration: none; display: inline-block; }
+        .archives-link:hover { text-decoration: underline; }
+      </style>
+    </head>
+    <body>
+      <div class="wrapper">
+        <div class="container">
+          <div style="text-align: center; margin-bottom: 15px;">
+            <a href="https://staubdevlab.github.io/daily_news_bot/" style="color: #6b7280; font-size: 13px; text-decoration: underline;">Visionner le contenu sur une page web</a>
+          </div>
+          <div class="header">
+            <h1>🗞️ Votre Brief Matinal</h1>
+            <p class="date">vendredi 4 décembre • Sainte Barbara</p>
+            <div class="weather-badge">
+              undefined undefined (undefined°C / undefined°C) &nbsp;|&nbsp; ☀️ UV: undefined &nbsp;|&nbsp; 💧 undefined%
+            </div>
+          </div>
+
+          <div class="highlights">
+            <div class="card card-summary">
+              <h2>☕ L'essentiel du jour</h2>
+              <p>L'actualité de ce début de mois est marquée par de fortes secousses sur tous les fronts, de la tech aux parquets NBA. Entre les révélations stratégiques des géants de l'industrie et les performances XXL de nos prodiges sportifs, l'intensité est à son comble. C'est le moment idéal pour canaliser cette énergie débordante et tout donner, que ce soit sur le terrain ou dans vos projets de la semaine !</p>
+            </div>
+            
+            <div class="card card-coach">
+              <h2>🏃‍♂️ Le Conseil du Coach</h2>
+              <p>"Pas de données météo précises aujourd'hui, mais ne cherchez pas d'excuses ! Enfilez vos baskets, allez respirer un grand coup et repoussez vos limites dès que vous en avez l'occasion. Restez hydratés et donnez tout !"</p>
+            </div>
+          </div>
+
+          <div class="news-section">
+            
+              <div class="category-title">🌍 Monde</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://s.france24.com/media/display/a440faa0-ef42-11f1-b876-bb901a9e300d/w:1024/p:16x9/Francais-2026-12-03T17-06-48-053Z.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.france24.com/fr/%C3%A9missions/questions-directes/20261203-puces-nvidia-jensen-huang-aux-aveux" target="_blank">Aveus et stratégies : Jensen Huang se livre</a>
+                    </h3>
+                    <p class="article-summary">Le patron de Nvidia lâche des vérités cruciales sur le marché des puces, redistribuant les cartes de la tech mondiale.</p>
+                    <a href="https://www.france24.com/fr/%C3%A9missions/questions-directes/20261203-puces-nvidia-jensen-huang-aux-aveux" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://focus.courrierinternational.com/2026/12/02/0/0/5931/3954/644/0/60/0/4c30b96_ftp-1-79xxdyzqk13c-2026-12-02t005203z-936255843-rc2bzoakxp6t-rtrmadp-3-people-john-wayne-airport.JPG" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.courrierinternational.com/article/etats-unis-un-aeroport-john-wayne-depabtise-l-ere-woke-2-0-est-arrivee_292457" target="_blank">Aéroport John Wayne débaptisé aux États-Unis</a>
+                    </h3>
+                    <p class="article-summary">Un vent de changement souffle outre-Atlantique avec ce débaptisement hautement symbolique qui enflamme le débat public.</p>
+                    <a href="https://www.courrierinternational.com/article/etats-unis-un-aeroport-john-wayne-depabtise-l-ere-woke-2-0-est-arrivee_292457" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">⚡ Sport</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/1DjElOdArGy_WWjdhvuKQtGJebE=/8x29:1048x614/800x0/images/Victor-Wembanyama-lors-de-la-victoire-de-San-Antonio-contre-Toronto-120-109-le-2-decembre-2026-2394851.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://rmcsport.bfmtv.com/basket/nba/nba-de-retour-victor-wembanyama-porte-les-spurs-avec-dylan-harper_AV-202612030154.html" target="_blank">Wembanyama et les Spurs en mode patron</a>
+                    </h3>
+                    <p class="article-summary">De retour sur les parquets, le prodige français porte San Antonio vers la victoire avec brio.</p>
+                    <a href="https://rmcsport.bfmtv.com/basket/nba/nba-de-retour-victor-wembanyama-porte-les-spurs-avec-dylan-harper_AV-202612030154.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/xjWdVw1DlAK11BfdAXdVXOdnSJM=/738x145:2002x856/800x0/images/Nathan-Soliman-lors-d-un-match-de-Bourg-en-Bresse-en-Eurocoupe-le-30-09-2026-2395252.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://rmcsport.bfmtv.com/basket/jeep-elite/l-irresistible-envol-du-crack-nathan-soliman-le-francais-le-plus-attendu-a-la-draft-nba-depuis-wembanyama_AV-202612030694.html" target="_blank">Nathan Soliman s'envole vers la NBA</a>
+                    </h3>
+                    <p class="article-summary">Le jeune Français affole les compteurs et s'impose comme le prospect le plus attendu depuis Wembanyama.</p>
+                    <a href="https://rmcsport.bfmtv.com/basket/jeep-elite/l-irresistible-envol-du-crack-nathan-soliman-le-francais-le-plus-attendu-a-la-draft-nba-depuis-wembanyama_AV-202612030694.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/sZOHgmej8QBmDRx9iBbH2PaK-fc=/0x0:2048x1152/800x0/images/Antoine-Dupont-lors-de-la-finale-du-Championnat-des-nations-le-29-novembre-2026-2392721.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://rmcsport.bfmtv.com/rugby/championnat-des-nations/on-va-juste-voir-si-on-a-envie-de-gagner-tous-ensemble-le-discours-fort-de-dupont-avant-france-afrique-du-sud_AV-202612030777.html" target="_blank">Le discours fort d'Antoine Dupont</a>
+                    </h3>
+                    <p class="article-summary">Le capitaine des Bleus remobilise ses troupes avant le choc face à l'Afrique du Sud avec une mentalité de vainqueur.</p>
+                    <a href="https://rmcsport.bfmtv.com/rugby/championnat-des-nations/on-va-juste-voir-si-on-a-envie-de-gagner-tous-ensemble-le-discours-fort-de-dupont-avant-france-afrique-du-sud_AV-202612030777.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">💻 Tech & Innovation</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://www.journaldugeek.com/app/uploads/2025/07/code-informatique-1280x853.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.journaldugeek.com/2026/12/03/oui-cest-tres-grave-pourquoi-lalerte-de-la-nsa-sur-le-chiffrement-fait-elle-trembler-tout-internet/" target="_blank">Alerte maximale de la NSA sur le chiffrement</a>
+                    </h3>
+                    <p class="article-summary">Une faille critique repérée par l'agence américaine fait trembler la sécurité de tout internet.</p>
+                    <a href="https://www.journaldugeek.com/2026/12/03/oui-cest-tres-grave-pourquoi-lalerte-de-la-nsa-sur-le-chiffrement-fait-elle-trembler-tout-internet/" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/JWCQyS1aDDBQhKyVKfmkNAdExQE=/0x0:1600x900/800x0/images/La-precommande-du-REDMAGIC-12-Pro-va-ouvrir-soyez-parmi-les-premiers-a-commander-le-smartphone-en-promotion-pour-1-euro-seulement-2383764.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.bfmtv.com/tech/bons-plans/toute-la-puissance-d-une-console-dans-un-smartphone-le-redmagic-12-pro-vous-fait-jouer-partout_AB-202612030043.html" target="_blank">Redmagic 12 Pro : la puissance console en poche</a>
+                    </h3>
+                    <p class="article-summary">Le nouveau smartphone gaming débarque pour offrir aux joueurs une expérience mobile sans compromis.</p>
+                    <a href="https://www.bfmtv.com/tech/bons-plans/toute-la-puissance-d-une-console-dans-un-smartphone-le-redmagic-12-pro-vous-fait-jouer-partout_AB-202612030043.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">🇫🇷 France & Société</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://cdn-s-www.estrepublicain.fr/images/48940978-4110-4101-9B19-DBF6C1F50222/NW_listB/dans-un-an-les-fratries-en-danger-auront-un-toit-a-l-isle-sur-le-doubs-1796321040.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.estrepublicain.fr/education/2026/12/03/dans-un-an-les-fratries-en-danger-auront-un-toit-a-l-isle-sur-le-doubs" target="_blank">Un toit pour les fratries en danger</a>
+                    </h3>
+                    <p class="article-summary">Un nouveau projet solidaire voit le jour à L’Isle-sur-le-Doubs pour protéger les frères et sœurs vulnérables.</p>
+                    <a href="https://www.estrepublicain.fr/education/2026/12/03/dans-un-an-les-fratries-en-danger-auront-un-toit-a-l-isle-sur-le-doubs" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+          </div>
+
+          <div class="footer">
+            <p>Généré avec l'Intelligence Artificielle (<b>Gemini 2.5 Flash</b>)</p>
+            <p>Bordeaux, France • 2026</p>
+          </div>
+        </div>
+      </div>
+    </body>
+    </html>
+  

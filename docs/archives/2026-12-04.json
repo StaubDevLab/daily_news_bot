@@ -1,0 +1,85 @@
+{
+  "ephemeride": "Sainte Barbara",
+  "global_summary": "L'actualité de ce début de mois est marquée par de fortes secousses sur tous les fronts, de la tech aux parquets NBA. Entre les révélations stratégiques des géants de l'industrie et les performances XXL de nos prodiges sportifs, l'intensité est à son comble. C'est le moment idéal pour canaliser cette énergie débordante et tout donner, que ce soit sur le terrain ou dans vos projets de la semaine !",
+  "running_advice": "Pas de données météo précises aujourd'hui, mais ne cherchez pas d'excuses ! Enfilez vos baskets, allez respirer un grand coup et repoussez vos limites dès que vous en avez l'occasion. Restez hydratés et donnez tout !",
+  "weather_string": "undefined undefined (undefined°C / undefined°C)",
+  "weather_stats": {
+    "temp": "undefined°C",
+    "rain": "undefined%",
+    "uv": "undefined"
+  },
+  "categories": [
+    {
+      "label": "Monde",
+      "emoji": "🌍",
+      "articles": [
+        {
+          "title": "Aveus et stratégies : Jensen Huang se livre",
+          "summary": "Le patron de Nvidia lâche des vérités cruciales sur le marché des puces, redistribuant les cartes de la tech mondiale.",
+          "url": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261203-puces-nvidia-jensen-huang-aux-aveux",
+          "image": "https://s.france24.com/media/display/a440faa0-ef42-11f1-b876-bb901a9e300d/w:1024/p:16x9/Francais-2026-12-03T17-06-48-053Z.jpg"
+        },
+        {
+          "title": "Aéroport John Wayne débaptisé aux États-Unis",
+          "summary": "Un vent de changement souffle outre-Atlantique avec ce débaptisement hautement symbolique qui enflamme le débat public.",
+          "url": "https://www.courrierinternational.com/article/etats-unis-un-aeroport-john-wayne-depabtise-l-ere-woke-2-0-est-arrivee_292457",
+          "image": "https://focus.courrierinternational.com/2026/12/02/0/0/5931/3954/644/0/60/0/4c30b96_ftp-1-79xxdyzqk13c-2026-12-02t005203z-936255843-rc2bzoakxp6t-rtrmadp-3-people-john-wayne-airport.JPG"
+        }
+      ]
+    },
+    {
+      "label": "Sport",
+      "emoji": "⚡",
+      "articles": [
+        {
+          "title": "Wembanyama et les Spurs en mode patron",
+          "summary": "De retour sur les parquets, le prodige français porte San Antonio vers la victoire avec brio.",
+          "url": "https://rmcsport.bfmtv.com/basket/nba/nba-de-retour-victor-wembanyama-porte-les-spurs-avec-dylan-harper_AV-202612030154.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/1DjElOdArGy_WWjdhvuKQtGJebE=/8x29:1048x614/800x0/images/Victor-Wembanyama-lors-de-la-victoire-de-San-Antonio-contre-Toronto-120-109-le-2-decembre-2026-2394851.jpg"
+        },
+        {
+          "title": "Nathan Soliman s'envole vers la NBA",
+          "summary": "Le jeune Français affole les compteurs et s'impose comme le prospect le plus attendu depuis Wembanyama.",
+          "url": "https://rmcsport.bfmtv.com/basket/jeep-elite/l-irresistible-envol-du-crack-nathan-soliman-le-francais-le-plus-attendu-a-la-draft-nba-depuis-wembanyama_AV-202612030694.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/xjWdVw1DlAK11BfdAXdVXOdnSJM=/738x145:2002x856/800x0/images/Nathan-Soliman-lors-d-un-match-de-Bourg-en-Bresse-en-Eurocoupe-le-30-09-2026-2395252.jpg"
+        },
+        {
+          "title": "Le discours fort d'Antoine Dupont",
+          "summary": "Le capitaine des Bleus remobilise ses troupes avant le choc face à l'Afrique du Sud avec une mentalité de vainqueur.",
+          "url": "https://rmcsport.bfmtv.com/rugby/championnat-des-nations/on-va-juste-voir-si-on-a-envie-de-gagner-tous-ensemble-le-discours-fort-de-dupont-avant-france-afrique-du-sud_AV-202612030777.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/sZOHgmej8QBmDRx9iBbH2PaK-fc=/0x0:2048x1152/800x0/images/Antoine-Dupont-lors-de-la-finale-du-Championnat-des-nations-le-29-novembre-2026-2392721.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Tech & Innovation",
+      "emoji": "💻",
+      "articles": [
+        {
+          "title": "Alerte maximale de la NSA sur le chiffrement",
+          "summary": "Une faille critique repérée par l'agence américaine fait trembler la sécurité de tout internet.",
+          "url": "https://www.journaldugeek.com/2026/12/03/oui-cest-tres-grave-pourquoi-lalerte-de-la-nsa-sur-le-chiffrement-fait-elle-trembler-tout-internet/",
+          "image": "https://www.journaldugeek.com/app/uploads/2025/07/code-informatique-1280x853.jpg"
+        },
+        {
+          "title": "Redmagic 12 Pro : la puissance console en poche",
+          "summary": "Le nouveau smartphone gaming débarque pour offrir aux joueurs une expérience mobile sans compromis.",
+          "url": "https://www.bfmtv.com/tech/bons-plans/toute-la-puissance-d-une-console-dans-un-smartphone-le-redmagic-12-pro-vous-fait-jouer-partout_AB-202612030043.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/JWCQyS1aDDBQhKyVKfmkNAdExQE=/0x0:1600x900/800x0/images/La-precommande-du-REDMAGIC-12-Pro-va-ouvrir-soyez-parmi-les-premiers-a-commander-le-smartphone-en-promotion-pour-1-euro-seulement-2383764.jpg"
+        }
+      ]
+    },
+    {
+      "label": "France & Société",
+      "emoji": "🇫🇷",
+      "articles": [
+        {
+          "title": "Un toit pour les fratries en danger",
+          "summary": "Un nouveau projet solidaire voit le jour à L’Isle-sur-le-Doubs pour protéger les frères et sœurs vulnérables.",
+          "url": "https://www.estrepublicain.fr/education/2026/12/03/dans-un-an-les-fratries-en-danger-auront-un-toit-a-l-isle-sur-le-doubs",
+          "image": "https://cdn-s-www.estrepublicain.fr/images/48940978-4110-4101-9B19-DBF6C1F50222/NW_listB/dans-un-an-les-fratries-en-danger-auront-un-toit-a-l-isle-sur-le-doubs-1796321040.jpg"
+        }
+      ]
+    }
+  ]
+}
