@@ -1,0 +1,335 @@
+
+    <!DOCTYPE html>
+    <html lang="fr">
+    <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Votre Brief Matinal - 05/12/2026</title>
+      <style>
+        /* Reset & Base */
+        body { 
+          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+          line-height: 1.6; 
+          color: #374151; 
+          margin: 0; 
+          padding: 0; 
+          background-color: #f3f4f6; 
+        }
+        .wrapper { padding: 40px 20px; }
+        .container { 
+          max-width: 640px; 
+          margin: 0 auto; 
+          background-color: #ffffff; 
+          border-radius: 24px; 
+          overflow: hidden;
+          box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Header */
+        .header { 
+          padding: 50px 30px; 
+          text-align: center; 
+          background: linear-gradient(135deg, #4f46e5 0%, #3b82f6 100%); 
+          color: white; 
+        }
+        .header h1 { 
+          margin: 0; 
+          font-size: 32px; 
+          font-weight: 800;
+          letter-spacing: -1px; 
+        }
+        .header .date { 
+          margin: 10px 0 0; 
+          opacity: 0.9; 
+          font-size: 16px; 
+          font-weight: 500;
+          text-transform: capitalize; 
+        }
+        .weather-badge { 
+          margin-top: 25px; 
+          background: rgba(255,255,255,0.2); 
+          padding: 10px 20px; 
+          border-radius: 9999px; 
+          display: inline-block; 
+          font-weight: 600; 
+          font-size: 14px; 
+          border: 1px solid rgba(255,255,255,0.3); 
+        }
+        
+        /* Highlight Cards (Coach & Summary) */
+        .highlights {
+          padding: 30px 30px 10px;
+          background-color: #fafbfc;
+          border-bottom: 1px solid #f3f4f6;
+        }
+        .card { 
+          border-radius: 16px; 
+          padding: 24px; 
+          margin-bottom: 20px; 
+        }
+        .card-summary { 
+          background: linear-gradient(to right bottom, #f0fdf4, #dcfce7); 
+          border: 1px solid #bbf7d0; 
+          color: #166534;
+        }
+        .card-summary h2 { color: #15803d; }
+        
+        .card-coach { 
+          background: linear-gradient(to right bottom, #fffbeb, #fef3c7); 
+          border: 1px solid #fde68a; 
+          color: #92400e;
+        }
+        .card-coach h2 { color: #b45309; }
+        
+        .card h2 { 
+          margin: 0 0 10px 0; 
+          font-size: 15px; 
+          text-transform: uppercase; 
+          letter-spacing: 1.5px; 
+        }
+        .card p { 
+          margin: 0; 
+          font-size: 16px; 
+          line-height: 1.6;
+        }
+        .card-coach p { font-style: italic; font-weight: 500; }
+
+        /* Categories & Articles */
+        .news-section { padding: 20px 0 30px; }
+        .category-title { 
+          font-size: 22px; 
+          font-weight: 800; 
+          color: #111827; 
+          padding: 0 30px;
+          margin: 30px 0 20px; 
+        }
+        .article-card { 
+          margin: 0 30px 25px;
+          border-radius: 16px;
+          border: 1px solid #e5e7eb;
+          background: #ffffff;
+          overflow: hidden;
+          box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+        }
+        .article-img { 
+          width: 100%; 
+          height: 220px; 
+          object-fit: cover; 
+          background-color: #f3f4f6; 
+          display: block;
+        }
+        .article-content { 
+          padding: 24px; 
+        }
+        .article-title { 
+          font-size: 20px; 
+          font-weight: 700; 
+          margin: 0 0 12px 0; 
+          color: #111827; 
+          line-height: 1.3; 
+        }
+        .article-title a {
+          color: inherit;
+          text-decoration: none;
+        }
+        .article-summary { 
+          color: #4b5563; 
+          font-size: 16px; 
+          margin-bottom: 20px; 
+          line-height: 1.6;
+        }
+        .read-more { 
+          display: inline-block;
+          background-color: #eff6ff;
+          color: #2563eb; 
+          font-weight: 600; 
+          font-size: 14px; 
+          text-decoration: none; 
+          padding: 10px 20px;
+          border-radius: 8px;
+        }
+        
+        /* Footer */
+        .footer { 
+          padding: 40px 30px; 
+          text-align: center; 
+          font-size: 13px; 
+          color: #9ca3af; 
+          background-color: #f9fafb; 
+          border-top: 1px solid #f3f4f6; 
+        }
+        .footer p { margin: 5px 0; }
+        .footer b { color: #6b7280; }
+        
+        /* Web specific for the archive page */
+        .archives-link { margin-top: 15px; color: #6366f1; font-weight: bold; text-decoration: none; display: inline-block; }
+        .archives-link:hover { text-decoration: underline; }
+      </style>
+    </head>
+    <body>
+      <div class="wrapper">
+        <div class="container">
+          <div style="text-align: center; margin-bottom: 15px;">
+            <a href="https://staubdevlab.github.io/daily_news_bot/" style="color: #6b7280; font-size: 13px; text-decoration: underline;">Visionner le contenu sur une page web</a>
+          </div>
+          <div class="header">
+            <h1>🗞️ Votre Brief Matinal</h1>
+            <p class="date">samedi 5 décembre • Saint Gérald</p>
+            <div class="weather-badge">
+              🌧️ Pluie (5.7°C / 8.3°C) &nbsp;|&nbsp; ☀️ UV: 1.85 &nbsp;|&nbsp; 💧 18%
+            </div>
+          </div>
+
+          <div class="highlights">
+            <div class="card card-summary">
+              <h2>☕ L'essentiel du jour</h2>
+              <p>L'actualité de ce jour vibre au rythme de la performance et de l'innovation, portée par des exploits qui marquent les esprits. Sur la scène sportive, le phénomène Victor Wembanyama enflamme la NBA en propulsant les Spurs en demi-finale de la NBA Cup avec une masterclass historique de 40 points, tandis que le XV de France scelle un partenariat d'envergure mondiale avec CMA CGM. Parallèlement, la tech et la recherche repoussent les frontières du possible : des physiciens réussissent l'exploit inédit de faire remonter un faisceau de lumière dans le temps, et l'ISS teste l'audacieuse alternative des satellites en bois.
+
+Cependant, le climat économique et sociétal appelle à la vigilance et à la résilience. Les dirigeants d'entreprise serrent la vis et freinent leurs investissements face à une instabilité persistante, rappelant que chaque défi exige rigueur et anticipation. Que ce soit sur les parquets, dans les laboratoires ou au cœur de la stratégie d'entreprise, le mot d'ordre reste le même : aller de l'avant, repousser ses limites et ne jamais lâcher le cap fixé.</p>
+            </div>
+            
+            <div class="card card-coach">
+              <h2>🏃‍♂️ Le Conseil du Coach</h2>
+              <p>"Avec un thermomètre oscillant entre 5.7°C et 8.3°C et une fine pluie matinale (18% de risque), l'ambiance est fraîche mais idéale pour enfiler ses baskets sans surchauffer ! Enfile une bonne couche technique respirante et une veste imperméable légère. L'heure idéale pour aller chercher ta dose d'endorphines se situe entre 12h00 et 14h00, quand la lumière du jour culmine et que la pluie se fait plus discrète entre le lever (08:25) et le coucher (17:21) du soleil. Pas besoin de crème solaire aujourd'hui avec un indice UV bas à 1.85, mais n'oublie pas l'échauffement : on se motive, on sort de sa zone de confort et on tout donne sur le bitume !"</p>
+            </div>
+          </div>
+
+          <div class="news-section">
+            
+              <div class="category-title">🏅 Sport</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/P6DpYlxygfkv-pj4-RMAGejiHg4=/0x5:768x437/800x0/images/Le-basketteur-francais-Victor-Wembanyama-lors-d-un-match-de-NBA-des-San-Antonio-Spurs-contre-les-Chicago-Bulls-le-11-novembre-2026-a-Chicago-2383987.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://rmcsport.bfmtv.com/basket/nba/nba-cup-auteur-de-40-points-wemby-envoie-les-spurs-en-demi-finale_AV-202612050133.html" target="_blank">Wemby envoie les Spurs en demi-finale de la NBA Cup</a>
+                    </h3>
+                    <p class="article-summary">Auteur d'une prestation XXL de 40 points, Victor Wembanyama qualifie San Antonio pour le dernier carré.</p>
+                    <a href="https://rmcsport.bfmtv.com/basket/nba/nba-cup-auteur-de-40-points-wemby-envoie-les-spurs-en-demi-finale_AV-202612050133.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/WPMkr8vqScmsnGnzeXrfq2dGnn8=/0x36:2048x1188/800x0/images/Theo-Attissogbe-Charles-Ollivon-Maxime-Lamothe-et-Thomas-Ramos-lors-de-la-victoire-du-XV-de-France-en-finale-du-Championnat-des-nations-4-decembre-2026-2396102.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://rmcsport.bfmtv.com/rugby/xv-de-france/un-partenaire-a-empreinte-mondiale-le-groupe-cma-cgm-nouveau-sponsor-maillot-du-xv-de-france_AV-202612050066.html" target="_blank">CMA CGM devient le nouveau sponsor maillot du XV de France</a>
+                    </h3>
+                    <p class="article-summary">Le géant du transport maritime s'engage officiellement aux côtés des Bleus avec une visibilité mondiale.</p>
+                    <a href="https://rmcsport.bfmtv.com/rugby/xv-de-france/un-partenaire-a-empreinte-mondiale-le-groupe-cma-cgm-nouveau-sponsor-maillot-du-xv-de-france_AV-202612050066.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/0XCTkB8pDWFRSXFl6Ou4J1EPZss=/0x0:2048x1152/800x0/images/Klay-Thompson-tire-a-trois-points-lors-du-match-LA-Lakers-Miami-138-117-le-2-novembre-2026-2395543.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://rmcsport.bfmtv.com/basket/nba/nba-klay-thompson-l-autre-splash-brother-dans-la-legende-des-tireurs-a-trois-points_AV-202612040218.html" target="_blank">Klay Thompson entre dans la légende des tireurs à trois points</a>
+                    </h3>
+                    <p class="article-summary">L'autre « Splash Brother » grave son nom un peu plus profondément dans l'histoire de la NBA.</p>
+                    <a href="https://rmcsport.bfmtv.com/basket/nba/nba-klay-thompson-l-autre-splash-brother-dans-la-legende-des-tireurs-a-trois-points_AV-202612040218.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">💡 Tech & Science</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://www.journaldugeek.com/app/uploads/2026/12/Faisceau-de-lumiere-1280x853.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.journaldugeek.com/2026/12/04/pour-premiere-fois-physiciens-reussi-faire-remonter-faisceau-lumiere-temps/" target="_blank">Première mondiale : de la lumière fait demi-tour dans le temps</a>
+                    </h3>
+                    <p class="article-summary">Des physiciens réussissent l'exploit inédit de faire remonter un faisceau lumineux à travers le temps.</p>
+                    <a href="https://www.journaldugeek.com/2026/12/04/pour-premiere-fois-physiciens-reussi-faire-remonter-faisceau-lumiere-temps/" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://www.journaldugeek.com/app/uploads/2026/12/LignoSat-1280x853.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.journaldugeek.com/2026/12/04/fabriquer-satellites-bois-plutot-aluminium-lequipage-liss-teste-idee-lexperience-arbosat/" target="_blank">L'ISS teste la fabrication de satellites en bois</a>
+                    </h3>
+                    <p class="article-summary">L'expérience ArboSat explore l'utilisation du bois pour remplacer l'aluminium et révolutionner l'industrie spatiale.</p>
+                    <a href="https://www.journaldugeek.com/2026/12/04/fabriquer-satellites-bois-plutot-aluminium-lequipage-liss-teste-idee-lexperience-arbosat/" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://cdn.overlord.media/anssi_logo_accueil_ia_cryptographie_post_quantique_2030_cc97f3efd8.webp" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030" target="_blank">L'ANSII accélère la transition post-quantique face aux menaces</a>
+                    </h3>
+                    <p class="article-summary">Face aux risques combinés de l'IA et de la cryptographie, l'organisme appelle à une mise à niveau d'urgence.</p>
+                    <a href="https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">📈 Business & Économie</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://i.f1g.fr/media/cms/3000x2003_crop/2026/12/04/ba5b3af063ab86a4f4c0939d7fbdc80484271dcd9a3218353df8fc5701ec3060.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.lefigaro.fr/societes/on-ne-voit-pas-la-lumiere-au-bout-du-tunnel-face-a-l-instabilite-les-dirigeants-d-entreprises-freinent-leurs-investissements-20261204" target="_blank">Incertitude économique : les entreprises freinent leurs investissements</a>
+                    </h3>
+                    <p class="article-summary">Face à l'instabilité ambiante, les dirigeants adoptent la prudence et retiennent leurs budgets d'investissement.</p>
+                    <a href="https://www.lefigaro.fr/societes/on-ne-voit-pas-la-lumiere-au-bout-du-tunnel-face-a-l-instabilite-les-dirigeants-d-entreprises-freinent-leurs-investissements-20261204" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://cdn-s-www.vosgesmatin.fr/images/6F5FD03C-BA07-4995-96B5-AF3446D1EDAF/NW_listB/le-loup-mal-aime-d-intermarche-fait-son-retour-avec-une-nouvelle-publicite-diffusee-samedi-1796405032.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.vosgesmatin.fr/economie/2026/12/04/le-loup-mal-aime-d-intermarche-fait-son-retour-avec-une-nouvelle-publicite-diffusee-samedi" target="_blank">Le loup « mal-aimé » d'Intermarché fait son grand retour publicitaire</a>
+                    </h3>
+                    <p class="article-summary">La célèbre campagne publicitaire de l'enseigne revient sur les écrans ce samedi pour marquer les esprits.</p>
+                    <a href="https://www.vosgesmatin.fr/economie/2026/12/04/le-loup-mal-aime-d-intermarche-fait-son-retour-avec-une-nouvelle-publicite-diffusee-samedi" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">🌍 Monde & Société</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://s.france24.com/media/display/e429ce66-f00b-11f1-9b63-bb901a9e300d/w:1024/p:16x9/1bc8329d223559592e252054c27d1189e4bd2d92.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.france24.com/fr/am%C3%A9riques/20261204-cuba-un-avion-lance-sur-la-havane-des-tracts-appelant-%C3%A0-des-%C3%A9lections" target="_blank">Cuba : des tracts aériens réclament des élections à La Havane</a>
+                    </h3>
+                    <p class="article-summary">Un avion mystérieux a survolé la capitale cubaine pour lâcher des appels directs à la démocratie.</p>
+                    <a href="https://www.france24.com/fr/am%C3%A9riques/20261204-cuba-un-avion-lance-sur-la-havane-des-tracts-appelant-%C3%A0-des-%C3%A9lections" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://s.france24.com/media/display/7f41a200-ef28-11f1-b0d7-abf6b28f8633/w:1024/p:16x9/FANNY-J-MINIATURE-YT.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.france24.com/fr/%C3%A9missions/l%C3%A9gendes-urbaines/20261204-fanny-j-la-diva-du-zouk" target="_blank">Hommage à Fanny J, la reine incontestée du zouk</a>
+                    </h3>
+                    <p class="article-summary">Portrait vibrant de la diva caribéenne qui continue de faire vibrer les passionnés de musiques urbaines.</p>
+                    <a href="https://www.france24.com/fr/%C3%A9missions/l%C3%A9gendes-urbaines/20261204-fanny-j-la-diva-du-zouk" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+          </div>
+
+          <div class="footer">
+            <p>Généré avec l'Intelligence Artificielle (<b>Gemini 2.5 Flash</b>)</p>
+            <p>Bordeaux, France • 2026</p>
+          </div>
+        </div>
+      </div>
+    </body>
+    </html>
+  
