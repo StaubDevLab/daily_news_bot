@@ -1,8 +1,8 @@
 {
   "ephemeride": "Saint Gérald",
-  "global_summary": "L'actualité de ce jour vibre au rythme de la performance et de l'innovation, portée par des exploits qui marquent les esprits. Sur la scène sportive, le phénomène Victor Wembanyama enflamme la NBA en propulsant les Spurs en demi-finale de la NBA Cup avec une masterclass historique de 40 points, tandis que le XV de France scelle un partenariat d'envergure mondiale avec CMA CGM. Parallèlement, la tech et la recherche repoussent les frontières du possible : des physiciens réussissent l'exploit inédit de faire remonter un faisceau de lumière dans le temps, et l'ISS teste l'audacieuse alternative des satellites en bois.\n\nCependant, le climat économique et sociétal appelle à la vigilance et à la résilience. Les dirigeants d'entreprise serrent la vis et freinent leurs investissements face à une instabilité persistante, rappelant que chaque défi exige rigueur et anticipation. Que ce soit sur les parquets, dans les laboratoires ou au cœur de la stratégie d'entreprise, le mot d'ordre reste le même : aller de l'avant, repousser ses limites et ne jamais lâcher le cap fixé.",
-  "running_advice": "Avec un thermomètre oscillant entre 5.7°C et 8.3°C et une fine pluie matinale (18% de risque), l'ambiance est fraîche mais idéale pour enfiler ses baskets sans surchauffer ! Enfile une bonne couche technique respirante et une veste imperméable légère. L'heure idéale pour aller chercher ta dose d'endorphines se situe entre 12h00 et 14h00, quand la lumière du jour culmine et que la pluie se fait plus discrète entre le lever (08:25) et le coucher (17:21) du soleil. Pas besoin de crème solaire aujourd'hui avec un indice UV bas à 1.85, mais n'oublie pas l'échauffement : on se motive, on sort de sa zone de confort et on tout donne sur le bitume !",
-  "weather_string": "🌧️ Pluie (5.7°C / 8.3°C)",
+  "global_summary": "L'actualité de ce jour vibre au rythme des performances d'exception et des grands défis technologiques et géopolitiques. Sur les terrains de sport, la jeunesse française brille à l'image d'un Victor Wembanyama irrésistible en NBA, tandis que le XV de France sécurise de nouveaux partenariats d'envergure internationale. \n\nParallèlement, la scène internationale et économique fait face à des tensions persistantes, poussant les entreprises à la prudence face à l'instabilité. Mais l'innovation reste en marche, entre la transition post-quantique en cybersécurité et les paris spatiaux novateurs, prouvant que l'audace demeure notre meilleur moteur pour avancer.",
+  "running_advice": "Équipe-toi bien, champion ! Avec une fraîcheur matinale oscillant entre 5.3°C et 8.3°C et une petite pluie fine (18% de risque), c'est une météo typiquement tonique pour aller chercher ta dose d'endorphines. Pour éviter les averses les plus tenaces et profiter d'un jour sans soleil tapant (indice UV doux à 1.85), chausse tes baskets entre 12h00 et 14h00 lors d'une belle fenêtre de tir. Pas de protection solaire nécessaire aujourd'hui, mais enfile une bonne couche technique imperméable. Rien ne t'arrête, va transpirer tes objectifs !",
+  "weather_string": "🌧️ Pluie (5.3°C / 8.3°C)",
   "weather_stats": {
     "temp": "8.3°C",
     "rain": "18%",
@@ -15,81 +15,111 @@
       "articles": [
         {
           "title": "Wemby envoie les Spurs en demi-finale de la NBA Cup",
-          "summary": "Auteur d'une prestation XXL de 40 points, Victor Wembanyama qualifie San Antonio pour le dernier carré.",
+          "summary": "Auteur d'une masterclass de 40 points, le prodige français porte San Antonio vers les sommets.",
           "url": "https://rmcsport.bfmtv.com/basket/nba/nba-cup-auteur-de-40-points-wemby-envoie-les-spurs-en-demi-finale_AV-202612050133.html",
           "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/P6DpYlxygfkv-pj4-RMAGejiHg4=/0x5:768x437/800x0/images/Le-basketteur-francais-Victor-Wembanyama-lors-d-un-match-de-NBA-des-San-Antonio-Spurs-contre-les-Chicago-Bulls-le-11-novembre-2026-a-Chicago-2383987.jpg"
         },
         {
           "title": "CMA CGM devient le nouveau sponsor maillot du XV de France",
-          "summary": "Le géant du transport maritime s'engage officiellement aux côtés des Bleus avec une visibilité mondiale.",
+          "summary": "Le géant du transport maritime s'engage officiellement aux côtés des Bleus pour une visibilité mondiale.",
           "url": "https://rmcsport.bfmtv.com/rugby/xv-de-france/un-partenaire-a-empreinte-mondiale-le-groupe-cma-cgm-nouveau-sponsor-maillot-du-xv-de-france_AV-202612050066.html",
           "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/WPMkr8vqScmsnGnzeXrfq2dGnn8=/0x36:2048x1188/800x0/images/Theo-Attissogbe-Charles-Ollivon-Maxime-Lamothe-et-Thomas-Ramos-lors-de-la-victoire-du-XV-de-France-en-finale-du-Championnat-des-nations-4-decembre-2026-2396102.jpg"
         },
         {
-          "title": "Klay Thompson entre dans la légende des tireurs à trois points",
-          "summary": "L'autre « Splash Brother » grave son nom un peu plus profondément dans l'histoire de la NBA.",
+          "title": "Klay Thompson entre dans la légende des snipers à trois points",
+          "summary": "L'autre 'Splash Brother' grave un peu plus son nom au panthéon des shooteurs d'élite en NBA.",
           "url": "https://rmcsport.bfmtv.com/basket/nba/nba-klay-thompson-l-autre-splash-brother-dans-la-legende-des-tireurs-a-trois-points_AV-202612040218.html",
           "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/0XCTkB8pDWFRSXFl6Ou4J1EPZss=/0x0:2048x1152/800x0/images/Klay-Thompson-tire-a-trois-points-lors-du-match-LA-Lakers-Miami-138-117-le-2-novembre-2026-2395543.jpg"
         }
       ]
     },
     {
-      "label": "Tech & Science",
-      "emoji": "💡",
+      "label": "Tech",
+      "emoji": "💻",
       "articles": [
         {
-          "title": "Première mondiale : de la lumière fait demi-tour dans le temps",
-          "summary": "Des physiciens réussissent l'exploit inédit de faire remonter un faisceau lumineux à travers le temps.",
-          "url": "https://www.journaldugeek.com/2026/12/04/pour-premiere-fois-physiciens-reussi-faire-remonter-faisceau-lumiere-temps/",
-          "image": "https://www.journaldugeek.com/app/uploads/2026/12/Faisceau-de-lumiere-1280x853.jpg"
+          "title": "L'ANSII accélère la transition cryptographique post-quantique",
+          "summary": "Face aux menaces de l'IA, l'agence appelle les acteurs de la cybersécurité à sécuriser l'horizon 2030.",
+          "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030",
+          "image": "https://cdn.overlord.media/anssi_logo_accueil_ia_cryptographie_post_quantique_2030_cc97f3efd8.webp"
         },
         {
-          "title": "L'ISS teste la fabrication de satellites en bois",
-          "summary": "L'expérience ArboSat explore l'utilisation du bois pour remplacer l'aluminium et révolutionner l'industrie spatiale.",
+          "title": "Des satellites en bois bientôt dans l'espace ?",
+          "summary": "L'équipage de l'ISS teste l'expérience ArboSat pour remplacer l'aluminium par des structures écologiques.",
           "url": "https://www.journaldugeek.com/2026/12/04/fabriquer-satellites-bois-plutot-aluminium-lequipage-liss-teste-idee-lexperience-arbosat/",
           "image": "https://www.journaldugeek.com/app/uploads/2026/12/LignoSat-1280x853.jpg"
         },
         {
-          "title": "L'ANSII accélère la transition post-quantique face aux menaces",
-          "summary": "Face aux risques combinés de l'IA et de la cryptographie, l'organisme appelle à une mise à niveau d'urgence.",
-          "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030",
-          "image": "https://cdn.overlord.media/anssi_logo_accueil_ia_cryptographie_post_quantique_2030_cc97f3efd8.webp"
+          "title": "Première historique : un faisceau lumineux fait 'remonter' le temps",
+          "summary": "Des physiciens réussissent l'exploit inédit de faire voyager de la lumière à rebours temporellement.",
+          "url": "https://www.journaldugeek.com/2026/12/04/pour-premiere-fois-physiciens-reussi-faire-remonter-faisceau-lumiere-temps/",
+          "image": "https://www.journaldugeek.com/app/uploads/2026/12/Faisceau-de-lumiere-1280x853.jpg"
         }
       ]
     },
     {
-      "label": "Business & Économie",
+      "label": "Monde",
+      "emoji": "🌍",
+      "articles": [
+        {
+          "title": "Cuba : un avion lâche des tracts appelant à des élections",
+          "summary": "Une action aérienne inédite bouscule la capitale cubaine pour réclamer un scrutin démocratique.",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261204-cuba-un-avion-lance-sur-la-havane-des-tracts-appelant-%C3%A0-des-%C3%A9lections",
+          "image": "https://s.france24.com/media/display/e429ce66-f00b-11f1-9b63-bb901a9e300d/w:1024/p:16x9/1bc8329d223559592e252054c27d1189e4bd2d92.jpg"
+        },
+        {
+          "title": "Fanny J, portrait de la diva incontestée du zouk",
+          "summary": "Immersion dans la carrière de l'artiste qui fait battre le cœur des fans de musiques caribéennes.",
+          "url": "https://www.france24.com/fr/%C3%A9missions/l%C3%A9gendes-urbaines/20261204-fanny-j-la-diva-du-zouk",
+          "image": "https://s.france24.com/media/display/7f41a200-ef28-11f1-b0d7-abf6b28f8633/w:1024/p:16x9/FANNY-J-MINIATURE-YT.jpg"
+        },
+        {
+          "title": "Frédéric Chatillon, l'ombre néofasciste persistante au RN",
+          "summary": "Enquête sur les réseaux et l'influence sulfureuse qui pèsent encore dans les affaires du parti.",
+          "url": "https://www.nouvelobs.com/politique/20261204.OBS138266/frederic-chatillon-l-epine-neofasciste-dans-les-affaires-du-rn.html",
+          "image": "https://focus.nouvelobs.com/2026/12/04/283/585/4286/2857/0/0/60/0/3291940_upload-1-h79gcxf8c8a3-afp-20180311-hl-ycastanier-506988-v1-highres-16thcongressoffrontnationalinlille.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Business",
       "emoji": "📈",
       "articles": [
         {
-          "title": "Incertitude économique : les entreprises freinent leurs investissements",
-          "summary": "Face à l'instabilité ambiante, les dirigeants adoptent la prudence et retiennent leurs budgets d'investissement.",
+          "title": "Incertitude économique : les dirigeants freinent leurs investissements",
+          "summary": "Entre manque de visibilité et instabilité ambiante, le patronat adopte une posture de repli prudent.",
           "url": "https://www.lefigaro.fr/societes/on-ne-voit-pas-la-lumiere-au-bout-du-tunnel-face-a-l-instabilite-les-dirigeants-d-entreprises-freinent-leurs-investissements-20261204",
           "image": "https://i.f1g.fr/media/cms/3000x2003_crop/2026/12/04/ba5b3af063ab86a4f4c0939d7fbdc80484271dcd9a3218353df8fc5701ec3060.jpg"
         },
         {
-          "title": "Le loup « mal-aimé » d'Intermarché fait son grand retour publicitaire",
-          "summary": "La célèbre campagne publicitaire de l'enseigne revient sur les écrans ce samedi pour marquer les esprits.",
+          "title": "Le 'loup mal-aimé' d'Intermarché fait son grand retour",
+          "summary": "La célèbre enseigne relance sa campagne publicitaire émouvante dès ce week-end sur les écrans.",
           "url": "https://www.vosgesmatin.fr/economie/2026/12/04/le-loup-mal-aime-d-intermarche-fait-son-retour-avec-une-nouvelle-publicite-diffusee-samedi",
           "image": "https://cdn-s-www.vosgesmatin.fr/images/6F5FD03C-BA07-4995-96B5-AF3446D1EDAF/NW_listB/le-loup-mal-aime-d-intermarche-fait-son-retour-avec-une-nouvelle-publicite-diffusee-samedi-1796405032.jpg"
         }
       ]
     },
     {
-      "label": "Monde & Société",
-      "emoji": "🌍",
+      "label": "France",
+      "emoji": "🇫🇷",
       "articles": [
         {
-          "title": "Cuba : des tracts aériens réclament des élections à La Havane",
-          "summary": "Un avion mystérieux a survolé la capitale cubaine pour lâcher des appels directs à la démocratie.",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261204-cuba-un-avion-lance-sur-la-havane-des-tracts-appelant-%C3%A0-des-%C3%A9lections",
-          "image": "https://s.france24.com/media/display/e429ce66-f00b-11f1-9b63-bb901a9e300d/w:1024/p:16x9/1bc8329d223559592e252054c27d1189e4bd2d92.jpg"
+          "title": "Disparition de Guy Coponet, survivant de Saint-Étienne-du-Rouvray",
+          "summary": "La nation pleure la perte de l'une des figures poignantes et résilientes de l'attentat tragique de 2016.",
+          "url": "https://actu.fr/normandie/saint-etienne-du-rouvray_76575/guy-coponet-survivant-de-l-attentat-de-saint-etienne-du-rouvray-est-decede_65142136.html",
+          "image": "https://static.actu.fr/uploads/2026/12/guy-coponet-deces-attentat-saint-etienne-du-rouvray-1024x557.png"
         },
         {
-          "title": "Hommage à Fanny J, la reine incontestée du zouk",
-          "summary": "Portrait vibrant de la diva caribéenne qui continue de faire vibrer les passionnés de musiques urbaines.",
-          "url": "https://www.france24.com/fr/%C3%A9missions/l%C3%A9gendes-urbaines/20261204-fanny-j-la-diva-du-zouk",
-          "image": "https://s.france24.com/media/display/7f41a200-ef28-11f1-b0d7-abf6b28f8633/w:1024/p:16x9/FANNY-J-MINIATURE-YT.jpg"
+          "title": "Mobilisation générale pour sauver le train dans les Deux-Sèvres",
+          "summary": "Élus et usagers unissent leurs voix pour défendre farouchement la ligne ferroviaire locale menacée.",
+          "url": "https://www.lanouvellerepublique.fr/bressuire/le-combat-n-est-pas-perdu-d-avance-le-cri-du-coeur-des-elus-et-des-usagers-pour-sauver-le-train-dans-le-nord-des-deux-sevres-1796407495",
+          "image": "https://images.lanouvellerepublique.fr/image/upload/v1796402481/6b1300c51400d4f01d8b4654"
+        },
+        {
+          "title": "Tout savoir sur Hanouka, la fête des lumières juive",
+          "summary": "Traditions, histoire et spiritualité : plongée au cœur de cette célébration chaleureuse et familiale.",
+          "url": "https://www.sortiraparis.com/actualites/a-paris/articles/265898-que-fete-t-on-a-hanouka-histoire-et-signification-de-cette-fete-des-lumieres-juive",
+          "image": "https://cdn.sortiraparis.com/images/800/88384/707194-que-fete-t-on-a-hanouka-histoire-et-signification-de-la-fete-des-lumieres-juive.jpg"
         }
       ]
     }
