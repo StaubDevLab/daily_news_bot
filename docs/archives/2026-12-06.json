@@ -1,0 +1,85 @@
+{
+  "ephemeride": "Saint Nicolas",
+  "global_summary": "En ce jour de Saint Nicolas, l'actualité internationale reste dominée par les tensions en Ukraine, où les frappes persistent tandis que la France réaffirme son engagement auprès de l'Otan en Estonie. Sur le plan national, la solidarité bat son plein avec une forte mobilisation pour le Téléthon, rappelant l'importance de l'engagement citoyen face aux défis de saison.\n\nCôté sport, l'excellence française brille de mille feux : le prodige Victor Wembanyama enflamme la NBA en envoyant les Spurs en demi-finale de la NBA Cup avec une performance XXL de 40 points. Entre innovations technologiques européennes et exploits sur les parquets, gardons le cap et l'énergie nécessaires pour performer dans nos propres objectifs !",
+  "running_advice": "La météo affiche une fraîcheur revigorante entre 3,7°C et 6,6°C. Même si le ciel est indiqué pluvieux, la probabilité de pluie est à 0% : c'est le signal vert pour enfiler vos baskets sans craindre l'averse ! L'indice UV de 2 ne nécessite pas de protection solaire particulière. Pour profiter d'une luminosité optimale entre le lever du soleil à 08h26 et son coucher à 17h21, visez une sortie en milieu de journée, vers 13h00, pour faire le plein de vitamines et booster votre cardio. Allez, on chausse et on avance !",
+  "weather_string": "🌧️ Pluie (3.7°C / 6.6°C)",
+  "weather_stats": {
+    "temp": "6.6°C",
+    "rain": "0%",
+    "uv": "2"
+  },
+  "categories": [
+    {
+      "label": "Monde",
+      "emoji": "🌍",
+      "articles": [
+        {
+          "title": "Frappes et tensions persistantes en Ukraine",
+          "summary": "De nouvelles frappes russes font des victimes en Ukraine, illustrant la tension continue qui pèse sur le pays.",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-frappes-russes-font-au-moins-huit-morts-en-ukraine_8316234.html",
+          "image": "https://www.franceinfo.fr/pictures/lbxwvDtqllaH57VvqG0nTyKoJwk/0x346:6652x4088/432x243/filters:format(jpg)/2026/12/05/6b1444168df78699997914.jpg"
+        },
+        {
+          "title": "La France engagée dans des exercices de l'Otan",
+          "summary": "Face à la menace russe, l'armée française participe activement à des manœuvres militaires en Estonie sous mandat de l'Otan.",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-menace-russe-la-france-participe-%C3%A0-des-exercices-militaires-en-estonie-sous-mandat-de-l-otan",
+          "image": "https://s.france24.com/media/display/1328f808-f0d0-11f1-a8f6-7347ce762d59/w:1024/p:16x9/FR-20261205-180703-180946-CS.jpg"
+        }
+      ]
+    },
+    {
+      "label": "France",
+      "emoji": "🇫🇷",
+      "articles": [
+        {
+          "title": "Forte mobilisation populaire pour le Téléthon",
+          "summary": "Châtellerault et de nombreuses communes françaises se mobilisent avec émotion et générosité pour soutenir le Téléthon.",
+          "url": "https://www.lanouvellerepublique.fr/chatellerault/une-miss-emue-un-jeune-pompier-courageux-et-des-dons-la-belle-mobilisation-de-toute-une-ville-pour-le-telethon-a-chatellerault-1796493789",
+          "image": "https://images.lanouvellerepublique.fr/image/upload/v1796493790/6b1451dbe33d404f668b4598"
+        }
+      ]
+    },
+    {
+      "label": "Tech",
+      "emoji": "💻",
+      "articles": [
+        {
+          "title": "Immersion dans la première fusée réutilisable européenne",
+          "summary": "RTL nous entraîne dans l'Eure sur le site de MaiaSpace pour découvrir les prototypes du futur lanceur spatial réutilisable.",
+          "url": "https://www.rtl.fr/actu/economie-consommation/la-premiere-fusee-europeenne-reutilisable-rtl-en-immersion-sur-le-site-de-maiaspace-dans-l-eure-ou-sont-construits-les-premiers-prototypes-7900704167",
+          "image": "https://images.rtl.fr/~c/1200v800/rtl/www/1885229-le-mini-lanceur-spatial-reutilisable-de-maiaspace.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Business",
+      "emoji": "📈",
+      "articles": [
+        {
+          "title": "Vol insolite de 300 kg de tommes en Haute-Savoie",
+          "summary": "À trois semaines de Noël, une ferme de Haute-Savoie déplore le vol de 300 kilogrammes de fromage.",
+          "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/05/trois-semaines-avant-noel-300-kg-de-tommes-voles-dans-une-ferme",
+          "image": "https://cdn-s-www.ledauphine.com/images/5DD09732-1A89-40A5-B011-57728B237A69/NW_listB/trois-semaines-avant-noel-300-kg-de-tommes-voles-dans-une-ferme-1796492920.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Sport",
+      "emoji": "🏅",
+      "articles": [
+        {
+          "title": "Wembanyama envoie les Spurs en demies avec 40 points !",
+          "summary": "Auteur d'une prestation stratosphérique de 40 points, Victor Wembanyama porte San Antonio vers les demi-finales de la NBA Cup.",
+          "url": "https://rmcsport.bfmtv.com/basket/nba/nba-cup-auteur-de-40-points-wemby-envoie-les-spurs-en-demi-finale_AV-202612050133.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/P6DpYlxygfkv-pj4-RMAGejiHg4=/0x5:768x437/800x0/images/Le-basketteur-francais-Victor-Wembanyama-lors-d-un-match-de-NBA-des-San-Antonio-Spurs-contre-les-Chicago-Bulls-le-11-novembre-2026-a-Chicago-2383987.jpg"
+        },
+        {
+          "title": "Urios pousse un coup de gueule après la victoire de Clermont",
+          "summary": "Jono Urios n'a pas mâché ses mots après le succès étriqué de Clermont sur la pelouse de l'USAP.",
+          "url": "https://rmcsport.bfmtv.com/rugby/top-14/video-usap-16-17-clermont-un-massage-a-toutes-les-pipes-sulfate-urios_VN-202612050410.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/14c9_e9cTz8-qvjLs2dsooucSyI=/0x0:1280x720/800x0/images/USAP-16-17-Clermont-Un-massage-a-toutes-les-pipes-sulfate-Urios-2396432.jpg"
+        }
+      ]
+    }
+  ]
+}

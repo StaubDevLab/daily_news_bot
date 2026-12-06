@@ -1,0 +1,306 @@
+
+    <!DOCTYPE html>
+    <html lang="fr">
+    <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Votre Brief Matinal - 06/12/2026</title>
+      <style>
+        /* Reset & Base */
+        body { 
+          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+          line-height: 1.6; 
+          color: #374151; 
+          margin: 0; 
+          padding: 0; 
+          background-color: #f3f4f6; 
+        }
+        .wrapper { padding: 40px 20px; }
+        .container { 
+          max-width: 640px; 
+          margin: 0 auto; 
+          background-color: #ffffff; 
+          border-radius: 24px; 
+          overflow: hidden;
+          box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Header */
+        .header { 
+          padding: 50px 30px; 
+          text-align: center; 
+          background: linear-gradient(135deg, #4f46e5 0%, #3b82f6 100%); 
+          color: white; 
+        }
+        .header h1 { 
+          margin: 0; 
+          font-size: 32px; 
+          font-weight: 800;
+          letter-spacing: -1px; 
+        }
+        .header .date { 
+          margin: 10px 0 0; 
+          opacity: 0.9; 
+          font-size: 16px; 
+          font-weight: 500;
+          text-transform: capitalize; 
+        }
+        .weather-badge { 
+          margin-top: 25px; 
+          background: rgba(255,255,255,0.2); 
+          padding: 10px 20px; 
+          border-radius: 9999px; 
+          display: inline-block; 
+          font-weight: 600; 
+          font-size: 14px; 
+          border: 1px solid rgba(255,255,255,0.3); 
+        }
+        
+        /* Highlight Cards (Coach & Summary) */
+        .highlights {
+          padding: 30px 30px 10px;
+          background-color: #fafbfc;
+          border-bottom: 1px solid #f3f4f6;
+        }
+        .card { 
+          border-radius: 16px; 
+          padding: 24px; 
+          margin-bottom: 20px; 
+        }
+        .card-summary { 
+          background: linear-gradient(to right bottom, #f0fdf4, #dcfce7); 
+          border: 1px solid #bbf7d0; 
+          color: #166534;
+        }
+        .card-summary h2 { color: #15803d; }
+        
+        .card-coach { 
+          background: linear-gradient(to right bottom, #fffbeb, #fef3c7); 
+          border: 1px solid #fde68a; 
+          color: #92400e;
+        }
+        .card-coach h2 { color: #b45309; }
+        
+        .card h2 { 
+          margin: 0 0 10px 0; 
+          font-size: 15px; 
+          text-transform: uppercase; 
+          letter-spacing: 1.5px; 
+        }
+        .card p { 
+          margin: 0; 
+          font-size: 16px; 
+          line-height: 1.6;
+        }
+        .card-coach p { font-style: italic; font-weight: 500; }
+
+        /* Categories & Articles */
+        .news-section { padding: 20px 0 30px; }
+        .category-title { 
+          font-size: 22px; 
+          font-weight: 800; 
+          color: #111827; 
+          padding: 0 30px;
+          margin: 30px 0 20px; 
+        }
+        .article-card { 
+          margin: 0 30px 25px;
+          border-radius: 16px;
+          border: 1px solid #e5e7eb;
+          background: #ffffff;
+          overflow: hidden;
+          box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+        }
+        .article-img { 
+          width: 100%; 
+          height: 220px; 
+          object-fit: cover; 
+          background-color: #f3f4f6; 
+          display: block;
+        }
+        .article-content { 
+          padding: 24px; 
+        }
+        .article-title { 
+          font-size: 20px; 
+          font-weight: 700; 
+          margin: 0 0 12px 0; 
+          color: #111827; 
+          line-height: 1.3; 
+        }
+        .article-title a {
+          color: inherit;
+          text-decoration: none;
+        }
+        .article-summary { 
+          color: #4b5563; 
+          font-size: 16px; 
+          margin-bottom: 20px; 
+          line-height: 1.6;
+        }
+        .read-more { 
+          display: inline-block;
+          background-color: #eff6ff;
+          color: #2563eb; 
+          font-weight: 600; 
+          font-size: 14px; 
+          text-decoration: none; 
+          padding: 10px 20px;
+          border-radius: 8px;
+        }
+        
+        /* Footer */
+        .footer { 
+          padding: 40px 30px; 
+          text-align: center; 
+          font-size: 13px; 
+          color: #9ca3af; 
+          background-color: #f9fafb; 
+          border-top: 1px solid #f3f4f6; 
+        }
+        .footer p { margin: 5px 0; }
+        .footer b { color: #6b7280; }
+        
+        /* Web specific for the archive page */
+        .archives-link { margin-top: 15px; color: #6366f1; font-weight: bold; text-decoration: none; display: inline-block; }
+        .archives-link:hover { text-decoration: underline; }
+      </style>
+    </head>
+    <body>
+      <div class="wrapper">
+        <div class="container">
+          <div style="text-align: center; margin-bottom: 15px;">
+            <a href="https://staubdevlab.github.io/daily_news_bot/" style="color: #6b7280; font-size: 13px; text-decoration: underline;">Visionner le contenu sur une page web</a>
+          </div>
+          <div class="header">
+            <h1>🗞️ Votre Brief Matinal</h1>
+            <p class="date">dimanche 6 décembre • Saint Nicolas</p>
+            <div class="weather-badge">
+              🌧️ Pluie (3.7°C / 6.6°C) &nbsp;|&nbsp; ☀️ UV: 2 &nbsp;|&nbsp; 💧 0%
+            </div>
+          </div>
+
+          <div class="highlights">
+            <div class="card card-summary">
+              <h2>☕ L'essentiel du jour</h2>
+              <p>En ce jour de Saint Nicolas, l'actualité internationale reste dominée par les tensions en Ukraine, où les frappes persistent tandis que la France réaffirme son engagement auprès de l'Otan en Estonie. Sur le plan national, la solidarité bat son plein avec une forte mobilisation pour le Téléthon, rappelant l'importance de l'engagement citoyen face aux défis de saison.
+
+Côté sport, l'excellence française brille de mille feux : le prodige Victor Wembanyama enflamme la NBA en envoyant les Spurs en demi-finale de la NBA Cup avec une performance XXL de 40 points. Entre innovations technologiques européennes et exploits sur les parquets, gardons le cap et l'énergie nécessaires pour performer dans nos propres objectifs !</p>
+            </div>
+            
+            <div class="card card-coach">
+              <h2>🏃‍♂️ Le Conseil du Coach</h2>
+              <p>"La météo affiche une fraîcheur revigorante entre 3,7°C et 6,6°C. Même si le ciel est indiqué pluvieux, la probabilité de pluie est à 0% : c'est le signal vert pour enfiler vos baskets sans craindre l'averse ! L'indice UV de 2 ne nécessite pas de protection solaire particulière. Pour profiter d'une luminosité optimale entre le lever du soleil à 08h26 et son coucher à 17h21, visez une sortie en milieu de journée, vers 13h00, pour faire le plein de vitamines et booster votre cardio. Allez, on chausse et on avance !"</p>
+            </div>
+          </div>
+
+          <div class="news-section">
+            
+              <div class="category-title">🌍 Monde</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://www.franceinfo.fr/pictures/lbxwvDtqllaH57VvqG0nTyKoJwk/0x346:6652x4088/432x243/filters:format(jpg)/2026/12/05/6b1444168df78699997914.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-frappes-russes-font-au-moins-huit-morts-en-ukraine_8316234.html" target="_blank">Frappes et tensions persistantes en Ukraine</a>
+                    </h3>
+                    <p class="article-summary">De nouvelles frappes russes font des victimes en Ukraine, illustrant la tension continue qui pèse sur le pays.</p>
+                    <a href="https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-frappes-russes-font-au-moins-huit-morts-en-ukraine_8316234.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://s.france24.com/media/display/1328f808-f0d0-11f1-a8f6-7347ce762d59/w:1024/p:16x9/FR-20261205-180703-180946-CS.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.france24.com/fr/vid%C3%A9o/20261205-menace-russe-la-france-participe-%C3%A0-des-exercices-militaires-en-estonie-sous-mandat-de-l-otan" target="_blank">La France engagée dans des exercices de l'Otan</a>
+                    </h3>
+                    <p class="article-summary">Face à la menace russe, l'armée française participe activement à des manœuvres militaires en Estonie sous mandat de l'Otan.</p>
+                    <a href="https://www.france24.com/fr/vid%C3%A9o/20261205-menace-russe-la-france-participe-%C3%A0-des-exercices-militaires-en-estonie-sous-mandat-de-l-otan" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">🇫🇷 France</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://images.lanouvellerepublique.fr/image/upload/v1796493790/6b1451dbe33d404f668b4598" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.lanouvellerepublique.fr/chatellerault/une-miss-emue-un-jeune-pompier-courageux-et-des-dons-la-belle-mobilisation-de-toute-une-ville-pour-le-telethon-a-chatellerault-1796493789" target="_blank">Forte mobilisation populaire pour le Téléthon</a>
+                    </h3>
+                    <p class="article-summary">Châtellerault et de nombreuses communes françaises se mobilisent avec émotion et générosité pour soutenir le Téléthon.</p>
+                    <a href="https://www.lanouvellerepublique.fr/chatellerault/une-miss-emue-un-jeune-pompier-courageux-et-des-dons-la-belle-mobilisation-de-toute-une-ville-pour-le-telethon-a-chatellerault-1796493789" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">💻 Tech</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://images.rtl.fr/~c/1200v800/rtl/www/1885229-le-mini-lanceur-spatial-reutilisable-de-maiaspace.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.rtl.fr/actu/economie-consommation/la-premiere-fusee-europeenne-reutilisable-rtl-en-immersion-sur-le-site-de-maiaspace-dans-l-eure-ou-sont-construits-les-premiers-prototypes-7900704167" target="_blank">Immersion dans la première fusée réutilisable européenne</a>
+                    </h3>
+                    <p class="article-summary">RTL nous entraîne dans l'Eure sur le site de MaiaSpace pour découvrir les prototypes du futur lanceur spatial réutilisable.</p>
+                    <a href="https://www.rtl.fr/actu/economie-consommation/la-premiere-fusee-europeenne-reutilisable-rtl-en-immersion-sur-le-site-de-maiaspace-dans-l-eure-ou-sont-construits-les-premiers-prototypes-7900704167" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">📈 Business</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://cdn-s-www.ledauphine.com/images/5DD09732-1A89-40A5-B011-57728B237A69/NW_listB/trois-semaines-avant-noel-300-kg-de-tommes-voles-dans-une-ferme-1796492920.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.ledauphine.com/faits-divers-justice/2026/12/05/trois-semaines-avant-noel-300-kg-de-tommes-voles-dans-une-ferme" target="_blank">Vol insolite de 300 kg de tommes en Haute-Savoie</a>
+                    </h3>
+                    <p class="article-summary">À trois semaines de Noël, une ferme de Haute-Savoie déplore le vol de 300 kilogrammes de fromage.</p>
+                    <a href="https://www.ledauphine.com/faits-divers-justice/2026/12/05/trois-semaines-avant-noel-300-kg-de-tommes-voles-dans-une-ferme" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">🏅 Sport</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/P6DpYlxygfkv-pj4-RMAGejiHg4=/0x5:768x437/800x0/images/Le-basketteur-francais-Victor-Wembanyama-lors-d-un-match-de-NBA-des-San-Antonio-Spurs-contre-les-Chicago-Bulls-le-11-novembre-2026-a-Chicago-2383987.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://rmcsport.bfmtv.com/basket/nba/nba-cup-auteur-de-40-points-wemby-envoie-les-spurs-en-demi-finale_AV-202612050133.html" target="_blank">Wembanyama envoie les Spurs en demies avec 40 points !</a>
+                    </h3>
+                    <p class="article-summary">Auteur d'une prestation stratosphérique de 40 points, Victor Wembanyama porte San Antonio vers les demi-finales de la NBA Cup.</p>
+                    <a href="https://rmcsport.bfmtv.com/basket/nba/nba-cup-auteur-de-40-points-wemby-envoie-les-spurs-en-demi-finale_AV-202612050133.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/14c9_e9cTz8-qvjLs2dsooucSyI=/0x0:1280x720/800x0/images/USAP-16-17-Clermont-Un-massage-a-toutes-les-pipes-sulfate-Urios-2396432.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://rmcsport.bfmtv.com/rugby/top-14/video-usap-16-17-clermont-un-massage-a-toutes-les-pipes-sulfate-urios_VN-202612050410.html" target="_blank">Urios pousse un coup de gueule après la victoire de Clermont</a>
+                    </h3>
+                    <p class="article-summary">Jono Urios n'a pas mâché ses mots après le succès étriqué de Clermont sur la pelouse de l'USAP.</p>
+                    <a href="https://rmcsport.bfmtv.com/rugby/top-14/video-usap-16-17-clermont-un-massage-a-toutes-les-pipes-sulfate-urios_VN-202612050410.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+          </div>
+
+          <div class="footer">
+            <p>Généré avec l'Intelligence Artificielle (<b>Gemini 2.5 Flash</b>)</p>
+            <p>Bordeaux, France • 2026</p>
+          </div>
+        </div>
+      </div>
+    </body>
+    </html>
+  
