@@ -1,8 +1,8 @@
 {
   "ephemeride": "Fête de l'Immaculée Conception",
-  "global_summary": "L'actualité de ce début de semaine vibre entre exploits sportifs retentissants, à l'image du show XXL de Wembanyama en NBA et de la construction titanesque du plus long tunnel ferroviaire sous les Alpes. Sur la scène politique et technologique, les tensions s'accumulent avec l'affaire Nvidia menaçant Donald Trump et la hausse brutale des tarifs des modèles Gemini de Google qui bouscule l'écosystème numérique. \n\nCôté terrain, la rigueur hivernale s'installe mais n'entame en rien la dynamique des compétiteurs, tandis que les initiatives solidaires, comme le don massif de Michael Jordan pour les anciens joueurs de NBA, rappellent l'importance de la cohésion. Restez concentrés sur vos objectifs, l'énergie de cette journée est propice aux grands dépassements, que ce soit au bureau ou sur la piste d'entraînement.",
-  "running_advice": "Avec un thermomètre oscillant entre 0,4°C et 2,6°C et une bruine légère, c'est une séance fraîche et tonique qui vous attend ! Pas d'excuses : l'absence de pluie notable en fait un créneau idéal pour faire monter le cardio sans surchauffer. Visez la pause de midi, autour de 12h30-13h30, pour profiter d'un tout petit peu de clarté et de températures légèrement plus clémentes avant le coucher du soleil à 17h20. Couvrez-vous bien avec des layers techniques respirants, protégez vos extrémités, et allez chercher cette victoire personnelle !",
-  "weather_string": "🌦️ Bruine légère (0.4°C / 2.6°C)",
+  "global_summary": "L'actualité de ce début de semaine est marquée par de grands bouleversements politiques et technologiques, entre les soubresauts judiciaires et politiques de Donald Trump aux États-Unis et la pression accrue des géants du numérique sur les développeurs. Sur le plan sportif, la performance XXL de Victor Wembanyama en NBA et les hommages appuyés témoignent d'une vitalité athlétique hors norme malgré la rudesse de l'hiver. \n\nDu côté des infrastructures et des dynamiques locales, l'Europe repousse ses propres limites avec le titanesque tunnel ferroviaire sous les Alpes, tandis que le monde du rugby et de l'athlétisme se mobilisent pour préparer l'avenir ou honorer leurs légendes. Restez connectés et affûtez vos ambitions : c'est le moment de canaliser cette énergie pour franchir vos propres caps, sur le terrain comme au bureau !",
+  "running_advice": "Attention, champion ! Le thermomètre frôle les 2,6°C et l'humidité règne avec une ambiance pluvieuse : ce n'est pas le jour de flâner. Si tu es motivé, enfile ta première couche thermique et des vêtements imperméables pour affronter le froid. L'heure idéale pour grappiller quelques rayons entre chien et loup se situe autour de midi, vers 13h00, pour bénéficier d'un tout petit pic de luminosité avant la baisse des températures. Pas besoin de crème solaire avec un indice UV à 1,95, mais donne tout pour réchauffer la machine !",
+  "weather_string": "🌧️ Pluie (0.4°C / 2.6°C)",
   "weather_stats": {
     "temp": "2.6°C",
     "rain": "0%",
@@ -14,8 +14,8 @@
       "emoji": "🌍",
       "articles": [
         {
-          "title": "Trump et l'ombre d'un impeachment",
-          "summary": "L'affaire Nvidia pourrait bien précipiter une procédure de destitution inédite contre Donald Trump.",
+          "title": "Trump fragilisé par l'affaire Nvidia",
+          "summary": "Donald Trump fait face à une potentielle menace de destitution suite à la tempête politique et financière autour de l'affaire Nvidia.",
           "url": "https://www.lepoint.fr/monde/affaire-nvidia-limpeachment-de-trop-pour-donald-trump-2LRK6R5K3FE4DAMYSU5HMN6XXE/",
           "image": "https://www.lepoint.fr/resizer/v2/6D73HQEHFZCZJM5Y5QJ3XPFGZA.jpg?auth=a1ef6b9ea9a26f60a7459473bbd84831988328cf96ddead0e86318bef87355dc&smart=true&width=1200&height=900"
         }
@@ -26,14 +26,14 @@
       "emoji": "💻",
       "articles": [
         {
-          "title": "Coup de massue tarifaire chez Google",
-          "summary": "Google double les prix de ses modèles Gemini 4, infligeant un choc brutal aux développeurs.",
+          "title": "Google double les tarifs de Gemini 4",
+          "summary": "Coup dur pour la communauté des développeurs : Google officialise une hausse spectaculaire des prix sur deux modèles clés de Gemini 4.",
           "url": "https://www.clubic.com/actualite-643186-google-double-les-tarifs-de-deux-modeles-gemini-4-un-coup-dur-pour-les-developpeurs.html",
           "image": "https://pic.clubic.com/v1/images/2476897/raw"
         },
         {
-          "title": "Le tunnel alpin du futur",
-          "summary": "L'Europe lance le chantier titanesque de 223 kilomètres sous les Alpes pour le plus long tunnel ferroviaire.",
+          "title": "Le plus long tunnel ferroviaire sous les Alpes",
+          "summary": "L'Europe repousse les frontières de l'ingénierie avec un titanesque chantier de 223 kilomètres creusé sous les sommets alpins.",
           "url": "https://www.journaldugeek.com/2026/12/08/223-kilometres-creuses-sous-les-alpes-leurope-construit-le-plus-long-tunnel-ferroviaire-du-monde/",
           "image": "https://www.journaldugeek.com/app/uploads/2026/12/tunnel-train-sous-alpes-1280x853.jpg"
         }
@@ -41,13 +41,19 @@
     },
     {
       "label": "Sport",
-      "emoji": "🏅",
+      "emoji": "⚡",
       "articles": [
         {
-          "title": "Wemby enflamme la NBA Cup",
-          "summary": "Auteur d'une performance stratosphérique de 40 points, Victor Wembanyama propulse les Spurs en demi-finale.",
+          "title": "Wembanyama envoie les Spurs en demi-finale",
+          "summary": "Auteur d'une masterclass à 40 points, le phénomène français Victor Wembanyama porte les San Antonio Spurs vers la victoire.",
           "url": "https://rmcsport.bfmtv.com/basket/nba/nba-cup-auteur-de-40-points-wemby-envoie-les-spurs-en-demi-finale_AV-202612050133.html",
           "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/P6DpYlxygfkv-pj4-RMAGejiHg4=/0x5:768x437/800x0/images/Le-basketteur-francais-Victor-Wembanyama-lors-d-un-match-de-NBA-des-San-Antonio-Spurs-contre-les-Chicago-Bulls-le-11-novembre-2026-a-Chicago-2383987.jpg"
+        },
+        {
+          "title": "Michael Jordan au secours des anciennes gloires",
+          "summary": "La légende des Bulls signe 'The Jordan Assist', un don massif destiné à soutenir les anciens joueurs NBA en difficulté.",
+          "url": "https://rmcsport.bfmtv.com/basket/nba/the-jordan-assist-l-enorme-don-de-michael-jordan-pour-aider-d-anciens-joueurs-nba-en-difficulte_AV-202612070960.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/L7xplvYFTRPUmn9BCgTb26jdAmM=/0x13:1200x688/800x0/images/-864750.jpg"
         }
       ]
     }
