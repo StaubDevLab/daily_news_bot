@@ -1,0 +1,55 @@
+{
+  "ephemeride": "Fête de l'Immaculée Conception",
+  "global_summary": "L'actualité de ce début de semaine vibre entre exploits sportifs retentissants, à l'image du show XXL de Wembanyama en NBA et de la construction titanesque du plus long tunnel ferroviaire sous les Alpes. Sur la scène politique et technologique, les tensions s'accumulent avec l'affaire Nvidia menaçant Donald Trump et la hausse brutale des tarifs des modèles Gemini de Google qui bouscule l'écosystème numérique. \n\nCôté terrain, la rigueur hivernale s'installe mais n'entame en rien la dynamique des compétiteurs, tandis que les initiatives solidaires, comme le don massif de Michael Jordan pour les anciens joueurs de NBA, rappellent l'importance de la cohésion. Restez concentrés sur vos objectifs, l'énergie de cette journée est propice aux grands dépassements, que ce soit au bureau ou sur la piste d'entraînement.",
+  "running_advice": "Avec un thermomètre oscillant entre 0,4°C et 2,6°C et une bruine légère, c'est une séance fraîche et tonique qui vous attend ! Pas d'excuses : l'absence de pluie notable en fait un créneau idéal pour faire monter le cardio sans surchauffer. Visez la pause de midi, autour de 12h30-13h30, pour profiter d'un tout petit peu de clarté et de températures légèrement plus clémentes avant le coucher du soleil à 17h20. Couvrez-vous bien avec des layers techniques respirants, protégez vos extrémités, et allez chercher cette victoire personnelle !",
+  "weather_string": "🌦️ Bruine légère (0.4°C / 2.6°C)",
+  "weather_stats": {
+    "temp": "2.6°C",
+    "rain": "0%",
+    "uv": "1.95"
+  },
+  "categories": [
+    {
+      "label": "Monde",
+      "emoji": "🌍",
+      "articles": [
+        {
+          "title": "Trump et l'ombre d'un impeachment",
+          "summary": "L'affaire Nvidia pourrait bien précipiter une procédure de destitution inédite contre Donald Trump.",
+          "url": "https://www.lepoint.fr/monde/affaire-nvidia-limpeachment-de-trop-pour-donald-trump-2LRK6R5K3FE4DAMYSU5HMN6XXE/",
+          "image": "https://www.lepoint.fr/resizer/v2/6D73HQEHFZCZJM5Y5QJ3XPFGZA.jpg?auth=a1ef6b9ea9a26f60a7459473bbd84831988328cf96ddead0e86318bef87355dc&smart=true&width=1200&height=900"
+        }
+      ]
+    },
+    {
+      "label": "Tech",
+      "emoji": "💻",
+      "articles": [
+        {
+          "title": "Coup de massue tarifaire chez Google",
+          "summary": "Google double les prix de ses modèles Gemini 4, infligeant un choc brutal aux développeurs.",
+          "url": "https://www.clubic.com/actualite-643186-google-double-les-tarifs-de-deux-modeles-gemini-4-un-coup-dur-pour-les-developpeurs.html",
+          "image": "https://pic.clubic.com/v1/images/2476897/raw"
+        },
+        {
+          "title": "Le tunnel alpin du futur",
+          "summary": "L'Europe lance le chantier titanesque de 223 kilomètres sous les Alpes pour le plus long tunnel ferroviaire.",
+          "url": "https://www.journaldugeek.com/2026/12/08/223-kilometres-creuses-sous-les-alpes-leurope-construit-le-plus-long-tunnel-ferroviaire-du-monde/",
+          "image": "https://www.journaldugeek.com/app/uploads/2026/12/tunnel-train-sous-alpes-1280x853.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Sport",
+      "emoji": "🏅",
+      "articles": [
+        {
+          "title": "Wemby enflamme la NBA Cup",
+          "summary": "Auteur d'une performance stratosphérique de 40 points, Victor Wembanyama propulse les Spurs en demi-finale.",
+          "url": "https://rmcsport.bfmtv.com/basket/nba/nba-cup-auteur-de-40-points-wemby-envoie-les-spurs-en-demi-finale_AV-202612050133.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/P6DpYlxygfkv-pj4-RMAGejiHg4=/0x5:768x437/800x0/images/Le-basketteur-francais-Victor-Wembanyama-lors-d-un-match-de-NBA-des-San-Antonio-Spurs-contre-les-Chicago-Bulls-le-11-novembre-2026-a-Chicago-2383987.jpg"
+        }
+      ]
+    }
+  ]
+}

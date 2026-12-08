@@ -1,0 +1,265 @@
+
+    <!DOCTYPE html>
+    <html lang="fr">
+    <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Votre Brief Matinal - 08/12/2026</title>
+      <style>
+        /* Reset & Base */
+        body { 
+          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+          line-height: 1.6; 
+          color: #374151; 
+          margin: 0; 
+          padding: 0; 
+          background-color: #f3f4f6; 
+        }
+        .wrapper { padding: 40px 20px; }
+        .container { 
+          max-width: 640px; 
+          margin: 0 auto; 
+          background-color: #ffffff; 
+          border-radius: 24px; 
+          overflow: hidden;
+          box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Header */
+        .header { 
+          padding: 50px 30px; 
+          text-align: center; 
+          background: linear-gradient(135deg, #4f46e5 0%, #3b82f6 100%); 
+          color: white; 
+        }
+        .header h1 { 
+          margin: 0; 
+          font-size: 32px; 
+          font-weight: 800;
+          letter-spacing: -1px; 
+        }
+        .header .date { 
+          margin: 10px 0 0; 
+          opacity: 0.9; 
+          font-size: 16px; 
+          font-weight: 500;
+          text-transform: capitalize; 
+        }
+        .weather-badge { 
+          margin-top: 25px; 
+          background: rgba(255,255,255,0.2); 
+          padding: 10px 20px; 
+          border-radius: 9999px; 
+          display: inline-block; 
+          font-weight: 600; 
+          font-size: 14px; 
+          border: 1px solid rgba(255,255,255,0.3); 
+        }
+        
+        /* Highlight Cards (Coach & Summary) */
+        .highlights {
+          padding: 30px 30px 10px;
+          background-color: #fafbfc;
+          border-bottom: 1px solid #f3f4f6;
+        }
+        .card { 
+          border-radius: 16px; 
+          padding: 24px; 
+          margin-bottom: 20px; 
+        }
+        .card-summary { 
+          background: linear-gradient(to right bottom, #f0fdf4, #dcfce7); 
+          border: 1px solid #bbf7d0; 
+          color: #166534;
+        }
+        .card-summary h2 { color: #15803d; }
+        
+        .card-coach { 
+          background: linear-gradient(to right bottom, #fffbeb, #fef3c7); 
+          border: 1px solid #fde68a; 
+          color: #92400e;
+        }
+        .card-coach h2 { color: #b45309; }
+        
+        .card h2 { 
+          margin: 0 0 10px 0; 
+          font-size: 15px; 
+          text-transform: uppercase; 
+          letter-spacing: 1.5px; 
+        }
+        .card p { 
+          margin: 0; 
+          font-size: 16px; 
+          line-height: 1.6;
+        }
+        .card-coach p { font-style: italic; font-weight: 500; }
+
+        /* Categories & Articles */
+        .news-section { padding: 20px 0 30px; }
+        .category-title { 
+          font-size: 22px; 
+          font-weight: 800; 
+          color: #111827; 
+          padding: 0 30px;
+          margin: 30px 0 20px; 
+        }
+        .article-card { 
+          margin: 0 30px 25px;
+          border-radius: 16px;
+          border: 1px solid #e5e7eb;
+          background: #ffffff;
+          overflow: hidden;
+          box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+        }
+        .article-img { 
+          width: 100%; 
+          height: 220px; 
+          object-fit: cover; 
+          background-color: #f3f4f6; 
+          display: block;
+        }
+        .article-content { 
+          padding: 24px; 
+        }
+        .article-title { 
+          font-size: 20px; 
+          font-weight: 700; 
+          margin: 0 0 12px 0; 
+          color: #111827; 
+          line-height: 1.3; 
+        }
+        .article-title a {
+          color: inherit;
+          text-decoration: none;
+        }
+        .article-summary { 
+          color: #4b5563; 
+          font-size: 16px; 
+          margin-bottom: 20px; 
+          line-height: 1.6;
+        }
+        .read-more { 
+          display: inline-block;
+          background-color: #eff6ff;
+          color: #2563eb; 
+          font-weight: 600; 
+          font-size: 14px; 
+          text-decoration: none; 
+          padding: 10px 20px;
+          border-radius: 8px;
+        }
+        
+        /* Footer */
+        .footer { 
+          padding: 40px 30px; 
+          text-align: center; 
+          font-size: 13px; 
+          color: #9ca3af; 
+          background-color: #f9fafb; 
+          border-top: 1px solid #f3f4f6; 
+        }
+        .footer p { margin: 5px 0; }
+        .footer b { color: #6b7280; }
+        
+        /* Web specific for the archive page */
+        .archives-link { margin-top: 15px; color: #6366f1; font-weight: bold; text-decoration: none; display: inline-block; }
+        .archives-link:hover { text-decoration: underline; }
+      </style>
+    </head>
+    <body>
+      <div class="wrapper">
+        <div class="container">
+          <div style="text-align: center; margin-bottom: 15px;">
+            <a href="https://staubdevlab.github.io/daily_news_bot/" style="color: #6b7280; font-size: 13px; text-decoration: underline;">Visionner le contenu sur une page web</a>
+          </div>
+          <div class="header">
+            <h1>🗞️ Votre Brief Matinal</h1>
+            <p class="date">mardi 8 décembre • Fête de l'Immaculée Conception</p>
+            <div class="weather-badge">
+              🌦️ Bruine légère (0.4°C / 2.6°C) &nbsp;|&nbsp; ☀️ UV: 1.95 &nbsp;|&nbsp; 💧 0%
+            </div>
+          </div>
+
+          <div class="highlights">
+            <div class="card card-summary">
+              <h2>☕ L'essentiel du jour</h2>
+              <p>L'actualité de ce début de semaine vibre entre exploits sportifs retentissants, à l'image du show XXL de Wembanyama en NBA et de la construction titanesque du plus long tunnel ferroviaire sous les Alpes. Sur la scène politique et technologique, les tensions s'accumulent avec l'affaire Nvidia menaçant Donald Trump et la hausse brutale des tarifs des modèles Gemini de Google qui bouscule l'écosystème numérique. 
+
+Côté terrain, la rigueur hivernale s'installe mais n'entame en rien la dynamique des compétiteurs, tandis que les initiatives solidaires, comme le don massif de Michael Jordan pour les anciens joueurs de NBA, rappellent l'importance de la cohésion. Restez concentrés sur vos objectifs, l'énergie de cette journée est propice aux grands dépassements, que ce soit au bureau ou sur la piste d'entraînement.</p>
+            </div>
+            
+            <div class="card card-coach">
+              <h2>🏃‍♂️ Le Conseil du Coach</h2>
+              <p>"Avec un thermomètre oscillant entre 0,4°C et 2,6°C et une bruine légère, c'est une séance fraîche et tonique qui vous attend ! Pas d'excuses : l'absence de pluie notable en fait un créneau idéal pour faire monter le cardio sans surchauffer. Visez la pause de midi, autour de 12h30-13h30, pour profiter d'un tout petit peu de clarté et de températures légèrement plus clémentes avant le coucher du soleil à 17h20. Couvrez-vous bien avec des layers techniques respirants, protégez vos extrémités, et allez chercher cette victoire personnelle !"</p>
+            </div>
+          </div>
+
+          <div class="news-section">
+            
+              <div class="category-title">🌍 Monde</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://www.lepoint.fr/resizer/v2/6D73HQEHFZCZJM5Y5QJ3XPFGZA.jpg?auth=a1ef6b9ea9a26f60a7459473bbd84831988328cf96ddead0e86318bef87355dc&smart=true&width=1200&height=900" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.lepoint.fr/monde/affaire-nvidia-limpeachment-de-trop-pour-donald-trump-2LRK6R5K3FE4DAMYSU5HMN6XXE/" target="_blank">Trump et l'ombre d'un impeachment</a>
+                    </h3>
+                    <p class="article-summary">L'affaire Nvidia pourrait bien précipiter une procédure de destitution inédite contre Donald Trump.</p>
+                    <a href="https://www.lepoint.fr/monde/affaire-nvidia-limpeachment-de-trop-pour-donald-trump-2LRK6R5K3FE4DAMYSU5HMN6XXE/" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">💻 Tech</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://pic.clubic.com/v1/images/2476897/raw" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.clubic.com/actualite-643186-google-double-les-tarifs-de-deux-modeles-gemini-4-un-coup-dur-pour-les-developpeurs.html" target="_blank">Coup de massue tarifaire chez Google</a>
+                    </h3>
+                    <p class="article-summary">Google double les prix de ses modèles Gemini 4, infligeant un choc brutal aux développeurs.</p>
+                    <a href="https://www.clubic.com/actualite-643186-google-double-les-tarifs-de-deux-modeles-gemini-4-un-coup-dur-pour-les-developpeurs.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://www.journaldugeek.com/app/uploads/2026/12/tunnel-train-sous-alpes-1280x853.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.journaldugeek.com/2026/12/08/223-kilometres-creuses-sous-les-alpes-leurope-construit-le-plus-long-tunnel-ferroviaire-du-monde/" target="_blank">Le tunnel alpin du futur</a>
+                    </h3>
+                    <p class="article-summary">L'Europe lance le chantier titanesque de 223 kilomètres sous les Alpes pour le plus long tunnel ferroviaire.</p>
+                    <a href="https://www.journaldugeek.com/2026/12/08/223-kilometres-creuses-sous-les-alpes-leurope-construit-le-plus-long-tunnel-ferroviaire-du-monde/" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">🏅 Sport</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/P6DpYlxygfkv-pj4-RMAGejiHg4=/0x5:768x437/800x0/images/Le-basketteur-francais-Victor-Wembanyama-lors-d-un-match-de-NBA-des-San-Antonio-Spurs-contre-les-Chicago-Bulls-le-11-novembre-2026-a-Chicago-2383987.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://rmcsport.bfmtv.com/basket/nba/nba-cup-auteur-de-40-points-wemby-envoie-les-spurs-en-demi-finale_AV-202612050133.html" target="_blank">Wemby enflamme la NBA Cup</a>
+                    </h3>
+                    <p class="article-summary">Auteur d'une performance stratosphérique de 40 points, Victor Wembanyama propulse les Spurs en demi-finale.</p>
+                    <a href="https://rmcsport.bfmtv.com/basket/nba/nba-cup-auteur-de-40-points-wemby-envoie-les-spurs-en-demi-finale_AV-202612050133.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+          </div>
+
+          <div class="footer">
+            <p>Généré avec l'Intelligence Artificielle (<b>Gemini 2.5 Flash</b>)</p>
+            <p>Bordeaux, France • 2026</p>
+          </div>
+        </div>
+      </div>
+    </body>
+    </html>
+  
