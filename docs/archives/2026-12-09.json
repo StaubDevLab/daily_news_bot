@@ -1,10 +1,10 @@
 {
   "ephemeride": "Saint Pierre Fourier",
-  "global_summary": "L'actualité de ce jour met en lumière les tensions géopolitiques et sociétales à travers le monde, de la Papouasie au Maroc en passant par les discussions diplomatiques autour du conflit en Ukraine. En parallèle, la tech et la culture font face à des mutations majeures, marquées par l'émergence de nouveaux acteurs numériques, l'interdiction de réseaux sociaux pour les mineurs au Royaume-Uni et la fin annoncée des supports physiques chez Sony.",
-  "running_advice": "Équipe-toi bien, champion ! Avec un thermomètre qui affiche entre 1.5°C et 8.5°C et un voile de brouillard matinal, c'est une excellente journée pour aller chercher l'effort et purifier tes poumons. Vise une sortie en fin de matinée ou au début d'après-midi, vers 13h00, pour profiter d'un peu de visibilité et d'une légère douceur avant que le soleil ne se couche à 17h20. Pas besoin de crème solaire avec un indice UV de 1.55, mais enfile une bonne couche technique pour braver le froid et réveiller la machine. Enfile tes baskets, lâche rien !",
-  "weather_string": "🌫️ Brouillard (1.5°C / 8.5°C)",
+  "global_summary": "L'actualité de ce jour est marquée par de fortes tensions internationales, notamment en Papouasie et autour de l'aide à l'Ukraine, tandis que les régulations numériques se durcissent en Europe avec l'interdiction des réseaux sociaux pour les moins de 16 ans au Royaume-Uni. Sur le plan sportif, la NBA bat son plein avec les demi-finales de la NBA Cup et le retour fracassant de Stephen Curry, porteur d'une immense énergie pour relever tous les défis. C'est le moment idéal pour canaliser cette motivation, enfiler ses baskets malgré une météo fraîche et humide, et aller tout donner sur le terrain !",
+  "running_advice": "Équipe-toi bien, champion ! Avec une fraîcheur matinale entre 1.5°C et 7.9°C et quelques gouttes de pluie, la motivation sera ta meilleure alliée. L'indice UV de 1.55 ne nécessite pas de protection solaire, mais une bonne couche technique et imperméable est indispensable. File t'entraîner en fin de matinée vers 11h ou en début d'après-midi pour profiter d'une légère accalmie avant la nuit tombante à 17h20. Pas d'excuses, va chercher ta victoire !",
+  "weather_string": "🌧️ Pluie (1.5°C / 7.9°C)",
   "weather_stats": {
-    "temp": "8.5°C",
+    "temp": "7.9°C",
     "rain": "8%",
     "uv": "1.55"
   },
@@ -14,46 +14,112 @@
       "emoji": "🌍",
       "articles": [
         {
-          "title": "Émeutes ethniques en Papouasie",
-          "summary": "Cinq jours de violentes émeutes secouent la Papouasie indonésienne sur fond de discriminations.",
+          "title": "Tensions en Papouasie et au Maroc",
+          "summary": "Cinq jours d'émeutes en Papouasie sur fond de discriminations, et un budget social promis au Maroc.",
           "url": "https://www.la-croix.com/international/indonesie-en-papouasie-cinq-jours-d-emeutes-sur-fond-de-discriminations-ethniques-20261208",
           "image": "https://i.la-croix.com/x/2026/12/08/26088202-les-heurts-ont-commence-apres-un-rassemblement-pac.jpg"
         },
         {
-          "title": "Budget social au Maroc pour 2027",
-          "summary": "La première ministre Fatima Ezzahra El-Mansouri annonce un budget social sans rupture franche.",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/08/au-maroc-la-premiere-ministre-fatima-ezzahra-el-mansouri-promet-un-budget-social-pour-2027-sans-rupture-franche_6819541_3212.html",
-          "image": "https://img.lemde.fr/2026/12/08/632/0/7590/3795/644/322/60/0/360cebe_upload-1-9y5odwfukakd-afp-20260924-c9892vz-v1-highres-moroccoparliamentvoteresults.jpg"
-        },
-        {
-          "title": "Offensive diplomatique ukrainienne auprès de Le Pen",
-          "summary": "L'ambassadeur d'Ukraine tente de convaincre Marine Le Pen de changer sa position sur l'aide militaire.",
+          "title": "Ukraine : pression diplomatique sur Le Pen",
+          "summary": "L'ambassadeur d'Ukraine tente de convaincre Marine Le Pen de modifier sa position sur l'aide militaire.",
           "url": "https://www.lemonde.fr/international/article/2026/12/08/quand-l-ambassadeur-d-ukraine-en-france-tente-de-convaincre-marine-le-pen-de-revoir-sa-position-sur-l-aide-a-son-pays_6819538_3210.html",
           "image": "https://img.lemde.fr/2026/12/08/1440/0/8640/4320/644/322/60/0/5a6b3db_upload-1-m47prq1zx4tn-ap24072705206914.jpg"
         }
       ]
     },
     {
-      "label": "Tech & Innovation",
+      "label": "France",
+      "emoji": "🇫🇷",
+      "articles": [
+        {
+          "title": "Le général Dumas à l'écran avec Ladj Ly",
+          "summary": "Découvrez le teaser vibrant de 'Le Diable noir', l'adaptation de l'histoire du premier général noir français.",
+          "url": "https://www.sortiraparis.com/loisirs/cinema/articles/320832-le-diable-noir-le-general-dumas-prend-vie-dans-le-teaser-de-ladj-ly",
+          "image": "https://cdn.sortiraparis.com/images/800/69688/1121214-dumas-diable-noir-ladj-ly-adapte-l-incroyable-histoire-du-premier-general-noir-de-l-armee-francaise.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Tech",
       "emoji": "💻",
       "articles": [
         {
-          "title": "Theta cartonne dès son lancement",
-          "summary": "Ce nouveau rival de Facebook fait un démarrage en trombe sur le marché danois.",
-          "url": "https://www.cbnews.fr/digital/theta-rival-facebook-cartonne-son-lancement-au-danemark",
-          "image": "https://www.cbnews.fr/sites/cbnews.fr/files/styles/panoramic_w1200/public/2026-12/Capture%20d%E2%80%99e%CC%81cran%202026-12-08%20a%CC%80%2013.28.56.png?itok=asGDLFXx"
-        },
-        {
-          "title": "Réseaux sociaux interdits aux mineurs au R-U",
-          "summary": "Le Royaume-Uni frappe fort en interdisant des dizaines de plateformes aux moins de 16 ans.",
+          "title": "Réseaux sociaux interdits aux moins de 16 ans au R-U",
+          "summary": "Le Royaume-Uni frappe fort en interdisant l'accès à des dizaines de plateformes sociales pour les mineurs.",
           "url": "https://www.cbnews.fr/digital/royaume-uni-dizaines-reseaux-sociaux-interdits-aux-moins-16-ans",
           "image": "https://www.cbnews.fr/sites/cbnews.fr/files/styles/panoramic_w1200/public/2022-04/internet.jpg?itok=migWtUiJ"
         },
         {
-          "title": "Adieu définitif aux disques PlayStation",
-          "summary": "Sony confirme sa stratégie : les jeux PlayStation sur disque, c'est définitivement terminé.",
+          "title": "Theta cartonne dès son lancement",
+          "summary": "Ce nouveau rival de Facebook réussit un démarrage fulgurant sur le marché danois.",
+          "url": "https://www.cbnews.fr/digital/theta-rival-facebook-cartonne-son-lancement-au-danemark",
+          "image": "https://www.cbnews.fr/sites/cbnews.fr/files/styles/panoramic_w1200/public/2026-12/Capture%20d%E2%80%99e%CC%81cran%202026-12-08%20a%CC%80%2013.28.56.png?itok=asGDLFXx"
+        },
+        {
+          "title": "Succès grandissant pour la radio numérique",
+          "summary": "Selon Médiamétrie, l'écoute de la radio numérique poursuit sa progression constante sur une année.",
+          "url": "https://www.cbnews.fr/mobile/mediametrie-ecoute-radio-numerique-progresse-an",
+          "image": "https://www.cbnews.fr/sites/cbnews.fr/files/styles/panoramic_w1200/public/2019-03/audio.jpg?itok=pCIxhTdr"
+        }
+      ]
+    },
+    {
+      "label": "Business",
+      "emoji": "📈",
+      "articles": [
+        {
+          "title": "Immobilier solidaire à Genève",
+          "summary": "Un appartement T4 en coopérative proposé à moitié prix par rapport au marché libre genevois.",
+          "url": "https://www.ledauphine.com/politique/2026/12/08/un-t4-dans-une-cooperative-un-loyer-a-moitie-prix-par-rapport-au-marche-libre",
+          "image": "https://cdn-s-www.ledauphine.com/images/0DE7B5F8-C4FA-4032-9209-8AE044EA94C5/NW_listB/un-t4-dans-une-cooperative-un-loyer-a-moitie-prix-par-rapport-au-marche-libre-1796754225.jpg"
+        },
+        {
+          "title": "Mobilisation générale pour le Téléthon",
+          "summary": "À Sercœur, les membres du comité des fêtes se mobilisent activement pour soutenir l'événement.",
+          "url": "https://www.vosgesmatin.fr/societe/2026/12/08/les-membres-du-comite-des-fetes-se-mobilisent-pour-le-telethon",
+          "image": "https://cdn-s-www.vosgesmatin.fr/images/E87855E9-91E2-49B9-BDB0-28D968ED554F/NW_listB/les-membres-du-comite-des-fetes-se-mobilisent-pour-le-telethon-1796753084.jpg"
+        },
+        {
+          "title": "Théâtre de Blois : nouveau départ",
+          "summary": "Suite à un concours de circonstances, le vote citoyen pour baptiser le nouveau théâtre repart de zéro.",
+          "url": "https://www.lanouvellerepublique.fr/blois/nouveau-theatre-de-blois-le-vote-pour-trouver-un-nom-repart-a-zero-1796753085",
+          "image": "https://images.lanouvellerepublique.fr/image/upload/v1796751632/6b1846bb1400d45e2f8b464b"
+        }
+      ]
+    },
+    {
+      "label": "Gironde & Sud-Ouest",
+      "emoji": "🍷",
+      "articles": [
+        {
+          "title": "Bordeaux : réouverture de Décathlon",
+          "summary": "Le magasin de la rue Sainte-Catherine rouvre ses portes après les dégradations du 17 octobre.",
+          "url": "https://www.sudouest.fr/gironde/bordeaux/bordeaux-touche-lors-des-pillages-du-17-octobre-le-decathlon-de-la-rue-sainte-catherine-a-rouvert-31839697.php",
+          "image": "https://www.sudouest.fr/gironde/bordeaux/bordeaux-touche-lors-des-pillages-du-17-octobre-le-decathlon-de-la-rue-sainte-catherine-a-rouvert-31839697.php"
+        },
+        {
+          "title": "Drame et évacuation à Perpignan",
+          "summary": "Un incendie dans une résidence seniors fait un mort et entraîne l'évacuation de 85 personnes.",
+          "url": "https://www.sudouest.fr/faits-divers/incendies/incendie-dans-une-residence-seniors-a-perpignan-un-mort-et-85-evacues-31843163.php",
+          "image": "https://www.sudouest.fr/faits-divers/incendies/incendie-dans-une-residence-seniors-a-perpignan-un-mort-et-85-evacues-31843163.php"
+        }
+      ]
+    },
+    {
+      "label": "Geek & Gaming",
+      "emoji": "🎮",
+      "articles": [
+        {
+          "title": "Sony enterre définitivement les disques de jeux",
+          "summary": "La décision est irrévocable : Sony tourne la page des jeux PlayStation sur support physique.",
           "url": "https://www.journaldugeek.com/2026/12/09/fin-des-jeux-playstation-sur-disque-sony-ne-reviendra-pas-en-arriere/",
           "image": "https://www.journaldugeek.com/app/uploads/2026/11/PS5-Fat-1280x853.jpg"
+        },
+        {
+          "title": "GTA 6 accessible sans console next-gen",
+          "summary": "Plus besoin de PS5 ou Xbox, une télévision compatible suffit désormais pour plonger dans l'aventure.",
+          "url": "https://www.journaldugeek.com/2026/12/08/gta-6-plus-besoin-dune-xbox-ou-dune-ps5-pour-y-jouer-mais-il-faut-posseder-une-television-compatible/",
+          "image": "https://www.journaldugeek.com/app/uploads/2026/11/GTA-6-_-attention-PlayStation-ne-rigole-pas-avec-ceux-qui-utilisent-lastuce-pour-y-jouer-plus-tot-1280x853.jpg"
         }
       ]
     },
@@ -62,22 +128,22 @@
       "emoji": "⚡",
       "articles": [
         {
-          "title": "Le retour tonitruant de Stephen Curry",
-          "summary": "Qualifié de trésor national, Stephen Curry effectue un come-back stratosphérique en NBA après une longue absence.",
+          "title": "Le retour de flamme de Stephen Curry",
+          "summary": "Après une longue absence, la légende de la NBA signe un come-back stratosphérique qualifié de trésor national.",
           "url": "https://rmcsport.bfmtv.com/basket/nba/nba-c-est-un-tresor-national-stephen-curry-signe-un-retour-fracassant-apres-sa-longue-absence_AV-202612080281.html",
           "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/ZwVwmWEN6G5YNGwBu9m9cx1TWks=/0x20:2032x1163/800x0/images/Stephen-Curry-avec-les-Golden-State-Warriors-le-30-octobre-2026-2397682.jpg"
         },
         {
-          "title": "Tragédie dans le monde de l'athlétisme",
-          "summary": "La jeune Éthiopienne Frehiwot Gesese, espoir du 3 000m steeple, est décédée tragiquement à l'âge de 20 ans.",
-          "url": "https://rmcsport.bfmtv.com/athletisme/le-monde-de-l-athletisme-en-deuil-l-ethiopienne-frehiwot-gesese-grand-espoir-du-3-000m-steeple-retrouvee-morte-a-l-age-de-20-ans_AV-202612070937.html",
-          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/vPPL_KFQNHYs-pMjU8RjCP1jSFE=/0x106:2048x1258/800x0/images/Frehiwot-Gesese-lors-du-3000m-steeple-a-la-Diamond-League-de-Shanghai-en-mai-2026-2397426.jpg"
+          "title": "Demi-finales bouillantes en NBA Cup",
+          "summary": "Suivez les duels au sommet entre Hawks et Celtics, ainsi que l'entrée en lice très attendue de Wembanyama.",
+          "url": "https://rmcsport.bfmtv.com/basket/nba/hawks-celtics-sur-quelle-chaine-tv-et-a-quelle-heure-regarder-la-demi-finale-de-nba-cup-en-direct_AN-202612080304.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Yp8IgPO0DItSl1pyL5I6e4zR_sM=/0x0:1600x900/800x0/images/Hawks-Celtics-sur-quelle-chaine-tv-et-a-quelle-heure-regarder-la-demi-finale-de-nba-cup-en-direct-2397706.jpg"
         },
         {
-          "title": "Le pari fou de l'ancien joueur NBA",
-          "summary": "Un ex-joueur de la ligue avoue avoir misé 500 millions de dollars, allant jusqu'à parier sur ses propres matchs.",
-          "url": "https://rmcsport.bfmtv.com/basket/nba/un-ancien-joueur-de-nba-confie-avoir-parie-500-millions-de-dollars-et-parfois-sur-lui-meme_AV-202612080495.html",
-          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/9Ti8vo3GTQ4paDEV9pBZSlYodW0=/2x365:1586x1256/800x0/images/Jontay-Porter-avec-les-Tigers-du-Missouri-le-17-mai-2019-2397827.jpg"
+          "title": "Le Stade Toulousain en quête de cohésion",
+          "summary": "Le club champion met le cap sur l'Afrique du Sud pour renforcer les liens du groupe en Champions Cup.",
+          "url": "https://rmcsport.bfmtv.com/rugby/champions-cup-le-stade-toulousain-veut-se-servir-de-son-voyage-en-afrique-du-sud-pour-creer-du-lien-entre-joueurs_AV-202612070649.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/OJ9EcLL0jlVDDyG-tobeoCu595Q=/0x114:2048x1266/800x0/images/L-essai-d-Antoine-Dupont-pour-le-Stade-Toulousain-en-finale-de-Top-14-27-juin-2026-2311191.jpg"
         }
       ]
     }
