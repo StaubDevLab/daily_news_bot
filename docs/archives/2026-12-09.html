@@ -1,0 +1,318 @@
+
+    <!DOCTYPE html>
+    <html lang="fr">
+    <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Votre Brief Matinal - 09/12/2026</title>
+      <style>
+        /* Reset & Base */
+        body { 
+          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+          line-height: 1.6; 
+          color: #374151; 
+          margin: 0; 
+          padding: 0; 
+          background-color: #f3f4f6; 
+        }
+        .wrapper { padding: 40px 20px; }
+        .container { 
+          max-width: 640px; 
+          margin: 0 auto; 
+          background-color: #ffffff; 
+          border-radius: 24px; 
+          overflow: hidden;
+          box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Header */
+        .header { 
+          padding: 50px 30px; 
+          text-align: center; 
+          background: linear-gradient(135deg, #4f46e5 0%, #3b82f6 100%); 
+          color: white; 
+        }
+        .header h1 { 
+          margin: 0; 
+          font-size: 32px; 
+          font-weight: 800;
+          letter-spacing: -1px; 
+        }
+        .header .date { 
+          margin: 10px 0 0; 
+          opacity: 0.9; 
+          font-size: 16px; 
+          font-weight: 500;
+          text-transform: capitalize; 
+        }
+        .weather-badge { 
+          margin-top: 25px; 
+          background: rgba(255,255,255,0.2); 
+          padding: 10px 20px; 
+          border-radius: 9999px; 
+          display: inline-block; 
+          font-weight: 600; 
+          font-size: 14px; 
+          border: 1px solid rgba(255,255,255,0.3); 
+        }
+        
+        /* Highlight Cards (Coach & Summary) */
+        .highlights {
+          padding: 30px 30px 10px;
+          background-color: #fafbfc;
+          border-bottom: 1px solid #f3f4f6;
+        }
+        .card { 
+          border-radius: 16px; 
+          padding: 24px; 
+          margin-bottom: 20px; 
+        }
+        .card-summary { 
+          background: linear-gradient(to right bottom, #f0fdf4, #dcfce7); 
+          border: 1px solid #bbf7d0; 
+          color: #166534;
+        }
+        .card-summary h2 { color: #15803d; }
+        
+        .card-coach { 
+          background: linear-gradient(to right bottom, #fffbeb, #fef3c7); 
+          border: 1px solid #fde68a; 
+          color: #92400e;
+        }
+        .card-coach h2 { color: #b45309; }
+        
+        .card h2 { 
+          margin: 0 0 10px 0; 
+          font-size: 15px; 
+          text-transform: uppercase; 
+          letter-spacing: 1.5px; 
+        }
+        .card p { 
+          margin: 0; 
+          font-size: 16px; 
+          line-height: 1.6;
+        }
+        .card-coach p { font-style: italic; font-weight: 500; }
+
+        /* Categories & Articles */
+        .news-section { padding: 20px 0 30px; }
+        .category-title { 
+          font-size: 22px; 
+          font-weight: 800; 
+          color: #111827; 
+          padding: 0 30px;
+          margin: 30px 0 20px; 
+        }
+        .article-card { 
+          margin: 0 30px 25px;
+          border-radius: 16px;
+          border: 1px solid #e5e7eb;
+          background: #ffffff;
+          overflow: hidden;
+          box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+        }
+        .article-img { 
+          width: 100%; 
+          height: 220px; 
+          object-fit: cover; 
+          background-color: #f3f4f6; 
+          display: block;
+        }
+        .article-content { 
+          padding: 24px; 
+        }
+        .article-title { 
+          font-size: 20px; 
+          font-weight: 700; 
+          margin: 0 0 12px 0; 
+          color: #111827; 
+          line-height: 1.3; 
+        }
+        .article-title a {
+          color: inherit;
+          text-decoration: none;
+        }
+        .article-summary { 
+          color: #4b5563; 
+          font-size: 16px; 
+          margin-bottom: 20px; 
+          line-height: 1.6;
+        }
+        .read-more { 
+          display: inline-block;
+          background-color: #eff6ff;
+          color: #2563eb; 
+          font-weight: 600; 
+          font-size: 14px; 
+          text-decoration: none; 
+          padding: 10px 20px;
+          border-radius: 8px;
+        }
+        
+        /* Footer */
+        .footer { 
+          padding: 40px 30px; 
+          text-align: center; 
+          font-size: 13px; 
+          color: #9ca3af; 
+          background-color: #f9fafb; 
+          border-top: 1px solid #f3f4f6; 
+        }
+        .footer p { margin: 5px 0; }
+        .footer b { color: #6b7280; }
+        
+        /* Web specific for the archive page */
+        .archives-link { margin-top: 15px; color: #6366f1; font-weight: bold; text-decoration: none; display: inline-block; }
+        .archives-link:hover { text-decoration: underline; }
+      </style>
+    </head>
+    <body>
+      <div class="wrapper">
+        <div class="container">
+          <div style="text-align: center; margin-bottom: 15px;">
+            <a href="https://staubdevlab.github.io/daily_news_bot/" style="color: #6b7280; font-size: 13px; text-decoration: underline;">Visionner le contenu sur une page web</a>
+          </div>
+          <div class="header">
+            <h1>🗞️ Votre Brief Matinal</h1>
+            <p class="date">mercredi 9 décembre • Saint Pierre Fourier</p>
+            <div class="weather-badge">
+              🌫️ Brouillard (1.5°C / 8.5°C) &nbsp;|&nbsp; ☀️ UV: 1.55 &nbsp;|&nbsp; 💧 8%
+            </div>
+          </div>
+
+          <div class="highlights">
+            <div class="card card-summary">
+              <h2>☕ L'essentiel du jour</h2>
+              <p>L'actualité de ce jour met en lumière les tensions géopolitiques et sociétales à travers le monde, de la Papouasie au Maroc en passant par les discussions diplomatiques autour du conflit en Ukraine. En parallèle, la tech et la culture font face à des mutations majeures, marquées par l'émergence de nouveaux acteurs numériques, l'interdiction de réseaux sociaux pour les mineurs au Royaume-Uni et la fin annoncée des supports physiques chez Sony.</p>
+            </div>
+            
+            <div class="card card-coach">
+              <h2>🏃‍♂️ Le Conseil du Coach</h2>
+              <p>"Équipe-toi bien, champion ! Avec un thermomètre qui affiche entre 1.5°C et 8.5°C et un voile de brouillard matinal, c'est une excellente journée pour aller chercher l'effort et purifier tes poumons. Vise une sortie en fin de matinée ou au début d'après-midi, vers 13h00, pour profiter d'un peu de visibilité et d'une légère douceur avant que le soleil ne se couche à 17h20. Pas besoin de crème solaire avec un indice UV de 1.55, mais enfile une bonne couche technique pour braver le froid et réveiller la machine. Enfile tes baskets, lâche rien !"</p>
+            </div>
+          </div>
+
+          <div class="news-section">
+            
+              <div class="category-title">🌍 Monde</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://i.la-croix.com/x/2026/12/08/26088202-les-heurts-ont-commence-apres-un-rassemblement-pac.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.la-croix.com/international/indonesie-en-papouasie-cinq-jours-d-emeutes-sur-fond-de-discriminations-ethniques-20261208" target="_blank">Émeutes ethniques en Papouasie</a>
+                    </h3>
+                    <p class="article-summary">Cinq jours de violentes émeutes secouent la Papouasie indonésienne sur fond de discriminations.</p>
+                    <a href="https://www.la-croix.com/international/indonesie-en-papouasie-cinq-jours-d-emeutes-sur-fond-de-discriminations-ethniques-20261208" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://img.lemde.fr/2026/12/08/632/0/7590/3795/644/322/60/0/360cebe_upload-1-9y5odwfukakd-afp-20260924-c9892vz-v1-highres-moroccoparliamentvoteresults.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.lemonde.fr/afrique/article/2026/12/08/au-maroc-la-premiere-ministre-fatima-ezzahra-el-mansouri-promet-un-budget-social-pour-2027-sans-rupture-franche_6819541_3212.html" target="_blank">Budget social au Maroc pour 2027</a>
+                    </h3>
+                    <p class="article-summary">La première ministre Fatima Ezzahra El-Mansouri annonce un budget social sans rupture franche.</p>
+                    <a href="https://www.lemonde.fr/afrique/article/2026/12/08/au-maroc-la-premiere-ministre-fatima-ezzahra-el-mansouri-promet-un-budget-social-pour-2027-sans-rupture-franche_6819541_3212.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://img.lemde.fr/2026/12/08/1440/0/8640/4320/644/322/60/0/5a6b3db_upload-1-m47prq1zx4tn-ap24072705206914.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.lemonde.fr/international/article/2026/12/08/quand-l-ambassadeur-d-ukraine-en-france-tente-de-convaincre-marine-le-pen-de-revoir-sa-position-sur-l-aide-a-son-pays_6819538_3210.html" target="_blank">Offensive diplomatique ukrainienne auprès de Le Pen</a>
+                    </h3>
+                    <p class="article-summary">L'ambassadeur d'Ukraine tente de convaincre Marine Le Pen de changer sa position sur l'aide militaire.</p>
+                    <a href="https://www.lemonde.fr/international/article/2026/12/08/quand-l-ambassadeur-d-ukraine-en-france-tente-de-convaincre-marine-le-pen-de-revoir-sa-position-sur-l-aide-a-son-pays_6819538_3210.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">💻 Tech & Innovation</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://www.cbnews.fr/sites/cbnews.fr/files/styles/panoramic_w1200/public/2026-12/Capture%20d%E2%80%99e%CC%81cran%202026-12-08%20a%CC%80%2013.28.56.png?itok=asGDLFXx" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.cbnews.fr/digital/theta-rival-facebook-cartonne-son-lancement-au-danemark" target="_blank">Theta cartonne dès son lancement</a>
+                    </h3>
+                    <p class="article-summary">Ce nouveau rival de Facebook fait un démarrage en trombe sur le marché danois.</p>
+                    <a href="https://www.cbnews.fr/digital/theta-rival-facebook-cartonne-son-lancement-au-danemark" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://www.cbnews.fr/sites/cbnews.fr/files/styles/panoramic_w1200/public/2022-04/internet.jpg?itok=migWtUiJ" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.cbnews.fr/digital/royaume-uni-dizaines-reseaux-sociaux-interdits-aux-moins-16-ans" target="_blank">Réseaux sociaux interdits aux mineurs au R-U</a>
+                    </h3>
+                    <p class="article-summary">Le Royaume-Uni frappe fort en interdisant des dizaines de plateformes aux moins de 16 ans.</p>
+                    <a href="https://www.cbnews.fr/digital/royaume-uni-dizaines-reseaux-sociaux-interdits-aux-moins-16-ans" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://www.journaldugeek.com/app/uploads/2026/11/PS5-Fat-1280x853.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.journaldugeek.com/2026/12/09/fin-des-jeux-playstation-sur-disque-sony-ne-reviendra-pas-en-arriere/" target="_blank">Adieu définitif aux disques PlayStation</a>
+                    </h3>
+                    <p class="article-summary">Sony confirme sa stratégie : les jeux PlayStation sur disque, c'est définitivement terminé.</p>
+                    <a href="https://www.journaldugeek.com/2026/12/09/fin-des-jeux-playstation-sur-disque-sony-ne-reviendra-pas-en-arriere/" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">⚡ Sport</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/ZwVwmWEN6G5YNGwBu9m9cx1TWks=/0x20:2032x1163/800x0/images/Stephen-Curry-avec-les-Golden-State-Warriors-le-30-octobre-2026-2397682.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://rmcsport.bfmtv.com/basket/nba/nba-c-est-un-tresor-national-stephen-curry-signe-un-retour-fracassant-apres-sa-longue-absence_AV-202612080281.html" target="_blank">Le retour tonitruant de Stephen Curry</a>
+                    </h3>
+                    <p class="article-summary">Qualifié de trésor national, Stephen Curry effectue un come-back stratosphérique en NBA après une longue absence.</p>
+                    <a href="https://rmcsport.bfmtv.com/basket/nba/nba-c-est-un-tresor-national-stephen-curry-signe-un-retour-fracassant-apres-sa-longue-absence_AV-202612080281.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/vPPL_KFQNHYs-pMjU8RjCP1jSFE=/0x106:2048x1258/800x0/images/Frehiwot-Gesese-lors-du-3000m-steeple-a-la-Diamond-League-de-Shanghai-en-mai-2026-2397426.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://rmcsport.bfmtv.com/athletisme/le-monde-de-l-athletisme-en-deuil-l-ethiopienne-frehiwot-gesese-grand-espoir-du-3-000m-steeple-retrouvee-morte-a-l-age-de-20-ans_AV-202612070937.html" target="_blank">Tragédie dans le monde de l'athlétisme</a>
+                    </h3>
+                    <p class="article-summary">La jeune Éthiopienne Frehiwot Gesese, espoir du 3 000m steeple, est décédée tragiquement à l'âge de 20 ans.</p>
+                    <a href="https://rmcsport.bfmtv.com/athletisme/le-monde-de-l-athletisme-en-deuil-l-ethiopienne-frehiwot-gesese-grand-espoir-du-3-000m-steeple-retrouvee-morte-a-l-age-de-20-ans_AV-202612070937.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/9Ti8vo3GTQ4paDEV9pBZSlYodW0=/2x365:1586x1256/800x0/images/Jontay-Porter-avec-les-Tigers-du-Missouri-le-17-mai-2019-2397827.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://rmcsport.bfmtv.com/basket/nba/un-ancien-joueur-de-nba-confie-avoir-parie-500-millions-de-dollars-et-parfois-sur-lui-meme_AV-202612080495.html" target="_blank">Le pari fou de l'ancien joueur NBA</a>
+                    </h3>
+                    <p class="article-summary">Un ex-joueur de la ligue avoue avoir misé 500 millions de dollars, allant jusqu'à parier sur ses propres matchs.</p>
+                    <a href="https://rmcsport.bfmtv.com/basket/nba/un-ancien-joueur-de-nba-confie-avoir-parie-500-millions-de-dollars-et-parfois-sur-lui-meme_AV-202612080495.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+          </div>
+
+          <div class="footer">
+            <p>Généré avec l'Intelligence Artificielle (<b>Gemini 2.5 Flash</b>)</p>
+            <p>Bordeaux, France • 2026</p>
+          </div>
+        </div>
+      </div>
+    </body>
+    </html>
+  

@@ -1,0 +1,85 @@
+{
+  "ephemeride": "Saint Pierre Fourier",
+  "global_summary": "L'actualité de ce jour met en lumière les tensions géopolitiques et sociétales à travers le monde, de la Papouasie au Maroc en passant par les discussions diplomatiques autour du conflit en Ukraine. En parallèle, la tech et la culture font face à des mutations majeures, marquées par l'émergence de nouveaux acteurs numériques, l'interdiction de réseaux sociaux pour les mineurs au Royaume-Uni et la fin annoncée des supports physiques chez Sony.",
+  "running_advice": "Équipe-toi bien, champion ! Avec un thermomètre qui affiche entre 1.5°C et 8.5°C et un voile de brouillard matinal, c'est une excellente journée pour aller chercher l'effort et purifier tes poumons. Vise une sortie en fin de matinée ou au début d'après-midi, vers 13h00, pour profiter d'un peu de visibilité et d'une légère douceur avant que le soleil ne se couche à 17h20. Pas besoin de crème solaire avec un indice UV de 1.55, mais enfile une bonne couche technique pour braver le froid et réveiller la machine. Enfile tes baskets, lâche rien !",
+  "weather_string": "🌫️ Brouillard (1.5°C / 8.5°C)",
+  "weather_stats": {
+    "temp": "8.5°C",
+    "rain": "8%",
+    "uv": "1.55"
+  },
+  "categories": [
+    {
+      "label": "Monde",
+      "emoji": "🌍",
+      "articles": [
+        {
+          "title": "Émeutes ethniques en Papouasie",
+          "summary": "Cinq jours de violentes émeutes secouent la Papouasie indonésienne sur fond de discriminations.",
+          "url": "https://www.la-croix.com/international/indonesie-en-papouasie-cinq-jours-d-emeutes-sur-fond-de-discriminations-ethniques-20261208",
+          "image": "https://i.la-croix.com/x/2026/12/08/26088202-les-heurts-ont-commence-apres-un-rassemblement-pac.jpg"
+        },
+        {
+          "title": "Budget social au Maroc pour 2027",
+          "summary": "La première ministre Fatima Ezzahra El-Mansouri annonce un budget social sans rupture franche.",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/08/au-maroc-la-premiere-ministre-fatima-ezzahra-el-mansouri-promet-un-budget-social-pour-2027-sans-rupture-franche_6819541_3212.html",
+          "image": "https://img.lemde.fr/2026/12/08/632/0/7590/3795/644/322/60/0/360cebe_upload-1-9y5odwfukakd-afp-20260924-c9892vz-v1-highres-moroccoparliamentvoteresults.jpg"
+        },
+        {
+          "title": "Offensive diplomatique ukrainienne auprès de Le Pen",
+          "summary": "L'ambassadeur d'Ukraine tente de convaincre Marine Le Pen de changer sa position sur l'aide militaire.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/08/quand-l-ambassadeur-d-ukraine-en-france-tente-de-convaincre-marine-le-pen-de-revoir-sa-position-sur-l-aide-a-son-pays_6819538_3210.html",
+          "image": "https://img.lemde.fr/2026/12/08/1440/0/8640/4320/644/322/60/0/5a6b3db_upload-1-m47prq1zx4tn-ap24072705206914.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Tech & Innovation",
+      "emoji": "💻",
+      "articles": [
+        {
+          "title": "Theta cartonne dès son lancement",
+          "summary": "Ce nouveau rival de Facebook fait un démarrage en trombe sur le marché danois.",
+          "url": "https://www.cbnews.fr/digital/theta-rival-facebook-cartonne-son-lancement-au-danemark",
+          "image": "https://www.cbnews.fr/sites/cbnews.fr/files/styles/panoramic_w1200/public/2026-12/Capture%20d%E2%80%99e%CC%81cran%202026-12-08%20a%CC%80%2013.28.56.png?itok=asGDLFXx"
+        },
+        {
+          "title": "Réseaux sociaux interdits aux mineurs au R-U",
+          "summary": "Le Royaume-Uni frappe fort en interdisant des dizaines de plateformes aux moins de 16 ans.",
+          "url": "https://www.cbnews.fr/digital/royaume-uni-dizaines-reseaux-sociaux-interdits-aux-moins-16-ans",
+          "image": "https://www.cbnews.fr/sites/cbnews.fr/files/styles/panoramic_w1200/public/2022-04/internet.jpg?itok=migWtUiJ"
+        },
+        {
+          "title": "Adieu définitif aux disques PlayStation",
+          "summary": "Sony confirme sa stratégie : les jeux PlayStation sur disque, c'est définitivement terminé.",
+          "url": "https://www.journaldugeek.com/2026/12/09/fin-des-jeux-playstation-sur-disque-sony-ne-reviendra-pas-en-arriere/",
+          "image": "https://www.journaldugeek.com/app/uploads/2026/11/PS5-Fat-1280x853.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Sport",
+      "emoji": "⚡",
+      "articles": [
+        {
+          "title": "Le retour tonitruant de Stephen Curry",
+          "summary": "Qualifié de trésor national, Stephen Curry effectue un come-back stratosphérique en NBA après une longue absence.",
+          "url": "https://rmcsport.bfmtv.com/basket/nba/nba-c-est-un-tresor-national-stephen-curry-signe-un-retour-fracassant-apres-sa-longue-absence_AV-202612080281.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/ZwVwmWEN6G5YNGwBu9m9cx1TWks=/0x20:2032x1163/800x0/images/Stephen-Curry-avec-les-Golden-State-Warriors-le-30-octobre-2026-2397682.jpg"
+        },
+        {
+          "title": "Tragédie dans le monde de l'athlétisme",
+          "summary": "La jeune Éthiopienne Frehiwot Gesese, espoir du 3 000m steeple, est décédée tragiquement à l'âge de 20 ans.",
+          "url": "https://rmcsport.bfmtv.com/athletisme/le-monde-de-l-athletisme-en-deuil-l-ethiopienne-frehiwot-gesese-grand-espoir-du-3-000m-steeple-retrouvee-morte-a-l-age-de-20-ans_AV-202612070937.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/vPPL_KFQNHYs-pMjU8RjCP1jSFE=/0x106:2048x1258/800x0/images/Frehiwot-Gesese-lors-du-3000m-steeple-a-la-Diamond-League-de-Shanghai-en-mai-2026-2397426.jpg"
+        },
+        {
+          "title": "Le pari fou de l'ancien joueur NBA",
+          "summary": "Un ex-joueur de la ligue avoue avoir misé 500 millions de dollars, allant jusqu'à parier sur ses propres matchs.",
+          "url": "https://rmcsport.bfmtv.com/basket/nba/un-ancien-joueur-de-nba-confie-avoir-parie-500-millions-de-dollars-et-parfois-sur-lui-meme_AV-202612080495.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/9Ti8vo3GTQ4paDEV9pBZSlYodW0=/2x365:1586x1256/800x0/images/Jontay-Porter-avec-les-Tigers-du-Missouri-le-17-mai-2019-2397827.jpg"
+        }
+      ]
+    }
+  ]
+}
