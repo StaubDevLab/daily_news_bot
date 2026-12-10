@@ -1,65 +1,65 @@
 {
   "ephemeride": "Saint Romaric",
-  "global_summary": "L'actualité de ce jour oscille entre tensions géopolitiques, avancées technologiques et performances sportives XXL. Alors que la scène internationale se crispe autour du chiffrement et de dossiers judiciaires brûlants, le monde du sport vibre au rythme des exploits de nos champions, à l'image d'un Victor Wembanyama plus dominateur que jamais sur les parquets américains. Côté tech et économie, l'innovation continue de bousculer nos habitudes, obligeant chacun à rester affûté.\n\nMais rappelez-vous, l'information ne vaut rien sans l'action ! Tout comme nos athlètes qui affrontent la pression des finales, c'est sur le terrain de vos objectifs personnels que vous devez faire la différence aujourd'hui. Enfilez vos baskets, canalisez cette énergie bouillonnante et visez l'excellence, peu importe les obstacles sur votre route.",
-  "running_advice": "Avec 8°C à 14°C au thermomètre, la température est idéale pour enfiler ses baskets sans transpirer à grosses gouttes. Attention toutefois : avec 73% de risques d'averses, la pluie s'invite sur le parcours. Équipez-vous d'une veste déperlante et d'un bon mental ! Le créneau parfait se situe entre 12h00 et 14h00 pour éviter les averses matinales et profiter d'une accélération du rythme cardiaque. Pas besoin de crème solaire avec un UV de 1.95, mais foncez vous oxygéner !",
-  "weather_string": "🌦️ Averses (8.1°C / 13.8°C)",
+  "global_summary": "L'actualité de ce jour met en lumière de grands défis géopolitiques et sociétaux, marqués par des décisions judiciaires retentissantes, à l'instar de l'annulation d'un accord de santé au Kenya ou de nouvelles inculpations visant des personnalités controversées. Sur le plan technologique et économique, la course aux marchés de prédiction s'accélère tandis que les débats sur la régulation d'internet persistent.\n\nDu côté des performances et de la culture, la scène sportive vibre au rythme des exploits de Victor Wembanyama en NBA et des tensions en rugby, tandis que le monde du divertissement discute des adaptations et des dérives des nouvelles technologies. Restez connectés, affûtez votre esprit critique et gardez le cap sur vos objectifs pour cette journée !",
+  "running_advice": "Avec 8°C à 14°C au thermomètre et une humidité marquée par 73% de risques d'averses, c'est le moment idéal pour chausser vos baskets et prouver votre mental d'acier ! La pluie n'est qu'un prétexte pour les plus faibles. Pour éviter les gouttes tout en profitant du jour, visez une sortie entre 12h00 et 14h00, quand la luminosité est au maximum. Pas besoin de crème solaire avec un indice UV de 1.95, mais enfilez une bonne veste technique et allez chercher la victoire ! Let's go !",
+  "weather_string": "🌦️ Averses (8.1°C / 14.3°C)",
   "weather_stats": {
-    "temp": "13.8°C",
+    "temp": "14.3°C",
     "rain": "73%",
     "uv": "1.95"
   },
   "categories": [
     {
-      "label": "Sport",
-      "emoji": "🏅",
-      "articles": [
-        {
-          "title": "Wembanyama écrase tout sur son passage",
-          "summary": "Le prodige français signe une action XXL et qualifie les Spurs en finale de la NBA Cup.",
-          "url": "https://rmcsport.bfmtv.com/basket/nba/victor-wembanyama-qualifie-les-spurs-en-finale-de-nba-cup_AV-202612090105.html",
-          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/P6DpYlxygfkv-pj4-RMAGejiHg4=/0x5:768x437/800x0/images/Le-basketteur-francais-Victor-Wembanyama-lors-d-un-match-de-NBA-des-San-Antonio-Spurs-contre-les-Chicago-Bulls-le-11-novembre-2026-a-Chicago-2383987.jpg"
-        },
-        {
-          "title": "Antoine Dupont sous haute surveillance",
-          "summary": "Le capitaine français est attendu de pied ferme par les Sud-Africains pour le choc européen.",
-          "url": "https://rmcsport.bfmtv.com/rugby/coupe-d-europe/lions-stade-toulousain-il-s-est-mis-une-cible-dans-le-dos-antoine-dupont-attendu-de-pied-ferme-par-les-sud-africains_AV-202612090688.html",
-          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Yke2W44vDanFG-NQ9CMzbP_PTRI=/0x0:288x162/800x0/images/Le-chambrage-d-Antoine-Dupont-apres-la-victoire-du-XV-de-France-face-a-l-Afrique-du-Sud-le-29-novembre-2026-2392774.jpg"
-        }
-      ]
-    },
-    {
-      "label": "Tech & Innovation",
-      "emoji": "💻",
-      "articles": [
-        {
-          "title": "Le chiffrement sur internet menacé",
-          "summary": "Un enjeu crucial pour la sécurité des données personnelles et la liberté numérique mondiale.",
-          "url": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261209-le-chiffrement-sur-internet-en-danger",
-          "image": "https://s.france24.com/media/display/66049fd6-f3f6-11f1-9efb-f11af202405b/w:1024/p:16x9/Francais-2026-12-09T17-27-01-343Z.jpg"
-        },
-        {
-          "title": "Révolution pour la pizza maison",
-          "summary": "Le test du nouveau pétrin à spirale Ooni Halo Core promet des résultats parfaits.",
-          "url": "https://www.journaldugeek.com/test/test-ooni-halo-core-ce-petrin-a-spirale-va-changer-vos-pizzas-maison/",
-          "image": "https://www.journaldugeek.com/app/uploads/2026/12/ooni-halo-hero-1280x853.jpg"
-        }
-      ]
-    },
-    {
-      "label": "Monde & France",
+      "label": "Monde",
       "emoji": "🌍",
       "articles": [
         {
-          "title": "Nouvelles accusations contre Andrew Tate",
-          "summary": "L'influencer est visé par une inculpation pour des infractions sexuelles impliquant une mineure.",
+          "title": "Andrew Tate visé par de nouvelles charges",
+          "summary": "Nouvelle inculpation pour Andrew Tate, cette fois pour des infractions sexuelles impliquant une mineure.",
           "url": "https://www.nouvelobs.com/monde/20261209.OBS186757/que-sait-on-de-l-inculpation-d-andrew-tate-pour-de-nouvelles-infractions-sexuelles-impliquant-une-mineure.html",
           "image": "https://focus.nouvelobs.com/2026/12/09/19/0/1024/682/0/0/60/0/0558423_ftp-1-hnvkttpyth11-afp-d9z22cq-1024.jpg"
         },
         {
-          "title": "Fin de la pompe à chaleur seule",
-          "summary": "Le dispositif MaPrimeRénov' évolue et exclut désormais le financement unique des PAC.",
+          "title": "Coup de frein judiciaire au Kenya",
+          "summary": "La justice kényane annule l'accord de santé controversé qui avait été signé avec Washington.",
+          "url": "https://www.la-croix.com/international/au-kenya-la-justice-annule-l-accord-de-sante-controverse-signe-avec-washington-20261209",
+          "image": "https://i.la-croix.com/x/2026/12/09/2609375-le-secretaire-d-etat-americain-marco-rubio-a-dr-et.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Tech",
+      "emoji": "💻",
+      "articles": [
+        {
+          "title": "Le chiffrement sur internet menacé",
+          "summary": "Les experts s'inquiètent de la mise en danger croissante de la sécurité et du chiffrement en ligne.",
+          "url": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261209-le-chiffrement-sur-internet-en-danger",
+          "image": "https://s.france24.com/media/display/66049fd6-f3f6-11f1-9efb-f11af202405b/w:1024/p:16x9/Francais-2026-12-09T17-27-01-343Z.jpg"
+        },
+        {
+          "title": "Fin des aides pour la pompe à chaleur seule",
+          "summary": "Le dispositif MaPrimeRénov' évolue et ne financera plus l'installation d'une pompe à chaleur seule.",
           "url": "https://www.capital.fr/immobilier/maprimerenov-la-pompe-a-chaleur-seule-n-est-plus-financee-annonce-vincent-jeanbrun-1532547",
           "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~09~0b09b021-a6b9-4f3c-ac0b-18994d423a07.jpg/1200x900/focus-point/1260%2C1533/maprimerenov-la-pompe-a-chaleur-seule-n-est-plus-financee-annonce-vincent-jeanbrun.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Sport",
+      "emoji": "🔥",
+      "articles": [
+        {
+          "title": "Wembanyama enflamme la NBA Cup",
+          "summary": "Auteur d'actions stratosphériques, Victor Wembanyama porte les Spurs et valide leur qualification en finale.",
+          "url": "https://rmcsport.bfmtv.com/basket/nba/victor-wembanyama-qualifie-les-spurs-en-finale-de-nba-cup_AV-202612090105.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/P6DpYlxygfkv-pj4-RMAGejiHg4=/0x5:768x437/800x0/images/Le-basketteur-francais-Victor-Wembanyama-lors-d-un-match-de-NBA-des-San-Antonio-Spurs-contre-les-Chicago-Bulls-le-11-novembre-2026-a-Chicago-2383987.jpg"
+        },
+        {
+          "title": "Antoine Dupont visé par les Sud-Africains",
+          "summary": "Le demi de sélénite tricolore est attendu de pied ferme et sous haute surveillance par les clubs sud-africains.",
+          "url": "https://rmcsport.bfmtv.com/rugby/coupe-d-europe/lions-stade-toulousain-il-s-est-mis-une-cible-dans-le-dos-antoine-dupont-attendu-de-pied-ferme-par-les-sud-africains_AV-202612090688.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Yke2W44vDanFG-NQ9CMzbP_PTRI=/0x0:288x162/800x0/images/Le-chambrage-d-Antoine-Dupont-apres-la-victoire-du-XV-de-France-face-a-l-Afrique-du-Sud-le-29-novembre-2026-2392774.jpg"
         }
       ]
     }
