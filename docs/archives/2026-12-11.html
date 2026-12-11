@@ -1,0 +1,269 @@
+
+    <!DOCTYPE html>
+    <html lang="fr">
+    <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Votre Brief Matinal - 11/12/2026</title>
+      <style>
+        /* Reset & Base */
+        body { 
+          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+          line-height: 1.6; 
+          color: #374151; 
+          margin: 0; 
+          padding: 0; 
+          background-color: #f3f4f6; 
+        }
+        .wrapper { padding: 40px 20px; }
+        .container { 
+          max-width: 640px; 
+          margin: 0 auto; 
+          background-color: #ffffff; 
+          border-radius: 24px; 
+          overflow: hidden;
+          box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Header */
+        .header { 
+          padding: 50px 30px; 
+          text-align: center; 
+          background: linear-gradient(135deg, #4f46e5 0%, #3b82f6 100%); 
+          color: white; 
+        }
+        .header h1 { 
+          margin: 0; 
+          font-size: 32px; 
+          font-weight: 800;
+          letter-spacing: -1px; 
+        }
+        .header .date { 
+          margin: 10px 0 0; 
+          opacity: 0.9; 
+          font-size: 16px; 
+          font-weight: 500;
+          text-transform: capitalize; 
+        }
+        .weather-badge { 
+          margin-top: 25px; 
+          background: rgba(255,255,255,0.2); 
+          padding: 10px 20px; 
+          border-radius: 9999px; 
+          display: inline-block; 
+          font-weight: 600; 
+          font-size: 14px; 
+          border: 1px solid rgba(255,255,255,0.3); 
+        }
+        
+        /* Highlight Cards (Coach & Summary) */
+        .highlights {
+          padding: 30px 30px 10px;
+          background-color: #fafbfc;
+          border-bottom: 1px solid #f3f4f6;
+        }
+        .card { 
+          border-radius: 16px; 
+          padding: 24px; 
+          margin-bottom: 20px; 
+        }
+        .card-summary { 
+          background: linear-gradient(to right bottom, #f0fdf4, #dcfce7); 
+          border: 1px solid #bbf7d0; 
+          color: #166534;
+        }
+        .card-summary h2 { color: #15803d; }
+        
+        .card-coach { 
+          background: linear-gradient(to right bottom, #fffbeb, #fef3c7); 
+          border: 1px solid #fde68a; 
+          color: #92400e;
+        }
+        .card-coach h2 { color: #b45309; }
+        
+        .card h2 { 
+          margin: 0 0 10px 0; 
+          font-size: 15px; 
+          text-transform: uppercase; 
+          letter-spacing: 1.5px; 
+        }
+        .card p { 
+          margin: 0; 
+          font-size: 16px; 
+          line-height: 1.6;
+        }
+        .card-coach p { font-style: italic; font-weight: 500; }
+
+        /* Categories & Articles */
+        .news-section { padding: 20px 0 30px; }
+        .category-title { 
+          font-size: 22px; 
+          font-weight: 800; 
+          color: #111827; 
+          padding: 0 30px;
+          margin: 30px 0 20px; 
+        }
+        .article-card { 
+          margin: 0 30px 25px;
+          border-radius: 16px;
+          border: 1px solid #e5e7eb;
+          background: #ffffff;
+          overflow: hidden;
+          box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+        }
+        .article-img { 
+          width: 100%; 
+          height: 220px; 
+          object-fit: cover; 
+          background-color: #f3f4f6; 
+          display: block;
+        }
+        .article-content { 
+          padding: 24px; 
+        }
+        .article-title { 
+          font-size: 20px; 
+          font-weight: 700; 
+          margin: 0 0 12px 0; 
+          color: #111827; 
+          line-height: 1.3; 
+        }
+        .article-title a {
+          color: inherit;
+          text-decoration: none;
+        }
+        .article-summary { 
+          color: #4b5563; 
+          font-size: 16px; 
+          margin-bottom: 20px; 
+          line-height: 1.6;
+        }
+        .read-more { 
+          display: inline-block;
+          background-color: #eff6ff;
+          color: #2563eb; 
+          font-weight: 600; 
+          font-size: 14px; 
+          text-decoration: none; 
+          padding: 10px 20px;
+          border-radius: 8px;
+        }
+        
+        /* Footer */
+        .footer { 
+          padding: 40px 30px; 
+          text-align: center; 
+          font-size: 13px; 
+          color: #9ca3af; 
+          background-color: #f9fafb; 
+          border-top: 1px solid #f3f4f6; 
+        }
+        .footer p { margin: 5px 0; }
+        .footer b { color: #6b7280; }
+        
+        /* Web specific for the archive page */
+        .archives-link { margin-top: 15px; color: #6366f1; font-weight: bold; text-decoration: none; display: inline-block; }
+        .archives-link:hover { text-decoration: underline; }
+      </style>
+    </head>
+    <body>
+      <div class="wrapper">
+        <div class="container">
+          <div style="text-align: center; margin-bottom: 15px;">
+            <a href="https://staubdevlab.github.io/daily_news_bot/" style="color: #6b7280; font-size: 13px; text-decoration: underline;">Visionner le contenu sur une page web</a>
+          </div>
+          <div class="header">
+            <h1>🗞️ Votre Brief Matinal</h1>
+            <p class="date">vendredi 11 décembre • Saint Daniel</p>
+            <div class="weather-badge">
+              🌦️ Averses (7.5°C / 13°C) &nbsp;|&nbsp; ☀️ UV: 1.9 &nbsp;|&nbsp; 💧 45%
+            </div>
+          </div>
+
+          <div class="highlights">
+            <div class="card card-summary">
+              <h2>☕ L'essentiel du jour</h2>
+              <p>L'actualité de ce jour est marquée par de forts contrastes entre exploits sportifs, tensions géopolitiques et enjeux technologiques majeurs. Alors que la planète s'interroge sur les nouveaux défis de la décarbonation, le monde du sport vibre au rythme des performances exceptionnelles et des incertitudes, à l'image du suspense autour de la finale de Victor Wembanyama en NBA Cup. Côté tech et culture, l'effervescence des Game Awards rappelle la vitalité d'une industrie en constante réinvention.
+
+Mais cette journée nous rappelle aussi la dure réalité du terrain, entre affaires judiciaires lourdes et questions de société pressantes, de Bordeaux aux arènes internationales. C'est le moment plus que jamais de garder le cap, de canaliser son énergie et de transformer chaque obstacle en opportunité d'entraînement et de dépassement de soi. Enfilez vos baskets, restez affûtés et dominons cette journée ensemble !</p>
+            </div>
+            
+            <div class="card card-coach">
+              <h2>🏃‍♂️ Le Conseil du Coach</h2>
+              <p>"Avec 10°C au compteur et une petite fraîcheur automnale, les conditions sont globalement correctes pour enfiler les baskets, mais attention aux 45% de risques d'averses ! Entre 12h30 et 14h00, c'est la fenêtre idéale pour couper ta journée et profiter d'un moment potentiellement plus sec entre deux gouttes. Pas besoin de crème solaire avec un timide indice UV de 1.9, mais équipe-toi d'une bonne veste imperméable légère. Allez, pas d'excuses : on sort, on respire et on carbure à l'énergie positive !"</p>
+            </div>
+          </div>
+
+          <div class="news-section">
+            
+              <div class="category-title">🌍 Monde</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://img.lemde.fr/2026/11/05/286/0/3418/1709/644/322/60/0/aadcb51_upload-1-hxcoopao92uo-000-c9lz2zf.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.lemonde.fr/planete/article/2026/12/10/la-chine-decouvre-les-nouveaux-dilemmes-de-la-decarbonation_6820375_3244.html" target="_blank">Les nouveaux dilemmes verts de la Chine</a>
+                    </h3>
+                    <p class="article-summary">Pékin fait face à des défis complexes et inédits dans sa stratégie de décarbonation industrielle.</p>
+                    <a href="https://www.lemonde.fr/planete/article/2026/12/10/la-chine-decouvre-les-nouveaux-dilemmes-de-la-decarbonation_6820375_3244.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">🇫🇷 France</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://pictures.corsematin.com/media/afp/502bf8f1e20b6f4ffecf2f2f86261cf44bca24af.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.corsematin.com/article/francemonde/42066827988914/viols-dans-une-ecole-catholique-lex-instituteur-condamne-a-20-ans-de-reclusion" target="_blank">Condamnation historique à 20 ans de réclusion</a>
+                    </h3>
+                    <p class="article-summary">L'ex-instituteur jugé pour des viols dans une école catholique lourdement condamné par la justice.</p>
+                    <a href="https://www.corsematin.com/article/francemonde/42066827988914/viols-dans-une-ecole-catholique-lex-instituteur-condamne-a-20-ans-de-reclusion" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">🎮 Tech & Jeux</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://www.journaldugeek.com/app/uploads/2026/12/resume-the-game-awards-2026-1280x853.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.journaldugeek.com/2026/12/11/the-game-awards-2026-le-resume-complet-de-la-ceremonie-annonces-gagnants/" target="_blank">Le résumé complet des Game Awards 2026</a>
+                    </h3>
+                    <p class="article-summary">Toutes les annonces, les surprises et les grands gagnants de la cérémonie de l'année.</p>
+                    <a href="https://www.journaldugeek.com/2026/12/11/the-game-awards-2026-le-resume-complet-de-la-ceremonie-annonces-gagnants/" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">🏀 Sport</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/kpjHp9Gx_M8Rz-mEAPfgy8ZwNmY=/0x45:2048x1197/800x0/images/Victor-Wembanyama-le-27-octobre-2026-2373355.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://rmcsport.bfmtv.com/basket/nba/nba-touche-au-genou-gauche-et-incertain-victor-wembanyama-ne-veut-pas-manquer-la-finale-de-nba-cup_AV-202612110086.html" target="_blank">Wembanyama incertain mais prêt à tout</a>
+                    </h3>
+                    <p class="article-summary">Touché au genou, le prodige français veut absolument disputer la grande finale de la NBA Cup.</p>
+                    <a href="https://rmcsport.bfmtv.com/basket/nba/nba-touche-au-genou-gauche-et-incertain-victor-wembanyama-ne-veut-pas-manquer-la-finale-de-nba-cup_AV-202612110086.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+          </div>
+
+          <div class="footer">
+            <p>Généré avec l'Intelligence Artificielle (<b>Gemini 2.5 Flash</b>)</p>
+            <p>Bordeaux, France • 2026</p>
+          </div>
+        </div>
+      </div>
+    </body>
+    </html>
+  

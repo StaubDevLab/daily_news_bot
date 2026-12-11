@@ -1,0 +1,61 @@
+{
+  "ephemeride": "Saint Daniel",
+  "global_summary": "L'actualité de ce jour est marquée par de forts contrastes entre exploits sportifs, tensions géopolitiques et enjeux technologiques majeurs. Alors que la planète s'interroge sur les nouveaux défis de la décarbonation, le monde du sport vibre au rythme des performances exceptionnelles et des incertitudes, à l'image du suspense autour de la finale de Victor Wembanyama en NBA Cup. Côté tech et culture, l'effervescence des Game Awards rappelle la vitalité d'une industrie en constante réinvention.\n\nMais cette journée nous rappelle aussi la dure réalité du terrain, entre affaires judiciaires lourdes et questions de société pressantes, de Bordeaux aux arènes internationales. C'est le moment plus que jamais de garder le cap, de canaliser son énergie et de transformer chaque obstacle en opportunité d'entraînement et de dépassement de soi. Enfilez vos baskets, restez affûtés et dominons cette journée ensemble !",
+  "running_advice": "Avec 10°C au compteur et une petite fraîcheur automnale, les conditions sont globalement correctes pour enfiler les baskets, mais attention aux 45% de risques d'averses ! Entre 12h30 et 14h00, c'est la fenêtre idéale pour couper ta journée et profiter d'un moment potentiellement plus sec entre deux gouttes. Pas besoin de crème solaire avec un timide indice UV de 1.9, mais équipe-toi d'une bonne veste imperméable légère. Allez, pas d'excuses : on sort, on respire et on carbure à l'énergie positive !",
+  "weather_string": "🌦️ Averses (7.5°C / 13°C)",
+  "weather_stats": {
+    "temp": "13°C",
+    "rain": "45%",
+    "uv": "1.9"
+  },
+  "categories": [
+    {
+      "label": "Monde",
+      "emoji": "🌍",
+      "articles": [
+        {
+          "title": "Les nouveaux dilemmes verts de la Chine",
+          "summary": "Pékin fait face à des défis complexes et inédits dans sa stratégie de décarbonation industrielle.",
+          "url": "https://www.lemonde.fr/planete/article/2026/12/10/la-chine-decouvre-les-nouveaux-dilemmes-de-la-decarbonation_6820375_3244.html",
+          "image": "https://img.lemde.fr/2026/11/05/286/0/3418/1709/644/322/60/0/aadcb51_upload-1-hxcoopao92uo-000-c9lz2zf.jpg"
+        }
+      ]
+    },
+    {
+      "label": "France",
+      "emoji": "🇫🇷",
+      "articles": [
+        {
+          "title": "Condamnation historique à 20 ans de réclusion",
+          "summary": "L'ex-instituteur jugé pour des viols dans une école catholique lourdement condamné par la justice.",
+          "url": "https://www.corsematin.com/article/francemonde/42066827988914/viols-dans-une-ecole-catholique-lex-instituteur-condamne-a-20-ans-de-reclusion",
+          "image": "https://pictures.corsematin.com/media/afp/502bf8f1e20b6f4ffecf2f2f86261cf44bca24af.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Tech & Jeux",
+      "emoji": "🎮",
+      "articles": [
+        {
+          "title": "Le résumé complet des Game Awards 2026",
+          "summary": "Toutes les annonces, les surprises et les grands gagnants de la cérémonie de l'année.",
+          "url": "https://www.journaldugeek.com/2026/12/11/the-game-awards-2026-le-resume-complet-de-la-ceremonie-annonces-gagnants/",
+          "image": "https://www.journaldugeek.com/app/uploads/2026/12/resume-the-game-awards-2026-1280x853.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Sport",
+      "emoji": "🏀",
+      "articles": [
+        {
+          "title": "Wembanyama incertain mais prêt à tout",
+          "summary": "Touché au genou, le prodige français veut absolument disputer la grande finale de la NBA Cup.",
+          "url": "https://rmcsport.bfmtv.com/basket/nba/nba-touche-au-genou-gauche-et-incertain-victor-wembanyama-ne-veut-pas-manquer-la-finale-de-nba-cup_AV-202612110086.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/kpjHp9Gx_M8Rz-mEAPfgy8ZwNmY=/0x45:2048x1197/800x0/images/Victor-Wembanyama-le-27-octobre-2026-2373355.jpg"
+        }
+      ]
+    }
+  ]
+}
