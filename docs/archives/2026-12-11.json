@@ -1,10 +1,10 @@
 {
   "ephemeride": "Saint Daniel",
-  "global_summary": "L'actualité de ce jour est marquée par de forts contrastes entre exploits sportifs, tensions géopolitiques et enjeux technologiques majeurs. Alors que la planète s'interroge sur les nouveaux défis de la décarbonation, le monde du sport vibre au rythme des performances exceptionnelles et des incertitudes, à l'image du suspense autour de la finale de Victor Wembanyama en NBA Cup. Côté tech et culture, l'effervescence des Game Awards rappelle la vitalité d'une industrie en constante réinvention.\n\nMais cette journée nous rappelle aussi la dure réalité du terrain, entre affaires judiciaires lourdes et questions de société pressantes, de Bordeaux aux arènes internationales. C'est le moment plus que jamais de garder le cap, de canaliser son énergie et de transformer chaque obstacle en opportunité d'entraînement et de dépassement de soi. Enfilez vos baskets, restez affûtés et dominons cette journée ensemble !",
-  "running_advice": "Avec 10°C au compteur et une petite fraîcheur automnale, les conditions sont globalement correctes pour enfiler les baskets, mais attention aux 45% de risques d'averses ! Entre 12h30 et 14h00, c'est la fenêtre idéale pour couper ta journée et profiter d'un moment potentiellement plus sec entre deux gouttes. Pas besoin de crème solaire avec un timide indice UV de 1.9, mais équipe-toi d'une bonne veste imperméable légère. Allez, pas d'excuses : on sort, on respire et on carbure à l'énergie positive !",
-  "weather_string": "🌦️ Averses (7.5°C / 13°C)",
+  "global_summary": "L'actualité de ce jeudi est marquée par des contrastes saisissants, entre les soubresauts de la scène géopolitique et économique mondiale et les grandes échéances sportives internationales. Tandis que la transition écologique et les tensions sociales continuent d'agiter les débats à l'international et en France, le monde du sport vibre au rythme des exploits et des défis de ses plus grandes stars.\n\nDu côté de la culture pop et du divertissement, les annonces majeures des Game Awards captivent les passionnés de tech et de gaming, confirmant que l'innovation et le divertissement restent des moteurs essentiels de notre quotidien. Restez concentrés, gardez le cap et abordez cette journée avec la même détermination que nos athlètes !",
+  "running_advice": "Équipez-vous bien, les champions ! Avec une température oscillant entre 7,6°C et 13,3°C et un risque d'averses de 45%, c'est une météo typique de battant pour avaler les kilomètres. La fenêtre idéale pour aller courir se situe entre 11h00 et 14h00 pour éviter les averses matinales tout en profitant d'un peu de luminosité avant la tombée de la nuit à 17h20. Pas besoin de crème solaire avec un indice UV bas à 1.9, mais enfilez une veste coupe-vent imperméable et donnez tout sur le bitume !",
+  "weather_string": "🌦️ Averses (7.6°C / 13.3°C)",
   "weather_stats": {
-    "temp": "13°C",
+    "temp": "13.3°C",
     "rain": "45%",
     "uv": "1.9"
   },
@@ -14,10 +14,22 @@
       "emoji": "🌍",
       "articles": [
         {
-          "title": "Les nouveaux dilemmes verts de la Chine",
-          "summary": "Pékin fait face à des défis complexes et inédits dans sa stratégie de décarbonation industrielle.",
+          "title": "La Chine face aux défis de la décarbonation",
+          "summary": "Pékin découvre de nouveaux dilemmes complexes dans sa marche forcée vers la neutralité carbone.",
           "url": "https://www.lemonde.fr/planete/article/2026/12/10/la-chine-decouvre-les-nouveaux-dilemmes-de-la-decarbonation_6820375_3244.html",
           "image": "https://img.lemde.fr/2026/11/05/286/0/3418/1709/644/322/60/0/aadcb51_upload-1-hxcoopao92uo-000-c9lz2zf.jpg"
+        },
+        {
+          "title": "Montée des tensions et du racisme en France",
+          "summary": "L'écrivain Sabyl Ghoussoub alerte sur la recrudescence alarmante des actes et propos racistes.",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-sale-juif-sale-arabe-sabyl-ghoussoub-d%C3%A9nonce-la-mont%C3%A9e-du-racisme-en-france",
+          "image": "https://s.france24.com/media/display/66f9a014-f4c1-11f1-b9a9-f7e012e49acf/w:1024/p:16x9/Vignette-verticale-Avec-Judith-12-100.png"
+        },
+        {
+          "title": "Bras de fer judiciaire autour de migrants à Madrid",
+          "summary": "La région de Madrid saisit la justice après un transfert litigieux de quatre mineurs.",
+          "url": "https://www.fdesouche.com/2026/12/10/espagne-la-region-de-madrid-saisit-la-justice-contre-le-representant-de-letat-a/",
+          "image": "https://www.fdesouche.com/wp-content/uploads/2026/12/madrid-garcia-martin-9-decembre-2026.jpg"
         }
       ]
     },
@@ -26,10 +38,16 @@
       "emoji": "🇫🇷",
       "articles": [
         {
-          "title": "Condamnation historique à 20 ans de réclusion",
-          "summary": "L'ex-instituteur jugé pour des viols dans une école catholique lourdement condamné par la justice.",
+          "title": "Condamnation lourde pour l'ex-instituteur de l'école catholique",
+          "summary": "L'ancien enseignant a été condamné à 20 ans de réclusion criminelle pour viols sur mineurs.",
           "url": "https://www.corsematin.com/article/francemonde/42066827988914/viols-dans-une-ecole-catholique-lex-instituteur-condamne-a-20-ans-de-reclusion",
           "image": "https://pictures.corsematin.com/media/afp/502bf8f1e20b6f4ffecf2f2f86261cf44bca24af.jpg"
+        },
+        {
+          "title": "Nice inaugure enfin son nouvel hôtel des polices",
+          "summary": "Un équipement moderne tant attendu qui vient renforcer la sécurité et les conditions de travail locales.",
+          "url": "https://www.bfmtv.com/cote-d-azur/replay-emissions/bonsoir-cote-d-azur/video-nice-le-nouvel-hotel-des-polices-enfin-livre_VN-202612100764.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/xe21OxfONrjWJ_H8TwEvvWX54Sg=/0x0:1280x720/800x0/images/Nice-le-nouvel-hotel-des-polices-enfin-livre-2399497.jpg"
         }
       ]
     },
@@ -39,21 +57,63 @@
       "articles": [
         {
           "title": "Le résumé complet des Game Awards 2026",
-          "summary": "Toutes les annonces, les surprises et les grands gagnants de la cérémonie de l'année.",
+          "summary": "Découvrez toutes les annonces majeures, les surprises et les grands gagnants de la cérémonie.",
           "url": "https://www.journaldugeek.com/2026/12/11/the-game-awards-2026-le-resume-complet-de-la-ceremonie-annonces-gagnants/",
           "image": "https://www.journaldugeek.com/app/uploads/2026/12/resume-the-game-awards-2026-1280x853.jpg"
+        },
+        {
+          "title": "Une seconde ville cachée dans GTA 6 ?",
+          "summary": "Un message mystérieux découvert dans une radio du jeu sème le doute chez les joueurs.",
+          "url": "https://www.journaldugeek.com/2026/12/10/gta-6-cest-quoi-ce-message-cache-dans-une-radio-qui-sous-entends-quune-seconde-ville-se-cache-sous-la-carte-du-jeu/",
+          "image": "https://www.journaldugeek.com/app/uploads/2026/12/gta-6-ville-cachee-seconde-map-1280x853.jpg"
+        },
+        {
+          "title": "Bon plan audio avec le casque Shokz OpenSwim Pro",
+          "summary": "Le modèle à oreilles libres et étanche chute de prix chez Amazon pour les fêtes.",
+          "url": "https://www.clubic.com/bons-plans-643870-ce-casque-shokz-openswim-pro-a-oreilles-libres-et-32-go-de-mp3-baisse-a-194-chez-amazon-cadeau-de-noel.html",
+          "image": "https://pic.clubic.com/v1/images/2262800/raw"
+        }
+      ]
+    },
+    {
+      "label": "Business",
+      "emoji": "💼",
+      "articles": [
+        {
+          "title": "Le pari audacieux de Sidi Mohamed Kagnassi sur Oragroup",
+          "summary": "Analyse d'un rachat bancaire stratégique qui pourrait redessiner le paysage financier en Afrique.",
+          "url": "https://www.jeuneafrique.com/1870040/economie-entreprises/rachat-doragroup-le-pari-bancaire-et-financier-de-sidi-mohamed-kagnassi-peut-il-etre-gagnant/",
+          "image": "https://prod.cdn-medias.jeuneafrique.com/cdn-cgi/image/q=auto,f=auto,metadata=none,width=1280,height=960,fit=cover,gravity=0.5152x0.4986/https://prod.cdn-medias.jeuneafrique.com/medias/2026/12/10/jad20261210-eco-optimus-repreneur-oragroup-sidimohamedkagnassi.jpg"
+        },
+        {
+          "title": "La volaille de Bresse vaut-elle son prix pour les fêtes ?",
+          "summary": "Zoom sur ce mets d'exception de l'Ain et sa légitimité tarifaire à l'approche de Noël.",
+          "url": "https://www.leprogres.fr/economie/2026/12/10/la-volaille-de-bresse-un-mets-de-choix-pour-les-fetes-justifie-t-elle-son-prix",
+          "image": "https://cdn-s-www.leprogres.fr/images/6D284F1B-EF36-42EA-ADF3-959DA5FF8440/MF_contenu/la-volaille-de-bresse-un-mets-de-choix-pour-les-fetes-justifie-t-elle-son-prix-1796924832.jpg"
         }
       ]
     },
     {
       "label": "Sport",
-      "emoji": "🏀",
+      "emoji": "🏆",
       "articles": [
         {
-          "title": "Wembanyama incertain mais prêt à tout",
-          "summary": "Touché au genou, le prodige français veut absolument disputer la grande finale de la NBA Cup.",
+          "title": "Wembanyama incertain mais déterminé pour la finale de NBA Cup",
+          "summary": "Touché au genou gauche, le prodige français veut tout faire pour affronter Boston.",
           "url": "https://rmcsport.bfmtv.com/basket/nba/nba-touche-au-genou-gauche-et-incertain-victor-wembanyama-ne-veut-pas-manquer-la-finale-de-nba-cup_AV-202612110086.html",
           "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/kpjHp9Gx_M8Rz-mEAPfgy8ZwNmY=/0x45:2048x1197/800x0/images/Victor-Wembanyama-le-27-octobre-2026-2373355.jpg"
+        },
+        {
+          "title": "Le Paris Basketball s'offre le scalp du Real Madrid",
+          "summary": "En feu en Euroligue, le club parisien prolonge sa série de victoires face à un géant européen.",
+          "url": "https://rmcsport.bfmtv.com/basket/euroligue/euroligue-en-feu-le-paris-basketball-poursuit-sa-folle-serie-en-s-offrant-le-real-madrid_AD-202612100942.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/erGdnoPmB-jqCBIpYvPUAqDK3Kg=/0x140:2048x1292/800x0/images/Nadir-Hifi-lors-du-match-d-Euroligue-entre-Paris-et-le-Real-Madrid-le-10-12-2026-2399631.jpg"
+        },
+        {
+          "title": "Le champion du monde d'échecs victime de racisme",
+          "summary": "Dommaraju Gukesh ciblé par des commentaires déplacés de la part de consultants espagnols.",
+          "url": "https://rmcsport.bfmtv.com/societe/curry-masala-pour-le-diner-le-champion-du-monde-d-echecs-vise-par-des-propos-racistes-de-la-part-des-commentateurs-espagnols_AN-202612090278.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/A3Jmu3_24Opa6nvm0cjVSEnKLkg=/1x56:2017x1190/800x0/images/Dommaraju-Gukesh-lors-du-championnat-du-monde-d-echecs-le-12-decembre-2024-2398383.jpg"
         }
       ]
     }
