@@ -1,0 +1,335 @@
+
+    <!DOCTYPE html>
+    <html lang="fr">
+    <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Votre Brief Matinal - 13/12/2026</title>
+      <style>
+        /* Reset & Base */
+        body { 
+          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+          line-height: 1.6; 
+          color: #374151; 
+          margin: 0; 
+          padding: 0; 
+          background-color: #f3f4f6; 
+        }
+        .wrapper { padding: 40px 20px; }
+        .container { 
+          max-width: 640px; 
+          margin: 0 auto; 
+          background-color: #ffffff; 
+          border-radius: 24px; 
+          overflow: hidden;
+          box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Header */
+        .header { 
+          padding: 50px 30px; 
+          text-align: center; 
+          background: linear-gradient(135deg, #4f46e5 0%, #3b82f6 100%); 
+          color: white; 
+        }
+        .header h1 { 
+          margin: 0; 
+          font-size: 32px; 
+          font-weight: 800;
+          letter-spacing: -1px; 
+        }
+        .header .date { 
+          margin: 10px 0 0; 
+          opacity: 0.9; 
+          font-size: 16px; 
+          font-weight: 500;
+          text-transform: capitalize; 
+        }
+        .weather-badge { 
+          margin-top: 25px; 
+          background: rgba(255,255,255,0.2); 
+          padding: 10px 20px; 
+          border-radius: 9999px; 
+          display: inline-block; 
+          font-weight: 600; 
+          font-size: 14px; 
+          border: 1px solid rgba(255,255,255,0.3); 
+        }
+        
+        /* Highlight Cards (Coach & Summary) */
+        .highlights {
+          padding: 30px 30px 10px;
+          background-color: #fafbfc;
+          border-bottom: 1px solid #f3f4f6;
+        }
+        .card { 
+          border-radius: 16px; 
+          padding: 24px; 
+          margin-bottom: 20px; 
+        }
+        .card-summary { 
+          background: linear-gradient(to right bottom, #f0fdf4, #dcfce7); 
+          border: 1px solid #bbf7d0; 
+          color: #166534;
+        }
+        .card-summary h2 { color: #15803d; }
+        
+        .card-coach { 
+          background: linear-gradient(to right bottom, #fffbeb, #fef3c7); 
+          border: 1px solid #fde68a; 
+          color: #92400e;
+        }
+        .card-coach h2 { color: #b45309; }
+        
+        .card h2 { 
+          margin: 0 0 10px 0; 
+          font-size: 15px; 
+          text-transform: uppercase; 
+          letter-spacing: 1.5px; 
+        }
+        .card p { 
+          margin: 0; 
+          font-size: 16px; 
+          line-height: 1.6;
+        }
+        .card-coach p { font-style: italic; font-weight: 500; }
+
+        /* Categories & Articles */
+        .news-section { padding: 20px 0 30px; }
+        .category-title { 
+          font-size: 22px; 
+          font-weight: 800; 
+          color: #111827; 
+          padding: 0 30px;
+          margin: 30px 0 20px; 
+        }
+        .article-card { 
+          margin: 0 30px 25px;
+          border-radius: 16px;
+          border: 1px solid #e5e7eb;
+          background: #ffffff;
+          overflow: hidden;
+          box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+        }
+        .article-img { 
+          width: 100%; 
+          height: 220px; 
+          object-fit: cover; 
+          background-color: #f3f4f6; 
+          display: block;
+        }
+        .article-content { 
+          padding: 24px; 
+        }
+        .article-title { 
+          font-size: 20px; 
+          font-weight: 700; 
+          margin: 0 0 12px 0; 
+          color: #111827; 
+          line-height: 1.3; 
+        }
+        .article-title a {
+          color: inherit;
+          text-decoration: none;
+        }
+        .article-summary { 
+          color: #4b5563; 
+          font-size: 16px; 
+          margin-bottom: 20px; 
+          line-height: 1.6;
+        }
+        .read-more { 
+          display: inline-block;
+          background-color: #eff6ff;
+          color: #2563eb; 
+          font-weight: 600; 
+          font-size: 14px; 
+          text-decoration: none; 
+          padding: 10px 20px;
+          border-radius: 8px;
+        }
+        
+        /* Footer */
+        .footer { 
+          padding: 40px 30px; 
+          text-align: center; 
+          font-size: 13px; 
+          color: #9ca3af; 
+          background-color: #f9fafb; 
+          border-top: 1px solid #f3f4f6; 
+        }
+        .footer p { margin: 5px 0; }
+        .footer b { color: #6b7280; }
+        
+        /* Web specific for the archive page */
+        .archives-link { margin-top: 15px; color: #6366f1; font-weight: bold; text-decoration: none; display: inline-block; }
+        .archives-link:hover { text-decoration: underline; }
+      </style>
+    </head>
+    <body>
+      <div class="wrapper">
+        <div class="container">
+          <div style="text-align: center; margin-bottom: 15px;">
+            <a href="https://staubdevlab.github.io/daily_news_bot/" style="color: #6b7280; font-size: 13px; text-decoration: underline;">Visionner le contenu sur une page web</a>
+          </div>
+          <div class="header">
+            <h1>🗞️ Votre Brief Matinal</h1>
+            <p class="date">dimanche 13 décembre • Sainte Lucie</p>
+            <div class="weather-badge">
+              🌤️ Peu nuageux (9.7°C / 15.2°C) &nbsp;|&nbsp; ☀️ UV: 1.85 &nbsp;|&nbsp; 💧 15%
+            </div>
+          </div>
+
+          <div class="highlights">
+            <div class="card card-summary">
+              <h2>☕ L'essentiel du jour</h2>
+              <p>L'actualité internationale est marquée par des recompositions politiques majeures, notamment le lâchage de Netanyahou par Trump et de lourds scandales en Amérique du Sud. Sur le plan technologique et sportif, l'intelligence artificielle poursuit son intégration agressive chez les géants du web tandis que le sport français brille en Coupe d'Europe de rugby, malgré la désillusion de Victor Wembanyama en NBA Cup.
+
+C'est une journée sous le signe de la performance et de la résilience, où chaque défi, qu'il soit géopolitique ou sportif, nous rappelle l'importance de garder le cap. Enfilez vos baskets, restez affûtés face aux mutations technologiques et abordez cette fin de semaine avec une énergie de champion !</p>
+            </div>
+            
+            <div class="card card-coach">
+              <h2>🏃‍♂️ Le Conseil du Coach</h2>
+              <p>"C'est une magnifique journée pour aller en découdre sur l'asphalte ou les sentiers ! Avec un mercure oscillant entre 9.7°C et 15.2°C et un ciel peu nuageux, les conditions sont idéales pour performer sans surchauffer. Le risque de pluie est minime (15%), foncez ! L'heure idéale pour votre sortie se situe en milieu de journée, vers 13h00, pour profiter d'une douce luminosité et d'une température optimale entre le lever (08:32) et le coucher (17:21) du soleil. Pas besoin de crème solaire avec un indice UV de 1.85, mais sortez les muscles et lâchez les chevaux !"</p>
+            </div>
+          </div>
+
+          <div class="news-section">
+            
+              <div class="category-title">🌍 Monde</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://www.lepoint.fr/resizer/v2/LP6ECXZ4R5F67PICBFHS7BOU64.jpg?auth=8e545e8af105960e3b69deff9331ce643117334c2f839367f408d6c64201bf0b&smart=true&width=1200&height=900" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.lepoint.fr/monde/trump-lache-netanyahou-il-etait-devenu-un-boulet-pour-lui-I5VO2Y7CRZGPPCTSTJDDV2CIGM/" target="_blank">Trump lâche Netanyahou</a>
+                    </h3>
+                    <p class="article-summary">Donald Trump prend ses distances avec le Premier ministre israélien, qualifié de boulet politique.</p>
+                    <a href="https://www.lepoint.fr/monde/trump-lache-netanyahou-il-etait-devenu-un-boulet-pour-lui-I5VO2Y7CRZGPPCTSTJDDV2CIGM/" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://img.lemde.fr/2026/12/12/98/0/3840/1920/644/322/60/0/e51af32_upload-1-mmo5iile7gsd-capture-d-e-cran-2026-12-12-a-18-39-02-3.png" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.lemonde.fr/international/article/2026/12/12/au-paraguay-miguel-vazquez-le-banquier-detonnant-de-ueno-bank-a-l-origine-d-un-scandale-politique_6821193_3210.html" target="_blank">Scandale politique au Paraguay</a>
+                    </h3>
+                    <p class="article-summary">Le banquier Miguel Vázquez est au cœur d'une tempête politico-financière majeure dans le pays.</p>
+                    <a href="https://www.lemonde.fr/international/article/2026/12/12/au-paraguay-miguel-vazquez-le-banquier-detonnant-de-ueno-bank-a-l-origine-d-un-scandale-politique_6821193_3210.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">🇫🇷 France</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://static.actu.fr/uploads/2026/12/e3ed2d3e241b648ed2d3e241b6ced2v-1024x557.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://actu.fr/normandie/roiville_61351/avec-l-ame-ecoresponsable-christophe-watbot-cree-de-belles-lames-dans-l-orne_65171736.html" target="_blank">Artisanat écoresponsable dans l'Orne</a>
+                    </h3>
+                    <p class="article-summary">Christophe Watbot façonne des lames d'exception en mettant l'écologie et les valeurs durables au cœur de sa création.</p>
+                    <a href="https://actu.fr/normandie/roiville_61351/avec-l-ame-ecoresponsable-christophe-watbot-cree-de-belles-lames-dans-l-orne_65171736.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://cdn-s-www.leprogres.fr/images/51E4AA37-1D32-40EE-A306-FAF383008AB7/MF_contenu/concert-a-la-pension-de-famille-la-passerelle-une-action-inclusive-culturelle-et-festive-1797098681.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.leprogres.fr/societe/2026/12/12/concert-a-la-pension-de-famille-la-passerelle-une-action-inclusive-culturelle-et-festive" target="_blank">Concert inclusif à Villeurbanne</a>
+                    </h3>
+                    <p class="article-summary">La pension de famille La Passerelle a accueilli un événement culturel festif et résolument tourné vers l'inclusion.</p>
+                    <a href="https://www.leprogres.fr/societe/2026/12/12/concert-a-la-pension-de-famille-la-passerelle-une-action-inclusive-culturelle-et-festive" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">💻 Tech</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://www.journaldugeek.com/app/uploads/2026/12/application-gemini-intelligence-artificielle-1280x851.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.journaldugeek.com/2026/12/12/google-invite-les-ia-dopenai-et-danthropic-dans-son-agent-gemini/" target="_blank">Google intègre OpenAI et Anthropic</a>
+                    </h3>
+                    <p class="article-summary">Coup de théâtre : Google invite les IA concurrentes d'OpenAI et Anthropic au cœur de son agent intelligent Gemini.</p>
+                    <a href="https://www.journaldugeek.com/2026/12/12/google-invite-les-ia-dopenai-et-danthropic-dans-son-agent-gemini/" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://next.ink/wp-content/uploads/2025/07/Cadenas-ouvert3-1024x496.webp" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://next.ink/brief-article/cyberattaque-a-la-direction-generale-du-tresor/" target="_blank">Cyberattaque au Trésor</a>
+                    </h3>
+                    <p class="article-summary">La direction générale du Trésor a été la cible d'une cyberattaque d'envergure, alertant les autorités de sécurité.</p>
+                    <a href="https://next.ink/brief-article/cyberattaque-a-la-direction-generale-du-tresor/" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://www.journaldugeek.com/app/uploads/2026/12/voyager-1280x853.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.journaldugeek.com/2026/12/12/ouf-voyager-1-redonne-de-ses-nouvelles-a-la-nasa/" target="_blank">Le retour de Voyager 1</a>
+                    </h3>
+                    <p class="article-summary">La légendaire sonde spatiale Voyager 1 a renoué le contact avec la NASA après un silence inquiétant.</p>
+                    <a href="https://www.journaldugeek.com/2026/12/12/ouf-voyager-1-redonne-de-ses-nouvelles-a-la-nasa/" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">🏅 Sport</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/vG8hvrWdI2DKMGhxDZeqap4Yk0E=/0x0:2048x1152/800x0/images/La-deception-de-Victor-Wembanyama-lors-de-la-defaite-de-San-Antonio-en-finales-NBA-contre-les-New-York-Knicks-le-10-juin-2026-2398545.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://rmcsport.bfmtv.com/basket/nba/deja-une-septieme-defaite-la-longue-liste-des-finales-perdues-par-wembanyama-apres-la-nba-cup_AV-202612120147.html" target="_blank">Nouvelle désillusion pour Wembanyama</a>
+                    </h3>
+                    <p class="article-summary">Malgré un combat acharné, Victor Wembanyama s'incline en finale de la NBA Cup et enchaîne une nouvelle défaite en finale.</p>
+                    <a href="https://rmcsport.bfmtv.com/basket/nba/deja-une-septieme-defaite-la-longue-liste-des-finales-perdues-par-wembanyama-apres-la-nba-cup_AV-202612120147.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/Fs16RG5643mc7rM_Iiv8__UZ-qo=/0x106:2048x1258/800x0/images/Saracens-La-Rochelle-le-12-novembre-2026-2400658.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://rmcsport.bfmtv.com/rugby/coupe-d-europe/toulouse-et-la-rochelle-frappent-fort-a-l-exterieur-montpellier-se-rate-les-resultats-des-clubs-francais-en-champions-cup_AV-202612120418.html" target="_blank">Festival français en Champions Cup</a>
+                    </h3>
+                    <p class="article-summary">Le Stade Toulousain et La Rochelle ont frappé un grand coup à l'extérieur en Coupe d'Europe de rugby.</p>
+                    <a href="https://rmcsport.bfmtv.com/rugby/coupe-d-europe/toulouse-et-la-rochelle-frappent-fort-a-l-exterieur-montpellier-se-rate-les-resultats-des-clubs-francais-en-champions-cup_AV-202612120418.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/nhB8cUjpylkp8vsPV_3ZZVdrVxA=/0x178:2048x1330/800x0/images/Un-drapeau-de-la-Russie-a-Moscou-le-13-mars-2018-photo-d-illustration-1850277.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://rmcsport.bfmtv.com/jeux-olympiques/nous-ne-laisserons-pas-la-russie-arborer-fierement-son-drapeau-les-pays-de-l-union-europeenne-ciblent-les-athletes-russes-avec-de-nouvelles-sanctions_AD-202612110694.html" target="_blank">Sanctions européennes contre la Russie</a>
+                    </h3>
+                    <p class="article-summary">L'Union européenne durcit le ton et cible les athlètes russes pour empêcher l'arboration de leur drapeau.</p>
+                    <a href="https://rmcsport.bfmtv.com/jeux-olympiques/nous-ne-laisserons-pas-la-russie-arborer-fierement-son-drapeau-les-pays-de-l-union-europeenne-ciblent-les-athletes-russes-avec-de-nouvelles-sanctions_AD-202612110694.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+          </div>
+
+          <div class="footer">
+            <p>Généré avec l'Intelligence Artificielle (<b>Gemini 2.5 Flash</b>)</p>
+            <p>Bordeaux, France • 2026</p>
+          </div>
+        </div>
+      </div>
+    </body>
+    </html>
+  
