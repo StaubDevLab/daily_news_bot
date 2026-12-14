@@ -1,0 +1,67 @@
+{
+  "ephemeride": "Sainte Odile",
+  "global_summary": "L'actualité internationale et géopolitique est marquée par des tractations intenses, du G20 à Miami aux évolutions diplomatiques au Proche-Orient, tandis que la scène européenne s'interroge sur ses équilibres et ses partenariats stratégiques. Sur le plan national, l'innovation technologique et les défis de cybersécurité s'imposent au cœur des préoccupations, rappelant la nécessité d'une vigilance accrue face aux menaces numériques.\n\nCôté sport, la résilience et le dépassement de soi sont à l'honneur avec la réaction brutale et revancharde de Victor Wembanyama en NBA et les performances remarquables des athlètes français sur la scène européenne. L'heure est donc à l'action et à la détermination, que ce soit sur les parquets, sur les pistes ou dans nos projets personnels pour cette nouvelle semaine.",
+  "running_advice": "Équipe-toi, champion ! Avec une fraîcheur matinale autour de 9°C grimpant jusqu'à 15°C, les conditions sont idéales pour enfiler tes baskets et faire monter le cardio sans surchauffer. Attention toutefois au brouillard matinal : l'heure idéale pour ta séance se situe entre 11h00 et 14h00, histoire de profiter d'une visibilité optimale et d'un thermomètre au plus haut. Pas besoin de crème solaire avec un indice UV à 1,6, mais garde le rythme et fonce vers tes objectifs !",
+  "weather_string": "🌫️ Brouillard (9°C / 15.1°C)",
+  "weather_stats": {
+    "temp": "15.1°C",
+    "rain": "13%",
+    "uv": "1.6"
+  },
+  "categories": [
+    {
+      "label": "Monde",
+      "emoji": "🌍",
+      "articles": [
+        {
+          "title": "G20 à Miami : limites de la diplomatie du deal",
+          "summary": "Le sommet de Miami met en lumière les fragilités et les limites de la diplomatie transactionnelle menée par Trump avec Poutine.",
+          "url": "https://www.lepoint.fr/monde/g20-a-miami-les-limites-de-la-diplomatie-du-deal-de-trump-avec-poutine-QCTDYRATUBAF7HLEGUTOTY7YII/",
+          "image": "https://www.lepoint.fr/resizer/v2/3GMVVEC5XBC7RE55PVPYNPYRF4.jpg?auth=4a7f92bc697656bf355cda57fca875680514624c47ace64d1fedcde40f92cbcd&smart=true&width=1200&height=900"
+        },
+        {
+          "title": "L'UE prête à relancer ses liens avec Israël",
+          "summary": "Ursula von der Leyen annonce la volonté de Bruxelles de réengager le dialogue suite à l'arrivée au pouvoir de Gadi Einsekot.",
+          "url": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-est-prete-a-relancer-les-relations-avec-israel-apres-l-arrivee-au-pouvoir-de-gadi-einsekot-affirme-ursula-von-der-leyen_8327928.html",
+          "image": "https://www.franceinfo.fr/pictures/gvs7CsiWuZXI_Os_eMvwtKM9-kw/0x255:7929x4715/432x243/filters:format(jpg)/2026/12/13/6b1eda6045986937417569.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Tech",
+      "emoji": "💻",
+      "articles": [
+        {
+          "title": "Vague de cyberattaques massives en France",
+          "summary": "L'État français officialise la survenue de deux cyberattaques d'envergure en l'espace de seulement vingt-quatre heures.",
+          "url": "https://www.solutions-numeriques.com/letat-reconnait-deux-cyberattaques-en-vingt-quatre-heures/",
+          "image": "https://solnum.b-cdn.net/wp-content/uploads/2026/12/ministere-cyberattaque-travail-tresor-public-sante.png"
+        },
+        {
+          "title": "Le Japon fait tonner son canon électromagnétique",
+          "summary": "Démonstration de force technologique réussie pour le Japon qui enchaîne dix tirs consécutifs avec son railgun.",
+          "url": "https://www.journaldugeek.com/2026/12/14/le-japon-fait-tirer-dix-fois-de-suite-son-canon-electromagnetique/",
+          "image": "https://www.journaldugeek.com/app/uploads/2026/12/atla-railgun-1280x853.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Sport",
+      "emoji": "🔥",
+      "articles": [
+        {
+          "title": "La réponse fracassante de Wembanyama en NBA",
+          "summary": "Après la défaite en finale de NBA Cup, le prodige français signe un retour monumental et franchit un cap historique.",
+          "url": "https://rmcsport.bfmtv.com/basket/nba/nba-la-revanche-brutale-de-victor-wembanyama-apres-la-defaite-en-finale-de-nba-cup_AV-202612140073.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/hESzPwvjHFVGv35vLgkTeiMynQ8=/9x96:1049x681/800x0/images/Victor-Wembanyama-lors-de-la-victoire-de-San-Antonio-contre-les-Los-Angeles-Clippers-111-106-a-p-le-13-decembre-2026-2401077.jpg"
+        },
+        {
+          "title": "Festival tricolore aux Europe de cross",
+          "summary": "Yann Schrub décroche l'or européen et mène une délégation française flamboyante sur les podiums continentaux.",
+          "url": "https://rmcsport.bfmtv.com/athletisme/festival-francais-aux-championnats-d-europe-de-cross-schrub-en-or-guillemot-sur-le-podium_AV-202612130296.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/OZbCjxfyi6Sd55i2t20BIEzodLs=/0x39:2048x1191/800x0/images/Yann-Schrub-lors-des-championnats-de-France-d-athletisme-le-1er-aout-2025-2240231.jpg"
+        }
+      ]
+    }
+  ]
+}
