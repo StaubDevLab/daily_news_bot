@@ -1,0 +1,85 @@
+{
+  "ephemeride": "Sainte Alice",
+  "global_summary": "L'actualité internationale est dominée par les tensions géopolitiques persistantes, entre l'impact économique assumé de la guerre en Iran et les inquiétudes sur la production de munitions en Europe. Pendant ce temps, les géants de la tech s'unissent pour contrer la désinformation et l'intelligence artificielle continue de repousser les limites de l'exploration spatiale avec la découverte d'une planète naine.\n\nSur le plan sportif, la résilience et la performance sont à l'honneur avec la réponse fracassante de Victor Wembanyama en NBA et les triomphes tricolores aux championnats d'Europe de cross. C'est le moment idéal pour canaliser cette énergie positive, enfiler vos baskets et aller chercher vos propres victoires quotidiennes !",
+  "running_advice": "Équipe-toi sans hésiter, champion ! Avec un mercure oscillant entre 4.3°C et 14.2°C sous un beau ciel peu nuageux et un risque de pluie minime à 8%, les conditions sont optimales pour avaler les kilomètres. L'indice UV de 1.95 ne nécessite pas de protection solaire particulière. Pour profiter d'une luminosité parfaite et d'une température idéale, chausse tes running vers 13h00 lors de la pause méridienne, ou planifie ta sortie entre le lever du soleil à 08h34 et sa baisse d'intensité en fin d'après-midi. Allez, on lâche rien, on transpire et on se dépasse !",
+  "weather_string": "🌤️ Peu nuageux (4.3°C / 14.2°C)",
+  "weather_stats": {
+    "temp": "14.2°C",
+    "rain": "8%",
+    "uv": "1.95"
+  },
+  "categories": [
+    {
+      "label": "Monde",
+      "emoji": "🌍",
+      "articles": [
+        {
+          "title": "Guerre en Iran : l'essence chère selon Trump",
+          "summary": "Donald Trump minimise la hausse des prix du carburant liée au conflit en Iran.",
+          "url": "https://www.20minutes.fr/monde/etats-unis/4270306-20261215-guerre-iran-trump-hausse-essence-petit-prix-payer",
+          "image": "https://img.20mn.fr/-mbCfesfQOCgu3IW709mKik/1200x768_le-president-donald-trump-prend-la-parole-lors-d-une-ceremonie-de-signature-lors-du-sommet-du-g20-au-trump-national-doral-miami-le-mardi-15-decembre-2026-a-doral-en-floride-photo-ap-julia-demaree-nikhinson-fljn210-26349544179691-2612151608"
+        },
+        {
+          "title": "Explosion en Serbie : menace sur l'Ukraine ?",
+          "summary": "Une explosion dans une usine serbe soulève des inquiétudes quant à l'approvisionnement en munitions.",
+          "url": "https://www.france24.com/fr/europe/20261215-l-explosion-de-l-usine-en-serbie-une-menace-sur-les-munitions-pour-ukraine",
+          "image": "https://s.france24.com/media/display/6af7213e-f8a7-11f1-a6b4-dda51d11c6f2/w:1024/p:16x9/serbiaplantTNT.jpg"
+        },
+        {
+          "title": "Tesla : conduite assistée en France en 2027",
+          "summary": "Le système de conduite autonome de Tesla devrait être opérationnel en France dès janvier prochain.",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/15/le-systeme-de-conduite-assistee-de-tesla-devrait-etre-fonctionnel-en-france-en-janvier-2027_6821890_3234.html",
+          "image": "https://img.lemde.fr/2026/12/15/277/0/4000/2000/644/322/60/0/1c583fd_ftp-1-apewjod64ira-afp-e2kf8wf.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Tech",
+      "emoji": "💻",
+      "articles": [
+        {
+          "title": "Front uni de la tech contre la Russie",
+          "summary": "OpenAI, Anthropic et Meta s'allient pour contrer une vaste campagne de recrutement militaire russe.",
+          "url": "https://www.sudouest.fr/international/desinformation-comment-openai-anthropic-et-meta-se-sont-allies-pour-contrer-une-campagne-de-recrutement-de-l-armee-russe-31933093.php",
+          "image": "https://media.sudouest.fr/31933093/1200x-1/archive-quay-a1-32153107.jpg"
+        },
+        {
+          "title": "Une IA découvre une nouvelle planète naine",
+          "summary": "Un modèle d'intelligence artificielle met au jour un astre aux confins du Système solaire.",
+          "url": "https://www.journaldugeek.com/2026/12/15/modele-dia-decouvrir-planete-naine-cachee-confins-systeme-solaire-cherchant-mythique-planete-neuf/",
+          "image": "https://www.journaldugeek.com/app/uploads/2026/12/Planete-naine-decouverte-Claude-1280x853.jpg"
+        },
+        {
+          "title": "Dématérialisation du Passe Navigo en 2027",
+          "summary": "Découvrez le guide complet pour configurer votre abonnement de transports directement sur smartphone.",
+          "url": "https://www.journaldugeek.com/2026/12/16/navigo-sur-smartphone-le-guide-complet-pour-dematerialiser-votre-abonnement-en-2027/",
+          "image": "https://www.journaldugeek.com/app/uploads/2026/11/navigo-google-wallet-6-1280x853.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Sport",
+      "emoji": "🔥",
+      "articles": [
+        {
+          "title": "La revanche éclatante de Wembanyama",
+          "summary": "Après sa défaite en finale, Victor Wembanyama rebondit brillamment avec un match XXL en NBA.",
+          "url": "https://rmcsport.bfmtv.com/basket/nba/nba-la-revanche-brutale-de-victor-wembanyama-apres-la-defaite-en-finale-de-nba-cup_AV-202612140073.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/hESzPwvjHFVGv35vLgkTeiMynQ8=/9x96:1049x681/800x0/images/Victor-Wembanyama-lors-de-la-victoire-de-San-Antonio-contre-les-Los-Angeles-Clippers-111-106-a-p-le-13-decembre-2026-2401077.jpg"
+        },
+        {
+          "title": "Triomphe français aux Européens de cross",
+          "summary": "Yann Schrub décroche l'or et mène une délégation tricolore flamboyante sur les podiums européens.",
+          "url": "https://rmcsport.bfmtv.com/athletisme/festival-francais-aux-championnats-d-europe-de-cross-schrub-en-or-guillemot-sur-le-podium_AV-202612130296.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/OZbCjxfyi6Sd55i2t20BIEzodLs=/0x39:2048x1191/800x0/images/Yann-Schrub-lors-des-championnats-de-France-d-athletisme-le-1er-aout-2025-2240231.jpg"
+        },
+        {
+          "title": "Gicquel et Delrue au sommet du badminton",
+          "summary": "Le duo français célèbre la consécration après avoir bouclé la meilleure saison de sa carrière.",
+          "url": "https://rmcsport.bfmtv.com/jeux-olympiques/badminton-c-est-la-meilleure-annee-de-notre-carriere-savourent-gicquel-et-delrue_AV-202612140487.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/YT8iZ70aJ4knjbrjPb_uLRYmvXE=/0x106:2048x1258/800x0/images/Thom-Gicquel-et-Delphine-Delrue-sacres-champions-du-monde-en-double-mixte-le-23-aout-2026-2335498.jpg"
+        }
+      ]
+    }
+  ]
+}
