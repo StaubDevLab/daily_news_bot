@@ -1,0 +1,109 @@
+{
+  "ephemeride": "Saint Gatien",
+  "global_summary": "L'actualité de ce jour est marquée par de profonds bouleversements géopolitiques et sociétaux, entre la vive émotion suscitée par la disparition tragique d'un cuisinier à New York et les tensions persistantes au Proche-Orient suite à l'expansion de l'occupation israélienne en Syrie. Sur le front technologique et culturel, l'Hexagone brille avec le lancement de Mistral 5 Flash et la mobilisation historique permettant à la BnF d'acquérir un fonds littéraire d'exception autour de Marcel Proust.\n\nCôté sport, l'inarrêtable Victor Wembanyama continue de repousser les limites de la NBA avec des performances extraterrestres, tandis que des notes plus inspirantes émergent à l'image du Britannique Bill Kober, qui enchaîne les pompes à 98 ans. Une journée intense qui rappelle l'importance de garder le cap et de canaliser son énergie, sur les terrains comme dans vos projets de vie.",
+  "running_advice": "Aujourd'hui, c'est le grand test mental : la pluie est de la partie avec 100% de risque et le thermomètre affiche entre 7.1°C et 12.2°C. Ce n'est pas le grand soleil, mais c'est exactement le genre de conditions qui forgent le caractère d'un champion ! Enfile une bonne veste imperméable, noue tes lacets avec détermination et va chercher ta victoire personnelle. L'heure idéale pour ta session se situe en milieu de journée, vers 13h00, pour profiter d'une légère accalmie thermique et d'une luminosité maximale (le soleil se levant à 08:36 et se couchant à 17:22). Pas besoin de crème solaire avec un indice UV de 1.8, mais prépare une bonne douche chaude à l'arrivée. Bouge-toi, l'effort d'aujourd'hui fait la fierté de demain !",
+  "weather_string": "🌧️ Pluie (7.1°C / 12.2°C)",
+  "weather_stats": {
+    "temp": "12.2°C",
+    "rain": "100%",
+    "uv": "1.8"
+  },
+  "categories": [
+    {
+      "label": "Monde",
+      "emoji": "🌍",
+      "articles": [
+        {
+          "title": "Émotion mondiale après la mort d'un cuisinier à New York",
+          "summary": "La disparition tragique de Liang Jie Cai déclenche une vague d'émotion internationale et met en lumière des drames poignants.",
+          "url": "https://www.la-croix.com/international/new-york-comment-la-mort-d-un-cuisinier-chinois-a-declenche-une-vague-demotion-mondiale-20261217",
+          "image": "https://i.la-croix.com/x/2026/12/17/26168772-les-obseques-de-liang-jie-cai-mort-apres-avoir-ete.jpg"
+        },
+        {
+          "title": "Tensions en Syrie et expansion de l'occupation israélienne",
+          "summary": "La mort de casques bleus en Syrie révèle au grand jour l'expansion de l'occupation israélienne dans le sud du pays.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/17/la-mort-de-casques-bleus-en-syrie-met-en-lumiere-l-expansion-de-l-occupation-israelienne-dans-le-sud-du-pays_6822606_3210.html",
+          "image": "https://img.lemde.fr/2026/12/16/278/0/3335/1667/644/322/60/0/8195c68_ftp-1-np20bjzxtqv5-2026-12-16t182248z-2072233984-rc229pakt2el-rtrmadp-3-syria-security-israel-un.JPG"
+        },
+        {
+          "title": "Le Congrès américain inflige un revers historique à Donald Trump",
+          "summary": "Malgré le veto du président américain dans l'affaire Epstein, le Congrès parvient à le contourner dans un vote historique.",
+          "url": "https://www.sudouest.fr/faits-divers/affaire-epstein/affaire-epstein-le-congres-americain-contourne-le-veto-de-donald-trump-et-lui-inflige-un-revers-historique-je-n-ai-rien-a-cacher-repond-le-president-31961701.php",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "label": "France",
+      "emoji": "🇫🇷",
+      "articles": [
+        {
+          "title": "Mobilisation record pour l'acquisition d'un fonds Marcel Proust",
+          "summary": "Grâce à une formidable mobilisation populaire, la Bibliothèque nationale de France s'offre un fonds exceptionnel sur l'écrivain.",
+          "url": "https://www.lefigaro.fr/culture/marcel-proust-la-bnf-acquiert-un-fonds-exceptionnel-grace-a-une-mobilisation-record-20261217",
+          "image": "https://i.f1g.fr/media/cms/orig/2026/12/17/54b8798d377ef39785182d521e0850e7ef68d3da65262fc47aa1524f34d536d7.jpg"
+        },
+        {
+          "title": "Budget voté et arbitrages contestés pour la Région Île-de-France",
+          "summary": "La collectivité adopte un budget massif de 5,8 milliards d'euros, oscillant entre investissements d'avenir et choix budgétaires débattus.",
+          "url": "https://www.lesechos.fr/pme-regions/ile-de-france/la-region-ile-de-france-adopte-un-budget-de-58-milliards-deuros-entre-investissements-et-arbitrages-contestes-2268559",
+          "image": "https://media.lesechos.com/api/v1/images/view/6b24223a74879e4b380f1124/640x360/02103437430258-web-tete.jpg"
+        },
+        {
+          "title": "Ambiance tendue lors du renouvellement du conseil des aînés à Saint-Avertin",
+          "summary": "Le renouvellement des instances locales à Saint-Avertin s'est déroulé dans un climat particulièrement agité et sous haute tension.",
+          "url": "https://www.lanouvellerepublique.fr/indre-et-loire/commune/saint-avertin/le-conseil-des-aines-renouvele-dans-une-ambiance-tendue-a-saint-avertin-1797530621",
+          "image": "https://images.lanouvellerepublique.fr/image/upload/v1797505523/6b2423fbe33d401f6b8b458e"
+        }
+      ]
+    },
+    {
+      "label": "Tech & Geek",
+      "emoji": "💻",
+      "articles": [
+        {
+          "title": "Mistral 5 Flash débarque au sommet de la cybersécurité",
+          "summary": "La pépite française dévoile son nouveau modèle ouvert, s'emparant directement de la première place mondiale en matière de sécurité.",
+          "url": "https://www.journaldugeek.com/2026/12/18/mistral-vient-de-lancer-mistral-5-flash-numero-1-mondial-en-cybersecurite-parmi-les-modeles-ouverts/",
+          "image": "https://www.journaldugeek.com/app/uploads/2026/09/Mistral-AI-France_1920x1280-1280x853.jpg"
+        },
+        {
+          "title": "53 heures la main sur une Fiat 500 : une épreuve hors normes",
+          "summary": "Une opération marketing percutante transformée en véritable défi d'endurance physique et mentale pour les participants.",
+          "url": "https://www.auto-moto.com/insolite/53-heures-la-main-sur-une-fiat-500-une-operation-marketing-transforme-en-epreuve-physique-et-sportive-88989",
+          "image": "https://photos.auto-moto.com/32/2026/12/photo_article/88989/394021/1200-L-53-heures-la-main-sur-une-fiat-500-une-opration-marketing-transform-en-preuve-physique-et-sportive.jpg"
+        },
+        {
+          "title": "Exoplanètes : de faux signaux de vie extraterrestre détectés",
+          "summary": "Certaines planètes lointaines possèdent la capacité surprenante d'imiter à la perfection les conditions indispensables à l'apparition de la vie.",
+          "url": "https://www.journaldugeek.com/2026/12/17/des-signes-de-vie-extraterrestre-completement-trompeurs-certaines-exoplanetes-semblent-imiter-les-conditions-necessaires-a-la-vie/",
+          "image": "https://www.journaldugeek.com/app/uploads/2026/12/Exoplanete-rocheuse-1280x853.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Sport & Performance",
+      "emoji": "⚡",
+      "articles": [
+        {
+          "title": "Victor Wembanyama enflamme encore les parquets de la NBA",
+          "summary": "Le prodige français signe une performance dantesque en enchaînant les contres d'anthologie et un dernier quart-temps stratosphérique.",
+          "url": "https://rmcsport.bfmtv.com/basket/nba/nba-quand-victor-wembanyama-contre-un-tir-a-trois-points-et-un-lay-up-sur-la-meme-action_AV-202612170051.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/TMGirSkEGhL2pL06A_RxH0ZhEl0=/3x0:1027x576/800x0/images/Victor-Wembanyama-contre-un-tir-a-trois-points-de-Nate-Bittle-lors-de-la-victoire-de-San-Antonio-a-Toronto-106-93-le-16-decembre-2026-2403069.jpg"
+        },
+        {
+          "title": "Record du monde exceptionnel : 25 pompes à 98 ans !",
+          "summary": "Un vétéran britannique prouve que la discipline et la condition physique n'ont pas d'âge en pulvérisant un record planétaire.",
+          "url": "https://rmcsport.bfmtv.com/societe/les-cinq-dernieres-etaient-les-plus-dures-le-record-du-monde-improbable-d-un-britanique-qui-enchaine-25-pompes-a-98-ans_AN-202612170643.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/HTEi6xy9LH9mR6dTM-o4UIjiM_E=/7x74:583x398/800x0/images/Bill-Kober-une-Britannique-de-98-ans-devient-l-homme-le-plus-age-a-realiser-25-pompes-en-moins-d-une-minute-le-15-decembre-2026-2403562.jpg"
+        },
+        {
+          "title": "Salomon habillera les volontaires des JO d'hiver 2030",
+          "summary": "La marque française fournira les tenues officielles des bénévoles et des porteurs de la flamme pour les Alpes 2030.",
+          "url": "https://rmcsport.bfmtv.com/jeux-olympiques/jo-alpes-2030-salomon-habillera-les-volontaires-et-les-porteurs-de-la-flamme_AD-202612170633.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/dzmWiHTgQ5PiKDcMOfcUz-m6KHU=/0x0:496x279/800x0/images/L-embleme-des-JO-2030-2306238.jpg"
+        }
+      ]
+    }
+  ]
+}
