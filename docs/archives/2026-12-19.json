@@ -1,0 +1,67 @@
+{
+  "ephemeride": "Saint Urbain",
+  "global_summary": "L'actualité de ce jour met en lumière des enjeux sociétaux et technologiques majeurs, entre nouvelles mesures de sécurité routière en Europe et innovations marquantes dans l'univers du gaming. Face à une météo capricieuse et une inflation persistante qui pèse sur le moral des ménages, la résilience reste notre meilleur atout pour traverser cette période. Que ce soit sur les routes belges désormais sous surveillance anti-fatigue ou dans les arènes virtuelles de nos jeux favoris, l'exigence et la performance sont de mise. Restons concentrés sur nos objectifs, car chaque défi d'aujourd'hui forge les victoires de demain. C'est le moment de canaliser notre énergie pour transformer les contraintes en opportunités, avec la ferme intention de ne rien lâcher, peu importe les intempéries.",
+  "running_advice": "Équipe-toi bien, champion ! Avec 100 % de risque d'averses et des températures oscillant entre 10.1°C et 13.9°C, la météo ne nous fait pas de cadeau, mais c'est le genre de conditions qui forge un mental d'acier. L'indice UV de 1.75 ne nécessite pas de protection solaire particulière, mais prévois une veste imperméable respirante. Pour l'heure idéale, vise une sortie en milieu de journée, autour de 13h00, pour espérer grapiller une accalmie entre deux averses. Enfile tes baskets, sors de ta zone de confort et montre à la pluie de quel bois tu te chauffes !",
+  "weather_string": "🌦️ Averses (10.1°C / 13.9°C)",
+  "weather_stats": {
+    "temp": "13.9°C",
+    "rain": "100%",
+    "uv": "1.75"
+  },
+  "categories": [
+    {
+      "label": "Monde",
+      "emoji": "🌍",
+      "articles": [
+        {
+          "title": "Tests antifatigue au volant en Belgique",
+          "summary": "La Belgique renforce la sécurité routière en instaurant des contrôles ciblés contre la somnolence au volant.",
+          "url": "https://www.franceinfo.fr/monde/europe/belgique/la-belgique-instaure-des-tests-antifatigue-au-volant_8335488.html",
+          "image": "https://www.franceinfo.fr/pictures/z1fcZO-fRzumbosct13_z0f0HJM/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/18/6b255d8038a0c453122137.jpg"
+        },
+        {
+          "title": "Inflation persistante en Europe",
+          "summary": "Malgré la baisse des cours du pétrole, l'Europe fait face à des craintes économiques durables.",
+          "url": "https://www.france24.com/fr/%C3%A9co-tech/20261218-en-europe-la-crainte-d-une-inflation-persistante-malgr%C3%A9-la-baisse-des-cours-du-p%C3%A9trole",
+          "image": "https://s.france24.com/media/display/402723aa-faf5-11f1-a31f-b345180e84f4/w:1024/p:16x9/AFP-20261217-E2U37BG-v1-HighRes-GermanyEuEcbEconomyBankingEurozoneInflationRate.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Tech & Jeux",
+      "emoji": "💻",
+      "articles": [
+        {
+          "title": "Le mystère du phare hanté de GTA 6",
+          "summary": "Découvrez comment résoudre l'énigme du bateau fantôme pour débloquer une arme légendaire.",
+          "url": "https://www.journaldugeek.com/2026/12/18/gta-6-cest-quoi-le-mystere-du-phare-hante-et-du-bateau-fantome-qui-permet-dobtenir-une-arme-legendaire/",
+          "image": "https://www.journaldugeek.com/app/uploads/2026/12/phare-hante-bateau-fantome-1280x853.jpg"
+        },
+        {
+          "title": "Transformer son pick-up en camping-car",
+          "summary": "Une cellule ultra-légère de 530 kilos équipe votre véhicule avec tout le confort nécessaire.",
+          "url": "https://fr.motor1.com/news/819117/tischer-box-200-super-light-cellule-2027/",
+          "image": "https://cdn.motor1.com/images/mgl/xqOJNw/s3/tischer-box-200-super-light-2027.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Sport & Performance",
+      "emoji": "⚡",
+      "articles": [
+        {
+          "title": "Rudy Gobert répond aux critiques en NBA",
+          "summary": "Le pivot français assume ses difficultés passagères tout en affichant un mental d'acier face aux détracteurs.",
+          "url": "https://rmcsport.bfmtv.com/basket/nba/nba-certains-matchs-ou-je-suis-vraiment-passe-a-travers-les-confidences-de-gobert-sur-son-manque-d-adresse-et-le-message-a-ses-detracteurs_AV-202612171003.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/VMrnh49mrjhh0AcmH33HBYTYMwg=/0x0:2048x1152/800x0/images/Rudy-Gobert-le-23-avril-2026-2275397.jpg"
+        },
+        {
+          "title": "Record du monde de pompes à 98 ans",
+          "summary": "Un Britannique impressionne la planète en enchaînant 25 pompes en moins d'une minute.",
+          "url": "https://rmcsport.bfmtv.com/societe/les-cinq-dernieres-etaient-les-plus-dures-le-record-du-monde-improbable-d-un-britanique-qui-enchaine-25-pompes-a-98-ans_AN-202612170643.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/HTEi6xy9LH9mR6dTM-o4UIjiM_E=/7x74:583x398/800x0/images/Bill-Kober-une-Britannique-de-98-ans-devient-l-homme-le-plus-age-a-realiser-25-pompes-en-moins-d-une-minute-le-15-decembre-2026-2403562.jpg"
+        }
+      ]
+    }
+  ]
+}

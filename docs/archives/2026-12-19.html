@@ -1,0 +1,285 @@
+
+    <!DOCTYPE html>
+    <html lang="fr">
+    <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Votre Brief Matinal - 19/12/2026</title>
+      <style>
+        /* Reset & Base */
+        body { 
+          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+          line-height: 1.6; 
+          color: #374151; 
+          margin: 0; 
+          padding: 0; 
+          background-color: #f3f4f6; 
+        }
+        .wrapper { padding: 40px 20px; }
+        .container { 
+          max-width: 640px; 
+          margin: 0 auto; 
+          background-color: #ffffff; 
+          border-radius: 24px; 
+          overflow: hidden;
+          box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Header */
+        .header { 
+          padding: 50px 30px; 
+          text-align: center; 
+          background: linear-gradient(135deg, #4f46e5 0%, #3b82f6 100%); 
+          color: white; 
+        }
+        .header h1 { 
+          margin: 0; 
+          font-size: 32px; 
+          font-weight: 800;
+          letter-spacing: -1px; 
+        }
+        .header .date { 
+          margin: 10px 0 0; 
+          opacity: 0.9; 
+          font-size: 16px; 
+          font-weight: 500;
+          text-transform: capitalize; 
+        }
+        .weather-badge { 
+          margin-top: 25px; 
+          background: rgba(255,255,255,0.2); 
+          padding: 10px 20px; 
+          border-radius: 9999px; 
+          display: inline-block; 
+          font-weight: 600; 
+          font-size: 14px; 
+          border: 1px solid rgba(255,255,255,0.3); 
+        }
+        
+        /* Highlight Cards (Coach & Summary) */
+        .highlights {
+          padding: 30px 30px 10px;
+          background-color: #fafbfc;
+          border-bottom: 1px solid #f3f4f6;
+        }
+        .card { 
+          border-radius: 16px; 
+          padding: 24px; 
+          margin-bottom: 20px; 
+        }
+        .card-summary { 
+          background: linear-gradient(to right bottom, #f0fdf4, #dcfce7); 
+          border: 1px solid #bbf7d0; 
+          color: #166534;
+        }
+        .card-summary h2 { color: #15803d; }
+        
+        .card-coach { 
+          background: linear-gradient(to right bottom, #fffbeb, #fef3c7); 
+          border: 1px solid #fde68a; 
+          color: #92400e;
+        }
+        .card-coach h2 { color: #b45309; }
+        
+        .card h2 { 
+          margin: 0 0 10px 0; 
+          font-size: 15px; 
+          text-transform: uppercase; 
+          letter-spacing: 1.5px; 
+        }
+        .card p { 
+          margin: 0; 
+          font-size: 16px; 
+          line-height: 1.6;
+        }
+        .card-coach p { font-style: italic; font-weight: 500; }
+
+        /* Categories & Articles */
+        .news-section { padding: 20px 0 30px; }
+        .category-title { 
+          font-size: 22px; 
+          font-weight: 800; 
+          color: #111827; 
+          padding: 0 30px;
+          margin: 30px 0 20px; 
+        }
+        .article-card { 
+          margin: 0 30px 25px;
+          border-radius: 16px;
+          border: 1px solid #e5e7eb;
+          background: #ffffff;
+          overflow: hidden;
+          box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+        }
+        .article-img { 
+          width: 100%; 
+          height: 220px; 
+          object-fit: cover; 
+          background-color: #f3f4f6; 
+          display: block;
+        }
+        .article-content { 
+          padding: 24px; 
+        }
+        .article-title { 
+          font-size: 20px; 
+          font-weight: 700; 
+          margin: 0 0 12px 0; 
+          color: #111827; 
+          line-height: 1.3; 
+        }
+        .article-title a {
+          color: inherit;
+          text-decoration: none;
+        }
+        .article-summary { 
+          color: #4b5563; 
+          font-size: 16px; 
+          margin-bottom: 20px; 
+          line-height: 1.6;
+        }
+        .read-more { 
+          display: inline-block;
+          background-color: #eff6ff;
+          color: #2563eb; 
+          font-weight: 600; 
+          font-size: 14px; 
+          text-decoration: none; 
+          padding: 10px 20px;
+          border-radius: 8px;
+        }
+        
+        /* Footer */
+        .footer { 
+          padding: 40px 30px; 
+          text-align: center; 
+          font-size: 13px; 
+          color: #9ca3af; 
+          background-color: #f9fafb; 
+          border-top: 1px solid #f3f4f6; 
+        }
+        .footer p { margin: 5px 0; }
+        .footer b { color: #6b7280; }
+        
+        /* Web specific for the archive page */
+        .archives-link { margin-top: 15px; color: #6366f1; font-weight: bold; text-decoration: none; display: inline-block; }
+        .archives-link:hover { text-decoration: underline; }
+      </style>
+    </head>
+    <body>
+      <div class="wrapper">
+        <div class="container">
+          <div style="text-align: center; margin-bottom: 15px;">
+            <a href="https://staubdevlab.github.io/daily_news_bot/" style="color: #6b7280; font-size: 13px; text-decoration: underline;">Visionner le contenu sur une page web</a>
+          </div>
+          <div class="header">
+            <h1>🗞️ Votre Brief Matinal</h1>
+            <p class="date">samedi 19 décembre • Saint Urbain</p>
+            <div class="weather-badge">
+              🌦️ Averses (10.1°C / 13.9°C) &nbsp;|&nbsp; ☀️ UV: 1.75 &nbsp;|&nbsp; 💧 100%
+            </div>
+          </div>
+
+          <div class="highlights">
+            <div class="card card-summary">
+              <h2>☕ L'essentiel du jour</h2>
+              <p>L'actualité de ce jour met en lumière des enjeux sociétaux et technologiques majeurs, entre nouvelles mesures de sécurité routière en Europe et innovations marquantes dans l'univers du gaming. Face à une météo capricieuse et une inflation persistante qui pèse sur le moral des ménages, la résilience reste notre meilleur atout pour traverser cette période. Que ce soit sur les routes belges désormais sous surveillance anti-fatigue ou dans les arènes virtuelles de nos jeux favoris, l'exigence et la performance sont de mise. Restons concentrés sur nos objectifs, car chaque défi d'aujourd'hui forge les victoires de demain. C'est le moment de canaliser notre énergie pour transformer les contraintes en opportunités, avec la ferme intention de ne rien lâcher, peu importe les intempéries.</p>
+            </div>
+            
+            <div class="card card-coach">
+              <h2>🏃‍♂️ Le Conseil du Coach</h2>
+              <p>"Équipe-toi bien, champion ! Avec 100 % de risque d'averses et des températures oscillant entre 10.1°C et 13.9°C, la météo ne nous fait pas de cadeau, mais c'est le genre de conditions qui forge un mental d'acier. L'indice UV de 1.75 ne nécessite pas de protection solaire particulière, mais prévois une veste imperméable respirante. Pour l'heure idéale, vise une sortie en milieu de journée, autour de 13h00, pour espérer grapiller une accalmie entre deux averses. Enfile tes baskets, sors de ta zone de confort et montre à la pluie de quel bois tu te chauffes !"</p>
+            </div>
+          </div>
+
+          <div class="news-section">
+            
+              <div class="category-title">🌍 Monde</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://www.franceinfo.fr/pictures/z1fcZO-fRzumbosct13_z0f0HJM/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/18/6b255d8038a0c453122137.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.franceinfo.fr/monde/europe/belgique/la-belgique-instaure-des-tests-antifatigue-au-volant_8335488.html" target="_blank">Tests antifatigue au volant en Belgique</a>
+                    </h3>
+                    <p class="article-summary">La Belgique renforce la sécurité routière en instaurant des contrôles ciblés contre la somnolence au volant.</p>
+                    <a href="https://www.franceinfo.fr/monde/europe/belgique/la-belgique-instaure-des-tests-antifatigue-au-volant_8335488.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://s.france24.com/media/display/402723aa-faf5-11f1-a31f-b345180e84f4/w:1024/p:16x9/AFP-20261217-E2U37BG-v1-HighRes-GermanyEuEcbEconomyBankingEurozoneInflationRate.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.france24.com/fr/%C3%A9co-tech/20261218-en-europe-la-crainte-d-une-inflation-persistante-malgr%C3%A9-la-baisse-des-cours-du-p%C3%A9trole" target="_blank">Inflation persistante en Europe</a>
+                    </h3>
+                    <p class="article-summary">Malgré la baisse des cours du pétrole, l'Europe fait face à des craintes économiques durables.</p>
+                    <a href="https://www.france24.com/fr/%C3%A9co-tech/20261218-en-europe-la-crainte-d-une-inflation-persistante-malgr%C3%A9-la-baisse-des-cours-du-p%C3%A9trole" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">💻 Tech & Jeux</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://www.journaldugeek.com/app/uploads/2026/12/phare-hante-bateau-fantome-1280x853.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.journaldugeek.com/2026/12/18/gta-6-cest-quoi-le-mystere-du-phare-hante-et-du-bateau-fantome-qui-permet-dobtenir-une-arme-legendaire/" target="_blank">Le mystère du phare hanté de GTA 6</a>
+                    </h3>
+                    <p class="article-summary">Découvrez comment résoudre l'énigme du bateau fantôme pour débloquer une arme légendaire.</p>
+                    <a href="https://www.journaldugeek.com/2026/12/18/gta-6-cest-quoi-le-mystere-du-phare-hante-et-du-bateau-fantome-qui-permet-dobtenir-une-arme-legendaire/" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://cdn.motor1.com/images/mgl/xqOJNw/s3/tischer-box-200-super-light-2027.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://fr.motor1.com/news/819117/tischer-box-200-super-light-cellule-2027/" target="_blank">Transformer son pick-up en camping-car</a>
+                    </h3>
+                    <p class="article-summary">Une cellule ultra-légère de 530 kilos équipe votre véhicule avec tout le confort nécessaire.</p>
+                    <a href="https://fr.motor1.com/news/819117/tischer-box-200-super-light-cellule-2027/" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">⚡ Sport & Performance</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/VMrnh49mrjhh0AcmH33HBYTYMwg=/0x0:2048x1152/800x0/images/Rudy-Gobert-le-23-avril-2026-2275397.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://rmcsport.bfmtv.com/basket/nba/nba-certains-matchs-ou-je-suis-vraiment-passe-a-travers-les-confidences-de-gobert-sur-son-manque-d-adresse-et-le-message-a-ses-detracteurs_AV-202612171003.html" target="_blank">Rudy Gobert répond aux critiques en NBA</a>
+                    </h3>
+                    <p class="article-summary">Le pivot français assume ses difficultés passagères tout en affichant un mental d'acier face aux détracteurs.</p>
+                    <a href="https://rmcsport.bfmtv.com/basket/nba/nba-certains-matchs-ou-je-suis-vraiment-passe-a-travers-les-confidences-de-gobert-sur-son-manque-d-adresse-et-le-message-a-ses-detracteurs_AV-202612171003.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/HTEi6xy9LH9mR6dTM-o4UIjiM_E=/7x74:583x398/800x0/images/Bill-Kober-une-Britannique-de-98-ans-devient-l-homme-le-plus-age-a-realiser-25-pompes-en-moins-d-une-minute-le-15-decembre-2026-2403562.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://rmcsport.bfmtv.com/societe/les-cinq-dernieres-etaient-les-plus-dures-le-record-du-monde-improbable-d-un-britanique-qui-enchaine-25-pompes-a-98-ans_AN-202612170643.html" target="_blank">Record du monde de pompes à 98 ans</a>
+                    </h3>
+                    <p class="article-summary">Un Britannique impressionne la planète en enchaînant 25 pompes en moins d'une minute.</p>
+                    <a href="https://rmcsport.bfmtv.com/societe/les-cinq-dernieres-etaient-les-plus-dures-le-record-du-monde-improbable-d-un-britanique-qui-enchaine-25-pompes-a-98-ans_AN-202612170643.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+          </div>
+
+          <div class="footer">
+            <p>Généré avec l'Intelligence Artificielle (<b>Gemini 2.5 Flash</b>)</p>
+            <p>Bordeaux, France • 2026</p>
+          </div>
+        </div>
+      </div>
+    </body>
+    </html>
+  
