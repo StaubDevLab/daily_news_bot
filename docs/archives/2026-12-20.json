@@ -1,0 +1,109 @@
+{
+  "ephemeride": "Saint Théophile",
+  "global_summary": "Cette journée s'annonce sous le signe de l'exigence et de la résilience, tant sur la scène internationale qu'au cœur de nos territoires. Entre les décisions de justice drastiques au Chili pour protéger l'environnement et l'accélération des enjeux énergétiques en Europe, le monde bouge et nous impose de rester en mouvement. \n\nSur le plan national et sportif, la détermination est de mise. Qu'il s'agisse de relever des défis technologiques de pointe, de surmonter des épreuves sur les parquets de NBA ou de s'inspirer de records hors du commun à l'image de ce nonagénaire infatigable, l'énergie collective ne doit jamais faiblir. Enfilez vos baskets, restez focus sur vos objectifs et transformez chaque obstacle en opportunité !",
+  "running_advice": "Équipe-toi bien, champion ! Avec 100 % de risque de pluie et un thermomètre oscillant entre 9°C et 11.6°C, l'ambiance est fraîche et humide. Ce n'est pas le moment de lâcher : sors ta veste imperméable et fonce ! L'heure idéale pour ta session se situe en milieu de journée, vers 13h00, pour profiter d'une légère accélération de la luminosité et d'une température maximale. Pas besoin de crème solaire avec un UV à 1.4, mais la sueur, elle, sera bien au rendez-vous. Ne cherche pas d'excuses, va chercher tes endorphines !",
+  "weather_string": "🌧️ Pluie (9°C / 11.6°C)",
+  "weather_stats": {
+    "temp": "11.6°C",
+    "rain": "100%",
+    "uv": "1.4"
+  },
+  "categories": [
+    {
+      "label": "Monde",
+      "emoji": "🌍",
+      "articles": [
+        {
+          "title": "Chili : arrêt d'une mine géante",
+          "summary": "La justice chilienne ordonne la suspension de l'une des plus grandes mines de cuivre suite à un grave déversement polluant.",
+          "url": "https://www.franceinfo.fr/monde/ameriques/au-chili-la-justice-ordonne-l-arret-des-activites-dans-l-une-des-plus-grandes-mines-de-cuivre-du-monde-apres-un-deversement-polluant_8336748.html",
+          "image": "https://www.franceinfo.fr/pictures/2XfiYxtzdhkdjSjk9QRQQsAI0dk/0x329:4564x2896/432x243/filters:format(jpg)/2026/12/19/6b26c25c8b737772556915.jpg"
+        },
+        {
+          "title": "L'essor crucial des biocarburants en Europe",
+          "summary": "Découvrez pourquoi les biocarburants s'imposent désormais comme un pilier incontournable de la stratégie énergétique européenne.",
+          "url": "https://www.lepoint.fr/monde/pourquoi-les-biocarburants-sont-devenus-si-importants-en-europe-BOTUSY26INHBHPYEGWSNIDELWM/",
+          "image": "https://www.lepoint.fr/resizer/v2/5QZHHBKHDZJJ3MPYTNI2KOUNXE.jpg?auth=23401a744e1ccf7087f0718fc21731d5ab9ccae69557ce964eed21be863840e7&smart=true&width=1200&height=900"
+        },
+        {
+          "title": "Margarete Steiff : le destin de l'ours en peluche",
+          "summary": "Plongée dans l'histoire fascinante de la créatrice allemande qui a donné vie au tout premier doudou en peluche.",
+          "url": "https://www.lalsace.fr/societe/2026/12/19/le-fabuleux-destin-de-l-allemande-margarete-steiff-maman-de-l-ours-en-peluche",
+          "image": "https://cdn-s-www.lalsace.fr/images/9E24CFE6-80D0-4B92-B1D7-F57BD11FB270/NW_listB/le-fabuleux-destin-de-l-allemande-margarete-steiff-maman-de-l-ours-en-peluche-1797605295.jpg"
+        }
+      ]
+    },
+    {
+      "label": "France",
+      "emoji": "🇫🇷",
+      "articles": [
+        {
+          "title": "Nadine de Rothschild écrit à 40 femmes",
+          "summary": "De Catherine Deneuve à Kim Kardashian, Nadine de Rothschild signe un ultime ouvrage de correspondances captivant.",
+          "url": "https://www.ledauphine.com/culture-loisirs/2026/12/19/catherine-deneuve-kim-kardashian-dans-son-ultime-livre-nadine-de-rothschild-ecrit-a-40-femmes-celebres",
+          "image": "https://cdn-s-www.ledauphine.com/images/C843E804-5E9C-4456-B8A0-40FB91B1B681/NW_listB/catherine-deneuve-kim-kardashian-dans-son-ultime-livre-nadine-de-rothschild-ecrit-a-40-femmes-celebres-1797704815.jpg"
+        },
+        {
+          "title": "Coup de balai et incertitudes pour l'OL",
+          "summary": "L'effectif lyonnais s'alourdit à l'infirmerie avant son match de Coupe de France face à Nancy, entre absents et aptes.",
+          "url": "https://www.leprogres.fr/sport/2026/12/19/ol-nancy-nuamah-s-ajoute-a-la-longue-liste-des-absents-duranville-apte",
+          "image": "https://cdn-s-www.leprogres.fr/images/54AF66EE-F12F-4A86-B950-2B43A542F40F/MF_contenu/ol-nancy-nuamah-et-niakhate-s-ajoutent-a-la-liste-des-absents-duranville-apte-1797703415.jpg"
+        },
+        {
+          "title": "Finales bouillantes à l'Open de Dijon",
+          "summary": "Le tournoi de tennis dijonnais livre ses ultimes duels ce dimanche pour couronner ses grands champions.",
+          "url": "https://www.bienpublic.com/sport/2026/12/19/place-aux-finales-ce-dimanche",
+          "image": "https://cdn-s-www.bienpublic.com/images/AEBE4396-81AA-4723-BB4A-744307EFFC67/MF_contenu/open-de-la-ville-de-dijon-place-aux-finales-ce-dimanche-1797703416.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Tech & Business",
+      "emoji": "💻",
+      "articles": [
+        {
+          "title": "GTA 6 : les meilleurs véhicules blindés",
+          "summary": "Préparez vos braquages avec ce guide ultime des trois véhicules blindés incontournables pour dominer le jeu.",
+          "url": "https://www.journaldugeek.com/2026/12/19/guide-gta-6-3-vehicules-blindes-qui-seront-parfaits-pour-les-braquages-ou-les-missions-intenses/",
+          "image": "https://www.journaldugeek.com/app/uploads/2026/12/gta-6-vehicules-blindes-1280x853.jpg"
+        },
+        {
+          "title": "Bercy piraté via une faille Microsoft",
+          "summary": "Une faille de sécurité critique dans un logiciel de géant de la tech a permis une cyberattaque visant le ministère.",
+          "url": "https://www.journaldugeek.com/2026/12/19/bercy-pirate-grace-a-une-faille-dans-un-logiciel-microsoft/",
+          "image": "https://www.journaldugeek.com/app/uploads/2025/07/hacker-pirate-internet-1280x853.jpg"
+        },
+        {
+          "title": "Colis de Noël : dépêchez-vous !",
+          "summary": "Le compte à rebours est lancé : voici la date limite absolue pour envoyer vos cadeaux afin qu'ils arrivent avant le réveillon.",
+          "url": "https://www.lejdd.fr/economie/noel-2026-jusqua-quand-peut-on-envoyer-un-colis-pour-quil-arrive-avant-le-reveillon-191725",
+          "image": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/19/19/derniers-envois-de-colis-avant-noel.jpg?VersionId=6K5gwUwB_BmbkV6TdOJikZl1wHV0XLC4"
+        }
+      ]
+    },
+    {
+      "label": "Sport & Performance",
+      "emoji": "🔥",
+      "articles": [
+        {
+          "title": "Record du monde de pompes à 98 ans",
+          "summary": "La preuve vivante que l'âge n'est qu'un chiffre : un Britannique enchaîne 25 pompes et force l'admiration générale.",
+          "url": "https://rmcsport.bfmtv.com/societe/les-cinq-dernieres-etaient-les-plus-dures-le-record-du-monde-improbable-d-un-britanique-qui-enchaine-25-pompes-a-98-ans_AN-202612170643.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/HTEi6xy9LH9mR6dTM-o4UIjiM_E=/7x74:583x398/800x0/images/Bill-Kober-une-Britannique-de-98-ans-devient-l-homme-le-plus-age-a-realiser-25-pompes-en-moins-d-une-minute-le-15-decembre-2026-2403562.jpg"
+        },
+        {
+          "title": "Wembanyama et les Spurs surpris",
+          "summary": "Chute inattendue pour San Antonio face à Chicago en NBA, l'heure est à la remise en question pour le prodige français.",
+          "url": "https://rmcsport.bfmtv.com/basket/nba/nba-on-les-a-sous-estimes-moi-le-premier-les-spurs-de-wembanyama-tombent-contre-chicago_AV-202612190105.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/WUw3QeZS8Ia7NGqJrm6D_6vyKrI=/0x212:2048x1364/800x0/images/Victor-Wembanyama-le-16-12-2026-2404659.jpg"
+        },
+        {
+          "title": "Salomon habillera les JO d'hiver 2030",
+          "summary": "La célèbre marque française fournira les tenues officielles des volontaires et des porteurs de flamme pour les Alpes 2030.",
+          "url": "https://rmcsport.bfmtv.com/jeux-olympiques/jo-alpes-2030-salomon-habillera-les-volontaires-et-les-porteurs-de-la-flamme_AD-202612170633.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/dzmWiHTgQ5PiKDcMOfcUz-m6KHU=/0x0:496x279/800x0/images/L-embleme-des-JO-2030-2306238.jpg"
+        }
+      ]
+    }
+  ]
+}

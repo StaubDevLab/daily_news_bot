@@ -1,0 +1,357 @@
+
+    <!DOCTYPE html>
+    <html lang="fr">
+    <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Votre Brief Matinal - 20/12/2026</title>
+      <style>
+        /* Reset & Base */
+        body { 
+          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+          line-height: 1.6; 
+          color: #374151; 
+          margin: 0; 
+          padding: 0; 
+          background-color: #f3f4f6; 
+        }
+        .wrapper { padding: 40px 20px; }
+        .container { 
+          max-width: 640px; 
+          margin: 0 auto; 
+          background-color: #ffffff; 
+          border-radius: 24px; 
+          overflow: hidden;
+          box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Header */
+        .header { 
+          padding: 50px 30px; 
+          text-align: center; 
+          background: linear-gradient(135deg, #4f46e5 0%, #3b82f6 100%); 
+          color: white; 
+        }
+        .header h1 { 
+          margin: 0; 
+          font-size: 32px; 
+          font-weight: 800;
+          letter-spacing: -1px; 
+        }
+        .header .date { 
+          margin: 10px 0 0; 
+          opacity: 0.9; 
+          font-size: 16px; 
+          font-weight: 500;
+          text-transform: capitalize; 
+        }
+        .weather-badge { 
+          margin-top: 25px; 
+          background: rgba(255,255,255,0.2); 
+          padding: 10px 20px; 
+          border-radius: 9999px; 
+          display: inline-block; 
+          font-weight: 600; 
+          font-size: 14px; 
+          border: 1px solid rgba(255,255,255,0.3); 
+        }
+        
+        /* Highlight Cards (Coach & Summary) */
+        .highlights {
+          padding: 30px 30px 10px;
+          background-color: #fafbfc;
+          border-bottom: 1px solid #f3f4f6;
+        }
+        .card { 
+          border-radius: 16px; 
+          padding: 24px; 
+          margin-bottom: 20px; 
+        }
+        .card-summary { 
+          background: linear-gradient(to right bottom, #f0fdf4, #dcfce7); 
+          border: 1px solid #bbf7d0; 
+          color: #166534;
+        }
+        .card-summary h2 { color: #15803d; }
+        
+        .card-coach { 
+          background: linear-gradient(to right bottom, #fffbeb, #fef3c7); 
+          border: 1px solid #fde68a; 
+          color: #92400e;
+        }
+        .card-coach h2 { color: #b45309; }
+        
+        .card h2 { 
+          margin: 0 0 10px 0; 
+          font-size: 15px; 
+          text-transform: uppercase; 
+          letter-spacing: 1.5px; 
+        }
+        .card p { 
+          margin: 0; 
+          font-size: 16px; 
+          line-height: 1.6;
+        }
+        .card-coach p { font-style: italic; font-weight: 500; }
+
+        /* Categories & Articles */
+        .news-section { padding: 20px 0 30px; }
+        .category-title { 
+          font-size: 22px; 
+          font-weight: 800; 
+          color: #111827; 
+          padding: 0 30px;
+          margin: 30px 0 20px; 
+        }
+        .article-card { 
+          margin: 0 30px 25px;
+          border-radius: 16px;
+          border: 1px solid #e5e7eb;
+          background: #ffffff;
+          overflow: hidden;
+          box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+        }
+        .article-img { 
+          width: 100%; 
+          height: 220px; 
+          object-fit: cover; 
+          background-color: #f3f4f6; 
+          display: block;
+        }
+        .article-content { 
+          padding: 24px; 
+        }
+        .article-title { 
+          font-size: 20px; 
+          font-weight: 700; 
+          margin: 0 0 12px 0; 
+          color: #111827; 
+          line-height: 1.3; 
+        }
+        .article-title a {
+          color: inherit;
+          text-decoration: none;
+        }
+        .article-summary { 
+          color: #4b5563; 
+          font-size: 16px; 
+          margin-bottom: 20px; 
+          line-height: 1.6;
+        }
+        .read-more { 
+          display: inline-block;
+          background-color: #eff6ff;
+          color: #2563eb; 
+          font-weight: 600; 
+          font-size: 14px; 
+          text-decoration: none; 
+          padding: 10px 20px;
+          border-radius: 8px;
+        }
+        
+        /* Footer */
+        .footer { 
+          padding: 40px 30px; 
+          text-align: center; 
+          font-size: 13px; 
+          color: #9ca3af; 
+          background-color: #f9fafb; 
+          border-top: 1px solid #f3f4f6; 
+        }
+        .footer p { margin: 5px 0; }
+        .footer b { color: #6b7280; }
+        
+        /* Web specific for the archive page */
+        .archives-link { margin-top: 15px; color: #6366f1; font-weight: bold; text-decoration: none; display: inline-block; }
+        .archives-link:hover { text-decoration: underline; }
+      </style>
+    </head>
+    <body>
+      <div class="wrapper">
+        <div class="container">
+          <div style="text-align: center; margin-bottom: 15px;">
+            <a href="https://staubdevlab.github.io/daily_news_bot/" style="color: #6b7280; font-size: 13px; text-decoration: underline;">Visionner le contenu sur une page web</a>
+          </div>
+          <div class="header">
+            <h1>🗞️ Votre Brief Matinal</h1>
+            <p class="date">dimanche 20 décembre • Saint Théophile</p>
+            <div class="weather-badge">
+              🌧️ Pluie (9°C / 11.6°C) &nbsp;|&nbsp; ☀️ UV: 1.4 &nbsp;|&nbsp; 💧 100%
+            </div>
+          </div>
+
+          <div class="highlights">
+            <div class="card card-summary">
+              <h2>☕ L'essentiel du jour</h2>
+              <p>Cette journée s'annonce sous le signe de l'exigence et de la résilience, tant sur la scène internationale qu'au cœur de nos territoires. Entre les décisions de justice drastiques au Chili pour protéger l'environnement et l'accélération des enjeux énergétiques en Europe, le monde bouge et nous impose de rester en mouvement. 
+
+Sur le plan national et sportif, la détermination est de mise. Qu'il s'agisse de relever des défis technologiques de pointe, de surmonter des épreuves sur les parquets de NBA ou de s'inspirer de records hors du commun à l'image de ce nonagénaire infatigable, l'énergie collective ne doit jamais faiblir. Enfilez vos baskets, restez focus sur vos objectifs et transformez chaque obstacle en opportunité !</p>
+            </div>
+            
+            <div class="card card-coach">
+              <h2>🏃‍♂️ Le Conseil du Coach</h2>
+              <p>"Équipe-toi bien, champion ! Avec 100 % de risque de pluie et un thermomètre oscillant entre 9°C et 11.6°C, l'ambiance est fraîche et humide. Ce n'est pas le moment de lâcher : sors ta veste imperméable et fonce ! L'heure idéale pour ta session se situe en milieu de journée, vers 13h00, pour profiter d'une légère accélération de la luminosité et d'une température maximale. Pas besoin de crème solaire avec un UV à 1.4, mais la sueur, elle, sera bien au rendez-vous. Ne cherche pas d'excuses, va chercher tes endorphines !"</p>
+            </div>
+          </div>
+
+          <div class="news-section">
+            
+              <div class="category-title">🌍 Monde</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://www.franceinfo.fr/pictures/2XfiYxtzdhkdjSjk9QRQQsAI0dk/0x329:4564x2896/432x243/filters:format(jpg)/2026/12/19/6b26c25c8b737772556915.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.franceinfo.fr/monde/ameriques/au-chili-la-justice-ordonne-l-arret-des-activites-dans-l-une-des-plus-grandes-mines-de-cuivre-du-monde-apres-un-deversement-polluant_8336748.html" target="_blank">Chili : arrêt d'une mine géante</a>
+                    </h3>
+                    <p class="article-summary">La justice chilienne ordonne la suspension de l'une des plus grandes mines de cuivre suite à un grave déversement polluant.</p>
+                    <a href="https://www.franceinfo.fr/monde/ameriques/au-chili-la-justice-ordonne-l-arret-des-activites-dans-l-une-des-plus-grandes-mines-de-cuivre-du-monde-apres-un-deversement-polluant_8336748.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://www.lepoint.fr/resizer/v2/5QZHHBKHDZJJ3MPYTNI2KOUNXE.jpg?auth=23401a744e1ccf7087f0718fc21731d5ab9ccae69557ce964eed21be863840e7&smart=true&width=1200&height=900" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.lepoint.fr/monde/pourquoi-les-biocarburants-sont-devenus-si-importants-en-europe-BOTUSY26INHBHPYEGWSNIDELWM/" target="_blank">L'essor crucial des biocarburants en Europe</a>
+                    </h3>
+                    <p class="article-summary">Découvrez pourquoi les biocarburants s'imposent désormais comme un pilier incontournable de la stratégie énergétique européenne.</p>
+                    <a href="https://www.lepoint.fr/monde/pourquoi-les-biocarburants-sont-devenus-si-importants-en-europe-BOTUSY26INHBHPYEGWSNIDELWM/" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://cdn-s-www.lalsace.fr/images/9E24CFE6-80D0-4B92-B1D7-F57BD11FB270/NW_listB/le-fabuleux-destin-de-l-allemande-margarete-steiff-maman-de-l-ours-en-peluche-1797605295.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.lalsace.fr/societe/2026/12/19/le-fabuleux-destin-de-l-allemande-margarete-steiff-maman-de-l-ours-en-peluche" target="_blank">Margarete Steiff : le destin de l'ours en peluche</a>
+                    </h3>
+                    <p class="article-summary">Plongée dans l'histoire fascinante de la créatrice allemande qui a donné vie au tout premier doudou en peluche.</p>
+                    <a href="https://www.lalsace.fr/societe/2026/12/19/le-fabuleux-destin-de-l-allemande-margarete-steiff-maman-de-l-ours-en-peluche" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">🇫🇷 France</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://cdn-s-www.ledauphine.com/images/C843E804-5E9C-4456-B8A0-40FB91B1B681/NW_listB/catherine-deneuve-kim-kardashian-dans-son-ultime-livre-nadine-de-rothschild-ecrit-a-40-femmes-celebres-1797704815.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.ledauphine.com/culture-loisirs/2026/12/19/catherine-deneuve-kim-kardashian-dans-son-ultime-livre-nadine-de-rothschild-ecrit-a-40-femmes-celebres" target="_blank">Nadine de Rothschild écrit à 40 femmes</a>
+                    </h3>
+                    <p class="article-summary">De Catherine Deneuve à Kim Kardashian, Nadine de Rothschild signe un ultime ouvrage de correspondances captivant.</p>
+                    <a href="https://www.ledauphine.com/culture-loisirs/2026/12/19/catherine-deneuve-kim-kardashian-dans-son-ultime-livre-nadine-de-rothschild-ecrit-a-40-femmes-celebres" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://cdn-s-www.leprogres.fr/images/54AF66EE-F12F-4A86-B950-2B43A542F40F/MF_contenu/ol-nancy-nuamah-et-niakhate-s-ajoutent-a-la-liste-des-absents-duranville-apte-1797703415.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.leprogres.fr/sport/2026/12/19/ol-nancy-nuamah-s-ajoute-a-la-longue-liste-des-absents-duranville-apte" target="_blank">Coup de balai et incertitudes pour l'OL</a>
+                    </h3>
+                    <p class="article-summary">L'effectif lyonnais s'alourdit à l'infirmerie avant son match de Coupe de France face à Nancy, entre absents et aptes.</p>
+                    <a href="https://www.leprogres.fr/sport/2026/12/19/ol-nancy-nuamah-s-ajoute-a-la-longue-liste-des-absents-duranville-apte" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://cdn-s-www.bienpublic.com/images/AEBE4396-81AA-4723-BB4A-744307EFFC67/MF_contenu/open-de-la-ville-de-dijon-place-aux-finales-ce-dimanche-1797703416.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.bienpublic.com/sport/2026/12/19/place-aux-finales-ce-dimanche" target="_blank">Finales bouillantes à l'Open de Dijon</a>
+                    </h3>
+                    <p class="article-summary">Le tournoi de tennis dijonnais livre ses ultimes duels ce dimanche pour couronner ses grands champions.</p>
+                    <a href="https://www.bienpublic.com/sport/2026/12/19/place-aux-finales-ce-dimanche" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">💻 Tech & Business</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://www.journaldugeek.com/app/uploads/2026/12/gta-6-vehicules-blindes-1280x853.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.journaldugeek.com/2026/12/19/guide-gta-6-3-vehicules-blindes-qui-seront-parfaits-pour-les-braquages-ou-les-missions-intenses/" target="_blank">GTA 6 : les meilleurs véhicules blindés</a>
+                    </h3>
+                    <p class="article-summary">Préparez vos braquages avec ce guide ultime des trois véhicules blindés incontournables pour dominer le jeu.</p>
+                    <a href="https://www.journaldugeek.com/2026/12/19/guide-gta-6-3-vehicules-blindes-qui-seront-parfaits-pour-les-braquages-ou-les-missions-intenses/" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://www.journaldugeek.com/app/uploads/2025/07/hacker-pirate-internet-1280x853.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.journaldugeek.com/2026/12/19/bercy-pirate-grace-a-une-faille-dans-un-logiciel-microsoft/" target="_blank">Bercy piraté via une faille Microsoft</a>
+                    </h3>
+                    <p class="article-summary">Une faille de sécurité critique dans un logiciel de géant de la tech a permis une cyberattaque visant le ministère.</p>
+                    <a href="https://www.journaldugeek.com/2026/12/19/bercy-pirate-grace-a-une-faille-dans-un-logiciel-microsoft/" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/19/19/derniers-envois-de-colis-avant-noel.jpg?VersionId=6K5gwUwB_BmbkV6TdOJikZl1wHV0XLC4" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.lejdd.fr/economie/noel-2026-jusqua-quand-peut-on-envoyer-un-colis-pour-quil-arrive-avant-le-reveillon-191725" target="_blank">Colis de Noël : dépêchez-vous !</a>
+                    </h3>
+                    <p class="article-summary">Le compte à rebours est lancé : voici la date limite absolue pour envoyer vos cadeaux afin qu'ils arrivent avant le réveillon.</p>
+                    <a href="https://www.lejdd.fr/economie/noel-2026-jusqua-quand-peut-on-envoyer-un-colis-pour-quil-arrive-avant-le-reveillon-191725" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">🔥 Sport & Performance</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/HTEi6xy9LH9mR6dTM-o4UIjiM_E=/7x74:583x398/800x0/images/Bill-Kober-une-Britannique-de-98-ans-devient-l-homme-le-plus-age-a-realiser-25-pompes-en-moins-d-une-minute-le-15-decembre-2026-2403562.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://rmcsport.bfmtv.com/societe/les-cinq-dernieres-etaient-les-plus-dures-le-record-du-monde-improbable-d-un-britanique-qui-enchaine-25-pompes-a-98-ans_AN-202612170643.html" target="_blank">Record du monde de pompes à 98 ans</a>
+                    </h3>
+                    <p class="article-summary">La preuve vivante que l'âge n'est qu'un chiffre : un Britannique enchaîne 25 pompes et force l'admiration générale.</p>
+                    <a href="https://rmcsport.bfmtv.com/societe/les-cinq-dernieres-etaient-les-plus-dures-le-record-du-monde-improbable-d-un-britanique-qui-enchaine-25-pompes-a-98-ans_AN-202612170643.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/WUw3QeZS8Ia7NGqJrm6D_6vyKrI=/0x212:2048x1364/800x0/images/Victor-Wembanyama-le-16-12-2026-2404659.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://rmcsport.bfmtv.com/basket/nba/nba-on-les-a-sous-estimes-moi-le-premier-les-spurs-de-wembanyama-tombent-contre-chicago_AV-202612190105.html" target="_blank">Wembanyama et les Spurs surpris</a>
+                    </h3>
+                    <p class="article-summary">Chute inattendue pour San Antonio face à Chicago en NBA, l'heure est à la remise en question pour le prodige français.</p>
+                    <a href="https://rmcsport.bfmtv.com/basket/nba/nba-on-les-a-sous-estimes-moi-le-premier-les-spurs-de-wembanyama-tombent-contre-chicago_AV-202612190105.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/dzmWiHTgQ5PiKDcMOfcUz-m6KHU=/0x0:496x279/800x0/images/L-embleme-des-JO-2030-2306238.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://rmcsport.bfmtv.com/jeux-olympiques/jo-alpes-2030-salomon-habillera-les-volontaires-et-les-porteurs-de-la-flamme_AD-202612170633.html" target="_blank">Salomon habillera les JO d'hiver 2030</a>
+                    </h3>
+                    <p class="article-summary">La célèbre marque française fournira les tenues officielles des volontaires et des porteurs de flamme pour les Alpes 2030.</p>
+                    <a href="https://rmcsport.bfmtv.com/jeux-olympiques/jo-alpes-2030-salomon-habillera-les-volontaires-et-les-porteurs-de-la-flamme_AD-202612170633.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+          </div>
+
+          <div class="footer">
+            <p>Généré avec l'Intelligence Artificielle (<b>Gemini 2.5 Flash</b>)</p>
+            <p>Bordeaux, France • 2026</p>
+          </div>
+        </div>
+      </div>
+    </body>
+    </html>
+  
