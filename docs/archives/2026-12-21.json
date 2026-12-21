@@ -1,0 +1,67 @@
+{
+  "ephemeride": "Solstice d'Hiver",
+  "global_summary": "En ce jour de solstice d'hiver, l'actualité internationale est marquée par des drames poignants, notamment au Soudan où des civils ont été ciblés en plein match de football, tandis qu'Emmanuel Macron effectue un voyage d'adieu au Liban. Sur le plan national et technologique, l'Europe frappe fort en infligeant une amende record de 1,9 milliard d'euros à TikTok pour ses fonctionnalités addictives, alors que le débat politique s'échauffe déjà en vue de la présidentielle de 2027.\n\nDu côté des loisirs et de la culture, la pop culture s'enflamme avec les dernières révélations autour de l'univers Marvel et de GTA 6, tandis que le sport vibre au rythme des performances de Wembanyama en NBA et des ambitions des Bleus. Une journée sous le signe de la transition, entre bouleversements technologiques, turbulences géopolitiques et passion sportive inébranlable.",
+  "running_advice": "Équipe-toi bien, team ! Avec 100% de risques de pluie et des températures oscillant entre 7°C et 13°C, c'est une sortie sous le signe de l'eau qui t'attend. Ne laisse pas les gouttes te voler ton énergie : enfile une bonne veste imperméable et fonce ! L'heure idéale pour avaler le bitume se situera entre 12h00 et 14h00, profitant d'une légère accalmie thermique. Pas besoin de crème solaire aujourd'hui avec un UV de 0.95, mais ta meilleure protection, c'est ton mental. Vas-y et surpasse-toi !",
+  "weather_string": "🌧️ Pluie (7.2°C / 12.7°C)",
+  "weather_stats": {
+    "temp": "12.7°C",
+    "rain": "100%",
+    "uv": "0.95"
+  },
+  "categories": [
+    {
+      "label": "Monde",
+      "emoji": "🌍",
+      "articles": [
+        {
+          "title": "Drame au Soudan : des civils tués lors d'un match",
+          "summary": "Des dizaines de personnes, dont des enfants, ont été tuées en plein match de football dans un camp de déplacés.",
+          "url": "https://www.france24.com/fr/afrique/20261220-soudan-des-dizaines-de-morts-dont-enfants-tu%C3%A9s-en-plein-match-de-football-dans-un-camp-d%C3%A9plac%C3%A9es",
+          "image": "https://s.france24.com/media/display/1b923872-954d-11f0-ac3c-005056bf30b7/w:1024/p:16x9/2025-09-12t040032z-1731995333-rc2kpga09ri6-rtrmadp-3-sudan-politics-drones.jpg"
+        },
+        {
+          "title": "Liban : Emmanuel Macron en visite d'adieu pour Noël",
+          "summary": "Le président français effectue un déplacement symbolique à Beyrouth et auprès de la Finul en cette fin d'année.",
+          "url": "https://www.la-croix.com/international/liban-pour-noel-emmanuel-macron-en-voyage-d-adieu-a-beyrouth-et-a-la-finul-20261220",
+          "image": "https://i.la-croix.com/x/2026/12/20/2619038-un-convoi-de-la-force-interimaire-des-nations-unie.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Tech",
+      "emoji": "💻",
+      "articles": [
+        {
+          "title": "Amende record de 1,9 milliard d'euros pour TikTok",
+          "summary": "La Commission européenne sanctionne lourdement TikTok pour des fonctionnalités créant une dépendance, enfreignant ainsi la DSA.",
+          "url": "https://droit.developpez.com/actu/390316/TikTok-s-est-vu-infliger-une-amende-de-1-9-milliard-par-la-Commission-europeenne-pour-des-fonctionnalites-creant-une-dependance-enfreignant-la-DSA-et-doit-modifier-son-application/",
+          "image": "https://www.developpez.com/images/logos/tiktok.png"
+        },
+        {
+          "title": "L'IA Claude a-t-elle créé une langue secrète ?",
+          "summary": "Une énigme intrigante émerge autour des capacités de l'intelligence artificielle d'Anthropic et de ses processus de pensée.",
+          "url": "https://www.journaldugeek.com/2026/12/20/claude-a-t-il-invente-une-langue-secrete-pour-cacher-ses-pensees-aux-humains/",
+          "image": "https://www.journaldugeek.com/app/uploads/2026/06/Claude-Mythos-Anthropic-1-1280x853.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Sport",
+      "emoji": "⚡",
+      "articles": [
+        {
+          "title": "Wembanyama et les Spurs renouent avec la victoire en NBA",
+          "summary": "Porté par un grand Victor Wembanyama, San Antonio rebondit parfaitement sur le parquet face aux Pelicans.",
+          "url": "https://rmcsport.bfmtv.com/basket/nba/nba-portes-par-wembanyama-les-spurs-repartent-de-l-avant-contre-les-pelicans_AV-202612210036.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/WUw3QeZS8Ia7NGqJrm6D_6vyKrI=/0x212:2048x1364/800x0/images/Victor-Wembanyama-le-16-12-2026-2404659.jpg"
+        },
+        {
+          "title": "Coupe du Monde 2027 : L'avertissement fort d'Evan Fournier",
+          "summary": "Pour le basketteur français, les Bleus n'auront absolument pas le droit à l'erreur lors de la prochaine échéance mondiale.",
+          "url": "https://rmcsport.bfmtv.com/basket/video-pour-evan-fournier-les-bleus-n-ont-pas-le-droit-a-l-erreur-a-la-coupe-du-monde-2027_VN-202612200252.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/L8QlxUhVocM3wSOxuYN7XqbYUvU=/0x0:1280x720/800x0/images/Pour-Evan-Fournier-les-Bleus-n-ont-pas-le-droit-a-l-erreur-a-la-Coupe-du-monde-2027-2405089.jpg"
+        }
+      ]
+    }
+  ]
+}
