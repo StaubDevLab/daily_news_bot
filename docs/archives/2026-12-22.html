@@ -1,0 +1,339 @@
+
+    <!DOCTYPE html>
+    <html lang="fr">
+    <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Votre Brief Matinal - 22/12/2026</title>
+      <style>
+        /* Reset & Base */
+        body { 
+          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+          line-height: 1.6; 
+          color: #374151; 
+          margin: 0; 
+          padding: 0; 
+          background-color: #f3f4f6; 
+        }
+        .wrapper { padding: 40px 20px; }
+        .container { 
+          max-width: 640px; 
+          margin: 0 auto; 
+          background-color: #ffffff; 
+          border-radius: 24px; 
+          overflow: hidden;
+          box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Header */
+        .header { 
+          padding: 50px 30px; 
+          text-align: center; 
+          background: linear-gradient(135deg, #4f46e5 0%, #3b82f6 100%); 
+          color: white; 
+        }
+        .header h1 { 
+          margin: 0; 
+          font-size: 32px; 
+          font-weight: 800;
+          letter-spacing: -1px; 
+        }
+        .header .date { 
+          margin: 10px 0 0; 
+          opacity: 0.9; 
+          font-size: 16px; 
+          font-weight: 500;
+          text-transform: capitalize; 
+        }
+        .weather-badge { 
+          margin-top: 25px; 
+          background: rgba(255,255,255,0.2); 
+          padding: 10px 20px; 
+          border-radius: 9999px; 
+          display: inline-block; 
+          font-weight: 600; 
+          font-size: 14px; 
+          border: 1px solid rgba(255,255,255,0.3); 
+        }
+        
+        /* Highlight Cards (Coach & Summary) */
+        .highlights {
+          padding: 30px 30px 10px;
+          background-color: #fafbfc;
+          border-bottom: 1px solid #f3f4f6;
+        }
+        .card { 
+          border-radius: 16px; 
+          padding: 24px; 
+          margin-bottom: 20px; 
+        }
+        .card-summary { 
+          background: linear-gradient(to right bottom, #f0fdf4, #dcfce7); 
+          border: 1px solid #bbf7d0; 
+          color: #166534;
+        }
+        .card-summary h2 { color: #15803d; }
+        
+        .card-coach { 
+          background: linear-gradient(to right bottom, #fffbeb, #fef3c7); 
+          border: 1px solid #fde68a; 
+          color: #92400e;
+        }
+        .card-coach h2 { color: #b45309; }
+        
+        .card h2 { 
+          margin: 0 0 10px 0; 
+          font-size: 15px; 
+          text-transform: uppercase; 
+          letter-spacing: 1.5px; 
+        }
+        .card p { 
+          margin: 0; 
+          font-size: 16px; 
+          line-height: 1.6;
+        }
+        .card-coach p { font-style: italic; font-weight: 500; }
+
+        /* Categories & Articles */
+        .news-section { padding: 20px 0 30px; }
+        .category-title { 
+          font-size: 22px; 
+          font-weight: 800; 
+          color: #111827; 
+          padding: 0 30px;
+          margin: 30px 0 20px; 
+        }
+        .article-card { 
+          margin: 0 30px 25px;
+          border-radius: 16px;
+          border: 1px solid #e5e7eb;
+          background: #ffffff;
+          overflow: hidden;
+          box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+        }
+        .article-img { 
+          width: 100%; 
+          height: 220px; 
+          object-fit: cover; 
+          background-color: #f3f4f6; 
+          display: block;
+        }
+        .article-content { 
+          padding: 24px; 
+        }
+        .article-title { 
+          font-size: 20px; 
+          font-weight: 700; 
+          margin: 0 0 12px 0; 
+          color: #111827; 
+          line-height: 1.3; 
+        }
+        .article-title a {
+          color: inherit;
+          text-decoration: none;
+        }
+        .article-summary { 
+          color: #4b5563; 
+          font-size: 16px; 
+          margin-bottom: 20px; 
+          line-height: 1.6;
+        }
+        .read-more { 
+          display: inline-block;
+          background-color: #eff6ff;
+          color: #2563eb; 
+          font-weight: 600; 
+          font-size: 14px; 
+          text-decoration: none; 
+          padding: 10px 20px;
+          border-radius: 8px;
+        }
+        
+        /* Footer */
+        .footer { 
+          padding: 40px 30px; 
+          text-align: center; 
+          font-size: 13px; 
+          color: #9ca3af; 
+          background-color: #f9fafb; 
+          border-top: 1px solid #f3f4f6; 
+        }
+        .footer p { margin: 5px 0; }
+        .footer b { color: #6b7280; }
+        
+        /* Web specific for the archive page */
+        .archives-link { margin-top: 15px; color: #6366f1; font-weight: bold; text-decoration: none; display: inline-block; }
+        .archives-link:hover { text-decoration: underline; }
+      </style>
+    </head>
+    <body>
+      <div class="wrapper">
+        <div class="container">
+          <div style="text-align: center; margin-bottom: 15px;">
+            <a href="https://staubdevlab.github.io/daily_news_bot/" style="color: #6b7280; font-size: 13px; text-decoration: underline;">Visionner le contenu sur une page web</a>
+          </div>
+          <div class="header">
+            <h1>🗞️ Votre Brief Matinal</h1>
+            <p class="date">mardi 22 décembre • Sainte Françoise-Xavière</p>
+            <div class="weather-badge">
+              🌤️ Peu nuageux (5.7°C / 12.1°C) &nbsp;|&nbsp; ☀️ UV: 1.8 &nbsp;|&nbsp; 💧 65%
+            </div>
+          </div>
+
+          <div class="highlights">
+            <div class="card card-summary">
+              <h2>☕ L'essentiel du jour</h2>
+              <p>L'actualité de ce jour est marquée par une vague persistante de cyberattaques qui touche des structures variées, de la banque aux médias, rappelant l'urgence de renforcer nos remparts numériques. Pendant ce temps, la planète sport vibre entre solidarité de fin d'année, secousses institutionnelles et performances majuscules sur les parquets de NBA.
+
+Du côté de nos terrains d'entraînement, l'heure est à la mobilisation malgré une météo capricieuse. Enfilez vos baskets avec détermination : chaque foulée compte pour forger un mental d'acier et garder une longueur d'avance sur vos objectifs !</p>
+            </div>
+            
+            <div class="card card-coach">
+              <h2>🏃‍♂️ Le Conseil du Coach</h2>
+              <p>"Équipez-vous bien, l'air frais de 5.7°C à 12.1°C et les 65% de risque de pluie exigent une veste imperméable et un bon échauffement. Le ciel peu nuageux offre une belle fenêtre de tir entre 10h00 et 14h00 pour éviter les averses et profiter d'un maximum de luminosité. Pas besoin de crème solaire avec un indice UV à 1.8, mais sortez couverts et bougez-moi ces jambes avec énergie !"</p>
+            </div>
+          </div>
+
+          <div class="news-section">
+            
+              <div class="category-title">🌍 Monde</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://focus.courrierinternational.com/2026/12/21/0/0/1761/873/644/0/60/0/1b86ae1_upload-1-rmdgaipwk6uo-capture-d-e-cran-2026-12-21-a-16-57-19.png" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.courrierinternational.com/article/drones-a-la-frontiere-du-pakistan-et-de-l-inde-une-crise-du-narcotrafic-dans-les-cieux_297038" target="_blank">Trafic de drogue par drones à la frontière indo-pakistanaise</a>
+                    </h3>
+                    <p class="article-summary">Une nouvelle crise du narcotrafic aérien émerge entre le Pakistan et l'Inde, portée par l'utilisation massive de drones.</p>
+                    <a href="https://www.courrierinternational.com/article/drones-a-la-frontiere-du-pakistan-et-de-l-inde-une-crise-du-narcotrafic-dans-les-cieux_297038" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://img.lemde.fr/2026/12/21/70/0/1280/640/644/322/60/0/fd1d37c_upload-1-7mraeqe4axko-the-honourable-njoki-susanna-ndungu.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.lemonde.fr/afrique/article/2026/12/21/la-juge-kenyane-njoki-ndungu-elue-a-la-cour-penale-internationale-dix-ans-apres-l-abandon-des-poursuites-contre-le-president-william-ruto_6824122_3212.html" target="_blank">Une nouvelle juge kényane élue à la CPI</a>
+                    </h3>
+                    <p class="article-summary">Njoki Ndungu rejoint la Cour pénale internationale, dix ans après la fin des poursuites contre William Ruto.</p>
+                    <a href="https://www.lemonde.fr/afrique/article/2026/12/21/la-juge-kenyane-njoki-ndungu-elue-a-la-cour-penale-internationale-dix-ans-apres-l-abandon-des-poursuites-contre-le-president-william-ruto_6824122_3212.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">🇫🇷 France</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://images.lecho.be/view?iid=Elvis:2unrCnUXqvO9yIcEWbkRiN&context=ONLINE&ratio=16/9&width=640&u=1797876172000" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.lecho.be/opinions/edito/cyberattaques-dites-vous-que-le-pire-est-a-venir/10710276.html" target="_blank">Cyberattaques en série : le pire est à venir</a>
+                    </h3>
+                    <p class="article-summary">Après la banque Argenta, les experts avertissent : la menace cybernétique ne fait que s'intensifier pour les entreprises.</p>
+                    <a href="https://www.lecho.be/opinions/edito/cyberattaques-dites-vous-que-le-pire-est-a-venir/10710276.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://images.petitbleu.fr/api/v1/images/view/6b2967d7c40a2b1051030bf0/standard/image.jpg?v=1" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.petitbleu.fr/2026/12/21/vous-pouvez-tuer-quelquun-cela-ne-vous-a-pas-traverse-lesprit-quand-vous-preniez-vos-adversaires-pour-des-ballons-de-football-prison-ferme-pour-deux-13714826.php" target="_blank">Prison ferme après une violente agression nocturne</a>
+                    </h3>
+                    <p class="article-summary">Deux auteurs d'une rixe devant une discothèque condamnés à de la suite de violences qualifiées d'intolérables.</p>
+                    <a href="https://www.petitbleu.fr/2026/12/21/vous-pouvez-tuer-quelquun-cela-ne-vous-a-pas-traverse-lesprit-quand-vous-preniez-vos-adversaires-pour-des-ballons-de-football-prison-ferme-pour-deux-13714826.php" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">💻 Tech</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://www.journaldugeek.com/app/uploads/2026/12/MacBook-Pro-avec-interface-Siri-lumineuse-1280x720.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.journaldugeek.com/2026/12/21/nous-avons-teste-siri-ai-de-fond-en-comble-voici-notre-avis/" target="_blank">Nous avons testé Siri AI de fond en comble</a>
+                    </h3>
+                    <p class="article-summary">Découvrez notre avis complet et détaillé sur les performances et nouveautés de la nouvelle intelligence artificielle d'Apple.</p>
+                    <a href="https://www.journaldugeek.com/2026/12/21/nous-avons-teste-siri-ai-de-fond-en-comble-voici-notre-avis/" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">📈 Business</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://i.f1g.fr/media/cms/3000x1997_crop/2026/12/21/b6f3af28faef64b4e1c46f0d311db9c0a25514a392ceea02fb91d4099ce3a879.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.lefigaro.fr/medias/la-commission-de-la-carte-de-presse-visee-a-son-tour-par-une-cyberattaque-20261221" target="_blank">La Commission de la carte de presse ciblée</a>
+                    </h3>
+                    <p class="article-summary">L'institution rejoint la longue liste des organismes victimes d'une cyberattaque ces derniers jours.</p>
+                    <a href="https://www.lefigaro.fr/medias/la-commission-de-la-carte-de-presse-visee-a-son-tour-par-une-cyberattaque-20261221" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://cdn-s-www.lalsace.fr/images/CFCAA82A-BF80-427D-A392-DC06358C0148/NW_listB/une-reconnaissance-le-cinema-palace-devient-l-un-des-rares-multiplexes-de-france-classes-art-et-essai-1797875339.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.lalsace.fr/culture-loisirs/2026/12/21/une-reconnaissance-le-cinema-palace-devient-l-un-des-rares-multiplexes-de-france-classes-art-et-essai" target="_blank">Un multiplexe de Mulhouse classé art et essai</a>
+                    </h3>
+                    <p class="article-summary">Le cinéma Palace décroche une reconnaissance rare pour un complexe de cette envergure en France.</p>
+                    <a href="https://www.lalsace.fr/culture-loisirs/2026/12/21/une-reconnaissance-le-cinema-palace-devient-l-un-des-rares-multiplexes-de-france-classes-art-et-essai" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">⚡ Sport</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/SXBQKvoQSHy6CvDPuM0oZQJPdhw=/0x106:2048x1258/800x0/images/Kevin-Durant-en-decembre-2026-2405733.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://rmcsport.bfmtv.com/basket/nba/nike-rompt-avec-effet-immediat-le-contrat-a-vie-de-kevin-durant_AV-202612220033.html" target="_blank">Nike rompt le contrat à vie de Kevin Durant</a>
+                    </h3>
+                    <p class="article-summary">Coup de tonnerre en NBA : l'équipementier américain met fin à sa collaboration historique avec la superstar.</p>
+                    <a href="https://rmcsport.bfmtv.com/basket/nba/nike-rompt-avec-effet-immediat-le-contrat-a-vie-de-kevin-durant_AV-202612220033.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/VMrnh49mrjhh0AcmH33HBYTYMwg=/0x0:2048x1152/800x0/images/Rudy-Gobert-le-23-avril-2026-2275397.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://rmcsport.bfmtv.com/basket/nba/nba-gobert-envoie-une-lettre-et-de-l-argent-aux-450-employes-des-wolves-pour-noel_AV-202612210415.html" target="_blank">Le magnifique cadeau de Noël de Rudy Gobert</a>
+                    </h3>
+                    <p class="article-summary">Le pivot français des Timberwolves a gâté l'ensemble des 450 employés de la franchise pour les fêtes.</p>
+                    <a href="https://rmcsport.bfmtv.com/basket/nba/nba-gobert-envoie-une-lettre-et-de-l-argent-aux-450-employes-des-wolves-pour-noel_AV-202612210415.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/sVe9JtbU-phn9RdfBO8BNgvhb3g=/0x109:2048x1261/800x0/images/Julia-Cherot-lors-du-800m-du-meeting-Stanislas-a-Nancy-en-juillet-2026-2403441.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://rmcsport.bfmtv.com/athletisme/ma-vie-s-est-effondree-en-quelques-fractions-de-seconde-l-athlete-julia-cherot-diagnostiquee-d-un-cancer-a-24-ans_AV-202612170496.html" target="_blank">L'immense courage de l'athlète Julia Chérot</a>
+                    </h3>
+                    <p class="article-summary">La spécialiste du 800m annonce courageusement être atteinte d'un cancer à seulement 24 ans.</p>
+                    <a href="https://rmcsport.bfmtv.com/athletisme/ma-vie-s-est-effondree-en-quelques-fractions-de-seconde-l-athlete-julia-cherot-diagnostiquee-d-un-cancer-a-24-ans_AV-202612170496.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+          </div>
+
+          <div class="footer">
+            <p>Généré avec l'Intelligence Artificielle (<b>Gemini 2.5 Flash</b>)</p>
+            <p>Bordeaux, France • 2026</p>
+          </div>
+        </div>
+      </div>
+    </body>
+    </html>
+  

@@ -1,0 +1,103 @@
+{
+  "ephemeride": "Sainte Françoise-Xavière",
+  "global_summary": "L'actualité de ce jour est marquée par une vague persistante de cyberattaques qui touche des structures variées, de la banque aux médias, rappelant l'urgence de renforcer nos remparts numériques. Pendant ce temps, la planète sport vibre entre solidarité de fin d'année, secousses institutionnelles et performances majuscules sur les parquets de NBA.\n\nDu côté de nos terrains d'entraînement, l'heure est à la mobilisation malgré une météo capricieuse. Enfilez vos baskets avec détermination : chaque foulée compte pour forger un mental d'acier et garder une longueur d'avance sur vos objectifs !",
+  "running_advice": "Équipez-vous bien, l'air frais de 5.7°C à 12.1°C et les 65% de risque de pluie exigent une veste imperméable et un bon échauffement. Le ciel peu nuageux offre une belle fenêtre de tir entre 10h00 et 14h00 pour éviter les averses et profiter d'un maximum de luminosité. Pas besoin de crème solaire avec un indice UV à 1.8, mais sortez couverts et bougez-moi ces jambes avec énergie !",
+  "weather_string": "🌤️ Peu nuageux (5.7°C / 12.1°C)",
+  "weather_stats": {
+    "temp": "12.1°C",
+    "rain": "65%",
+    "uv": "1.8"
+  },
+  "categories": [
+    {
+      "label": "Monde",
+      "emoji": "🌍",
+      "articles": [
+        {
+          "title": "Trafic de drogue par drones à la frontière indo-pakistanaise",
+          "summary": "Une nouvelle crise du narcotrafic aérien émerge entre le Pakistan et l'Inde, portée par l'utilisation massive de drones.",
+          "url": "https://www.courrierinternational.com/article/drones-a-la-frontiere-du-pakistan-et-de-l-inde-une-crise-du-narcotrafic-dans-les-cieux_297038",
+          "image": "https://focus.courrierinternational.com/2026/12/21/0/0/1761/873/644/0/60/0/1b86ae1_upload-1-rmdgaipwk6uo-capture-d-e-cran-2026-12-21-a-16-57-19.png"
+        },
+        {
+          "title": "Une nouvelle juge kényane élue à la CPI",
+          "summary": "Njoki Ndungu rejoint la Cour pénale internationale, dix ans après la fin des poursuites contre William Ruto.",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/21/la-juge-kenyane-njoki-ndungu-elue-a-la-cour-penale-internationale-dix-ans-apres-l-abandon-des-poursuites-contre-le-president-william-ruto_6824122_3212.html",
+          "image": "https://img.lemde.fr/2026/12/21/70/0/1280/640/644/322/60/0/fd1d37c_upload-1-7mraeqe4axko-the-honourable-njoki-susanna-ndungu.jpg"
+        }
+      ]
+    },
+    {
+      "label": "France",
+      "emoji": "🇫🇷",
+      "articles": [
+        {
+          "title": "Cyberattaques en série : le pire est à venir",
+          "summary": "Après la banque Argenta, les experts avertissent : la menace cybernétique ne fait que s'intensifier pour les entreprises.",
+          "url": "https://www.lecho.be/opinions/edito/cyberattaques-dites-vous-que-le-pire-est-a-venir/10710276.html",
+          "image": "https://images.lecho.be/view?iid=Elvis:2unrCnUXqvO9yIcEWbkRiN&context=ONLINE&ratio=16/9&width=640&u=1797876172000"
+        },
+        {
+          "title": "Prison ferme après une violente agression nocturne",
+          "summary": "Deux auteurs d'une rixe devant une discothèque condamnés à de la suite de violences qualifiées d'intolérables.",
+          "url": "https://www.petitbleu.fr/2026/12/21/vous-pouvez-tuer-quelquun-cela-ne-vous-a-pas-traverse-lesprit-quand-vous-preniez-vos-adversaires-pour-des-ballons-de-football-prison-ferme-pour-deux-13714826.php",
+          "image": "https://images.petitbleu.fr/api/v1/images/view/6b2967d7c40a2b1051030bf0/standard/image.jpg?v=1"
+        }
+      ]
+    },
+    {
+      "label": "Tech",
+      "emoji": "💻",
+      "articles": [
+        {
+          "title": "Nous avons testé Siri AI de fond en comble",
+          "summary": "Découvrez notre avis complet et détaillé sur les performances et nouveautés de la nouvelle intelligence artificielle d'Apple.",
+          "url": "https://www.journaldugeek.com/2026/12/21/nous-avons-teste-siri-ai-de-fond-en-comble-voici-notre-avis/",
+          "image": "https://www.journaldugeek.com/app/uploads/2026/12/MacBook-Pro-avec-interface-Siri-lumineuse-1280x720.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Business",
+      "emoji": "📈",
+      "articles": [
+        {
+          "title": "La Commission de la carte de presse ciblée",
+          "summary": "L'institution rejoint la longue liste des organismes victimes d'une cyberattaque ces derniers jours.",
+          "url": "https://www.lefigaro.fr/medias/la-commission-de-la-carte-de-presse-visee-a-son-tour-par-une-cyberattaque-20261221",
+          "image": "https://i.f1g.fr/media/cms/3000x1997_crop/2026/12/21/b6f3af28faef64b4e1c46f0d311db9c0a25514a392ceea02fb91d4099ce3a879.jpg"
+        },
+        {
+          "title": "Un multiplexe de Mulhouse classé art et essai",
+          "summary": "Le cinéma Palace décroche une reconnaissance rare pour un complexe de cette envergure en France.",
+          "url": "https://www.lalsace.fr/culture-loisirs/2026/12/21/une-reconnaissance-le-cinema-palace-devient-l-un-des-rares-multiplexes-de-france-classes-art-et-essai",
+          "image": "https://cdn-s-www.lalsace.fr/images/CFCAA82A-BF80-427D-A392-DC06358C0148/NW_listB/une-reconnaissance-le-cinema-palace-devient-l-un-des-rares-multiplexes-de-france-classes-art-et-essai-1797875339.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Sport",
+      "emoji": "⚡",
+      "articles": [
+        {
+          "title": "Nike rompt le contrat à vie de Kevin Durant",
+          "summary": "Coup de tonnerre en NBA : l'équipementier américain met fin à sa collaboration historique avec la superstar.",
+          "url": "https://rmcsport.bfmtv.com/basket/nba/nike-rompt-avec-effet-immediat-le-contrat-a-vie-de-kevin-durant_AV-202612220033.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/SXBQKvoQSHy6CvDPuM0oZQJPdhw=/0x106:2048x1258/800x0/images/Kevin-Durant-en-decembre-2026-2405733.jpg"
+        },
+        {
+          "title": "Le magnifique cadeau de Noël de Rudy Gobert",
+          "summary": "Le pivot français des Timberwolves a gâté l'ensemble des 450 employés de la franchise pour les fêtes.",
+          "url": "https://rmcsport.bfmtv.com/basket/nba/nba-gobert-envoie-une-lettre-et-de-l-argent-aux-450-employes-des-wolves-pour-noel_AV-202612210415.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/VMrnh49mrjhh0AcmH33HBYTYMwg=/0x0:2048x1152/800x0/images/Rudy-Gobert-le-23-avril-2026-2275397.jpg"
+        },
+        {
+          "title": "L'immense courage de l'athlète Julia Chérot",
+          "summary": "La spécialiste du 800m annonce courageusement être atteinte d'un cancer à seulement 24 ans.",
+          "url": "https://rmcsport.bfmtv.com/athletisme/ma-vie-s-est-effondree-en-quelques-fractions-de-seconde-l-athlete-julia-cherot-diagnostiquee-d-un-cancer-a-24-ans_AV-202612170496.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/sVe9JtbU-phn9RdfBO8BNgvhb3g=/0x109:2048x1261/800x0/images/Julia-Cherot-lors-du-800m-du-meeting-Stanislas-a-Nancy-en-juillet-2026-2403441.jpg"
+        }
+      ]
+    }
+  ]
+}
