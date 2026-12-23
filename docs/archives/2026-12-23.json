@@ -1,10 +1,10 @@
 {
   "ephemeride": "Saint Armand",
-  "global_summary": "L'actualité de ce jour oscille entre tensions géopolitiques persistantes, des frontières de Calais jusqu'aux craintes d'invasion à Cuba, et des bouleversements culturels marqués par la fatigue numérique. Côté sport, l'athlétisme et le rugby font face à des ondes de choc, tandis que la NBA s'implante durablement à Las Vegas. C'est le moment idéal pour canaliser cette énergie bouillonnante dans vos performances du jour. Enfilez vos baskets, restez concentrés sur vos objectifs et donnez le meilleur de vous-même !",
-  "running_advice": "Équipe de champions, c'est le feu vert total aujourd'hui ! Avec un thermomètre affichant entre 5.7°C et 11.8°C et un ciel peu nuageux, les conditions sont optimales pour enchaîner les kilomètres sans surchauffer. Visez une sortie autour de midi pour profiter d'un rayonnement solaire agréable et d'une luminosité parfaite entre 08:38 et 17:24. Pas besoin de crème solaire avec un indice UV bas à 1.8, mais gardez le rythme et lâchez les chevaux !",
-  "weather_string": "🌤️ Peu nuageux (5.7°C / 11.8°C)",
+  "global_summary": "L'actualité de ce jour oscille entre tensions géopolitiques persistantes et grands mouvements économiques. Alors que la menace et le harcèlement aux frontières rappellent la fragilité du climat international, l'industrie automobile et le secteur du sport font face à des remous budgétaires et structurels majeurs. Entre innovations technologiques, adaptations du marché et défis quotidiens, l'exigence reste de mise pour capter l'essentiel de l'information.\n\nCôté sport et tech, les dynamiques s'accélèrent avec l'arrivée de nouvelles franchises, des bouleversements d'équipementiers et une transition numérique toujours plus ancrée dans nos habitudes. Enfilez vos baskets et restez concentrés : pour performer, il faut savoir garder le cap, peu importe les secousses extérieures. L'excellence se construit un choix après l'autre.",
+  "running_advice": "Équipe-toi, champion ! Avec un mercure oscillant entre 5.8°C et 11.4°C et un risque de pluie minime à 3%, les conditions sont absolument idéales pour ta séance de course. Le ciel peu nuageux t'offre un cadre parfait, et l'indice UV de 1.8 ne nécessite pas de protection solaire particulière. Je te conseille de chausser tes baskets autour de 12h30 pour profiter de la luminosité maximale et d'une température légèrement plus douce. Respire, pousse sur tes appuis et va chercher ta victoire quotidienne !",
+  "weather_string": "🌤️ Peu nuageux (5.8°C / 11.4°C)",
   "weather_stats": {
-    "temp": "11.8°C",
+    "temp": "11.4°C",
     "rain": "3%",
     "uv": "1.8"
   },
@@ -14,22 +14,22 @@
       "emoji": "🌍",
       "articles": [
         {
-          "title": "La tendance du laptop twee",
-          "summary": "Entre nostalgie des années 2000 et besoin de déconnexion, le phénomène du laptop twee séduit une génération fatiguée.",
-          "url": "https://www.courrierinternational.com/article/musique-le-laptop-twee-un-nouveau-genre-entre-nostalgie-des-annees-2000-et-fatigue-numerique_297280",
-          "image": "https://focus.courrierinternational.com/2026/12/22/0/0/2742/1817/644/0/60/0/1d1131e_upload-1-uc9i1nijzlgb-ear-press-photo-1.jpg"
+          "title": "La peur d'une invasion américaine plane sur Cuba",
+          "summary": "À Cuba, la tension monte et la population vit dans l'angoisse constante d'une intervention militaire extérieure.",
+          "url": "https://www.lepoint.fr/monde/ce-sont-les-yumas-ils-arrivent-a-cuba-la-peur-de-linvasion-KLWYZ5R7TJBMDGKGZP5T6VUQJI/",
+          "image": "https://www.lepoint.fr/resizer/v2/WHCDPYTOJRL3HFJCSFUKVLUNWM.jpg?auth=b8a2b952790e4b3e640b10bac9afb9e41ffbd25df0931833c7c8fd76d4f84298&smart=true&width=1200&height=900"
         },
         {
-          "title": "Tensions persistantes autour de Calais",
-          "summary": "Des militants de l'extrême droite britannique harcèlent des migrants tentant de rejoindre l'Angleterre près de Calais.",
+          "title": "Harcèlement de migrants près de Calais",
+          "summary": "Des militants de l'extrême droite britannique ciblent violemment les exilés tentant de rejoindre l'Angleterre.",
           "url": "https://www.nouvelobs.com/monde/20261222.OBS286614/vous-les-voulez-pour-voisins-autour-de-calais-des-militants-de-l-extreme-droite-britannique-harcelent-les-migrants-qui-veulent-rejoindre-l-angleterre.html",
           "image": "https://focus.nouvelobs.com/2026/12/17/0/2/3021/2014/1200/800/0/0/e2bca0e_upload-1-l5m59z8hz32u-obsdecembre01.JPG"
         },
         {
-          "title": "Peur d'une invasion à Cuba",
-          "summary": "Face à la menace perçue des États-Unis, la population cubaine vit dans l'angoisse constante d'une intervention militaire imminente.",
-          "url": "https://www.lepoint.fr/monde/ce-sont-les-yumas-ils-arrivent-a-cuba-la-peur-de-linvasion-KLWYZ5R7TJBMDGKGZP5T6VUQJI/",
-          "image": "https://www.lepoint.fr/resizer/v2/WHCDPYTOJRL3HFJCSFUKVLUNWM.jpg?auth=b8a2b952790e4b3e640b10bac9afb9e41ffbd25df0931833c7c8fd76d4f84298&smart=true&width=1200&height=900"
+          "title": "Le « laptop twee », entre nostalgie et fatigue numérique",
+          "summary": "Une nouvelle tendance émerge, mêlant esthétique des années 2000 et besoin urgent de déconnexion.",
+          "url": "https://www.courrierinternational.com/article/musique-le-laptop-twee-un-nouveau-genre-entre-nostalgie-des-annees-2000-et-fatigue-numerique_297280",
+          "image": "https://focus.courrierinternational.com/2026/12/22/0/0/2742/1817/644/0/60/0/1d1131e_upload-1-uc9i1nijzlgb-ear-press-photo-1.jpg"
         }
       ]
     },
@@ -38,118 +38,70 @@
       "emoji": "🇫🇷",
       "articles": [
         {
-          "title": "Condamnation pour corruption à Blois",
-          "summary": "Un homme a été lourdement condamné par la justice à Blois pour des faits de corruption de mineurs.",
+          "title": "Philippe Katerine s'expose à Niort",
+          "summary": "Derniers jours pour découvrir l'univers décalé et artistique de Philippe Katerine au musée d’Agesci.",
+          "url": "https://www.lanouvellerepublique.fr/niort/plus-que-quelques-jours-pour-admirer-l-exposition-de-philippe-katerine-au-musee-d-agesci-de-niort-1797962568",
+          "image": "https://images.lanouvellerepublique.fr/image/upload/v1797957434/6b2abb47e33d40cc328b46e5"
+        },
+        {
+          "title": "Condamnation pour corruption de mineurs à Blois",
+          "summary": "Un homme a été lourdement condamné par la justice pour des faits graves de corruption.",
           "url": "https://www.lanouvellerepublique.fr/blois/j-ai-un-secret-avec-papa-un-homme-condamne-a-blois-pour-corruption-de-mineurs-1797962648",
           "image": "https://images.lanouvellerepublique.fr/image/upload/v1797924928/6b2abb96e33d40c0328b471a"
         },
         {
-          "title": "Mystère à Fumay",
-          "summary": "Une vive émotion et de nombreuses interrogations entourent les récents événements survenus rue des Évignes à Fumay.",
+          "title": "Mystère rue des Évignes à Fumay",
+          "summary": "Une vive émotion et de nombreuses interrogations règnent après les événements survenus dans les Ardennes.",
           "url": "http://www.lest-eclair.fr/id848239/article/2026-12-22/que-sest-il-passe-rue-des-evignes-fumay",
           "image": "https://remeng.rosselcdn.net/sites/default/files/dpistyles_v2/ena_16_9_extra_big/2026/12/22/node_848239/15580229/public/2026/12/22/121284289.jpeg?itok=kqeUYkPE1797962565"
-        },
-        {
-          "title": "Derniers jours pour Philippe Katerine",
-          "summary": "Le public n'a plus que quelques jours pour découvrir l'exposition décalée de l'artiste au musée d'Agesci à Niort.",
-          "url": "https://www.lanouvellerepublique.fr/niort/plus-que-quelques-jours-pour-admirer-l-exposition-de-philippe-katerine-au-musee-d-agesci-de-niort-1797962568",
-          "image": "https://images.lanouvellerepublique.fr/image/upload/v1797957434/6b2abb47e33d40cc328b46e5"
         }
       ]
     },
     {
-      "label": "Tech",
+      "label": "Tech & Business",
       "emoji": "💻",
       "articles": [
         {
-          "title": "7 films incontournables pour Noël",
-          "summary": "Notre sélection ultime de sept longs-métrages à savourer bien au chaud pour les fêtes de fin d'année.",
-          "url": "https://www.journaldugeek.com/dossier/on-regarde-quoi-a-noel-voici-7-films-a-decouvrir-absolument/",
-          "image": "https://www.journaldugeek.com/app/uploads/2026/12/selectionnoel-films-1280x853.jpg"
-        },
-        {
-          "title": "Pause de production chez Stellantis",
-          "summary": "L'usine de Rennes arrêtera l'assemblage du Citroën C5 Aircross tout au long du mois de février pour réguler ses stocks.",
+          "title": "Stellantis stoppe la production à Rennes",
+          "summary": "L'usine arrêtera l'assemblage du Citroën C5 Aircross en février pour réguler ses volumes de stock.",
           "url": "https://www.clubic.com/actualite-645529-stellantis-rennes-arret-production-citroen-c5-aircross-fevrier.html",
           "image": "https://pic.clubic.com/v1/images/2488963/raw"
         },
         {
+          "title": "Coup dur pour les huîtres de l'étang de Thau",
+          "summary": "La préfecture prolonge l'interdiction de récolte et de vente suite aux récents contrôles sanitaires.",
+          "url": "https://www.midilibre.fr/2026/12/22/coup-de-massue-pour-lhuitre-de-thau-la-prefecture-maintient-linterdiction-de-recolte-et-de-vente-des-huitres-recoltees-apres-le-16-novembre-13715940.php",
+          "image": "https://images.midilibre.fr/api/v1/images/view/6b2a85ca616d3e4a7c0cdd9e/standard/image.jpg?v=1"
+        },
+        {
           "title": "Conduite Tesla : la Suisse avant la France",
-          "summary": "La conduite assistée de Tesla débarque en Suisse pour 99 francs par mois, devançant le marché français.",
-          "url": "https://www.autoplus.fr/environnement/voiture-electrique/conduite-assistee-de-tesla-les-suisses-servis-avant-les-francais-pour-99-francs-par-mois-1482579.html",
+          "summary": "Les automobilistes suisses profitent de la conduite assistée avancée pour 99 francs par mois.",
+          "url": "https://www.autoplus.fr/environnement/voiture-electrique/conduite-assistee-de-tesla-les-suisses-servis-avant-les-francais-pour-99-par-mois-1482579.html",
           "image": "https://www.autoplus.fr/wp-content/uploads/autoplus/2026/12/Tesla-Model_Y-2025-Front_Three-Quarter.af8e4bcb.jpg"
         }
       ]
     },
     {
-      "label": "Business",
-      "emoji": "📈",
-      "articles": [
-        {
-          "title": "Accord trouvé pour Grand Est Automobiles",
-          "summary": "Stellantis valide un accord majeur pour accélérer enfin la livraison des véhicules bloqués en attente.",
-          "url": "https://www.lalsace.fr/economie/2026/12/22/grand-est-automobiles-stellantis-confirme-un-accord-pour-livrer-les-voitures-en-attente",
-          "image": "https://cdn-s-www.lalsace.fr/images/6A251103-E5E8-4EFF-B80F-124A0B182A7D/NW_listB/grand-est-automobiles-stellantis-confirme-un-accord-pour-livrer-les-voitures-en-attente-1797962700.jpg"
-        },
-        {
-          "title": "Coup dur pour l'huître de Thau",
-          "summary": "La préfecture prolonge l'interdiction de récolte et de vente des huîtres de l'étang de Thau après les contaminations.",
-          "url": "https://www.midilibre.fr/2026/12/22/coup-de-massue-pour-lhuitre-de-thau-la-prefecture-maintient-linterdiction-de-recolte-et-de-vente-des-huitres-recoltees-apres-le-16-novembre-13715940.php",
-          "image": "https://images.midilibre.fr/api/v1/images/view/6b2a85ca616d3e4a7c0cdd9e/standard/image.jpg?v=1"
-        },
-        {
-          "title": "Premier anniversaire pour Amaranthe",
-          "summary": "L'atelier floral Amaranthe célèbre à Lézigneux sa première année d'activité couronnée de succès.",
-          "url": "https://www.leprogres.fr/economie/2026/12/22/un-premier-anniversaire-pour-l-atelier-floral-amaranthe",
-          "image": "https://cdn-s-www.leprogres.fr/images/FDC2CC56-22C7-4722-9B05-58B735D0E992/MF_contenu/un-premier-anniversaire-pour-l-atelier-floral-amaranthe-1797962608.jpg"
-        }
-      ]
-    },
-    {
-      "label": "Gironde",
-      "emoji": "🍷",
-      "articles": [
-        {
-          "title": "Élysée : pas de stage pour Hamza",
-          "summary": "Jusqu'ici populaire sur les réseaux, le jeune Hamza « la douane » est écarté des cuisines présidentielles pour défaut d'exemplarité.",
-          "url": "https://www.sudouest.fr/faits-divers/il-ne-remplissait-pas-les-conditions-d-exemplarite-requises-le-jeune-hamza-la-douane-ne-fera-pas-de-stage-dans-les-cuisines-de-l-elysee-32012658.php",
-          "image": ""
-        },
-        {
-          "title": "Sécurité renforcée pour les fêtes",
-          "summary": "Face à un niveau de menace terroriste élevé, le ministère de l'Intérieur déploie des dispositifs de sécurité stricts.",
-          "url": "https://www.sudouest.fr/politique/un-niveau-particulierement-eleve-et-actuel-de-la-menace-terroriste-le-ministre-de-l-interieur-annonce-des-mesures-de-securite-renforcees-pour-les-fetes-de-fin-d-annee-32012180.php",
-          "image": ""
-        },
-        {
-          "title": "Sécurité dans le Libournais",
-          "summary": "Le nouveau contrat de sécurité intégrée de la saison 2 détaille les ambitions locales pour la tranquillité publique.",
-          "url": "https://www.sudouest.fr/gironde/libourne/contrat-de-securite-integree-du-libournais-ce-que-prevoit-la-saison-2-32007789.php",
-          "image": ""
-        }
-      ]
-    },
-    {
       "label": "Sport",
-      "emoji": "🏆",
+      "emoji": "⚡",
       "articles": [
         {
-          "title": "Une nouvelle franchise NBA à Las Vegas",
-          "summary": "La ligue américaine de basketball franchit un cap historique en officialisant l'arrivée future d'une équipe à Las Vegas.",
+          "title": "Une nouvelle franchise NBA s'implante à Las Vegas",
+          "summary": "La prestigieuse ligue américaine de basketball continue son expansion avec l'arrivée d'une équipe dans le Nevada.",
           "url": "https://rmcsport.bfmtv.com/basket/nba/nba-il-y-aura-une-nouvelle-franchise-a-las-vegas_AV-202612230046.html",
           "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/ZjgLEwN7t4cdqdDE4BJVkmvf97U=/0x47:2048x1199/800x0/images/Adam-silver-commaissaire-de-la-NBA-le-15-janvier-2026-2406255.jpg"
         },
         {
-          "title": "Le combat de l'athlète Julia Chérot",
-          "summary": "La spécialiste du 800m annonce avec émotion avoir été diagnostiquée d'un cancer à l'âge de 24 ans.",
-          "url": "https://rmcsport.bfmtv.com/athletisme/ma-vie-s-est-effondree-en-quelques-fractions-de-seconde-l-athlete-julia-cherot-diagnostiquee-d-un-cancer-a-24-ans_AV-202612170496.html",
-          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/sVe9JtbU-phn9RdfBO8BNgvhb3g=/0x109:2048x1261/800x0/images/Julia-Cherot-lors-du-800m-du-meeting-Stanislas-a-Nancy-en-juillet-2026-2403441.jpg"
-        },
-        {
-          "title": "Coup dur pour Kevin Durant",
-          "summary": "L'immense star de la NBA exprime son amertume après avoir été lâchée par Nike en dépit de son contrat à vie.",
+          "title": "Lâché par Nike, Kevin Durant exprime son amertume",
+          "summary": "Malgré un contrat à vie, la star du basket encaisse un choc inattendu suite à la décision de l'équipementier.",
           "url": "https://rmcsport.bfmtv.com/basket/nba/choque-et-attriste-l-amertume-de-kevin-durant-lache-par-nike-malgre-un-contrat-a-vie_AV-202612220596.html",
           "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/soBDeF8pqf-SkOeilJSUAZcDnCs=/0x106:2048x1258/800x0/images/Kevin-Durant-avec-Houston-en-fevrier-2026-2406138.jpg"
+        },
+        {
+          "title": "L'immense combat de l'athlète Julia Chérot",
+          "summary": "La spécialiste du 800m annonce avec courage affronter un cancer diagnostiqué à seulement 24 ans.",
+          "url": "https://rmcsport.bfmtv.com/athletisme/ma-vie-s-est-effondree-en-quelques-fractions-de-seconde-l-athlete-julia-cherot-diagnostiquee-d-un-cancer-a-24-ans_AV-202612170496.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/sVe9JtbU-phn9RdfBO8BNgvhb3g=/0x109:2048x1261/800x0/images/Julia-Cherot-lors-du-800m-du-meeting-Stanislas-a-Nancy-en-juillet-2026-2403441.jpg"
         }
       ]
     }
