@@ -1,0 +1,157 @@
+{
+  "ephemeride": "Noël",
+  "global_summary": "En ce jour de fête, l'actualité mondiale et nationale oscille entre tradition, tension et innovations surprenantes. Tandis que la Syrie et la Bretagne font face à de tristes drames, la Silicon Valley s'étourdit d'ésotérisme face à la déferlante de l'intelligence artificielle. Côté sport, l'intensité ne faiblit pas malgré les célébrations, rappelant à chacun que la discipline exige une attention de chaque instant, tant sur les parquets que dans l'effort personnel. Reprenez votre souffle, restez vigilants, et faisons de cette journée une source d'inspiration pour vos futurs défis.",
+  "running_advice": "Équipez-vous ! Avec une température oscillant entre 6,8°C et 10,3°C et une petite bruine légère, c'est une excellente journée pour aller transpirer et éliminer les excès des fêtes, à condition d'enfiler une veste déperlante et respirante. Le soleil se levant à 08:39 et se couchant à 17:25, visez une sortie en milieu de journée, vers 13h00, pour profiter d'un maximum de luminosité. L'indice UV étant faible (1,9), pas besoin de crème solaire, mais restez bien ancrés sur vos appuis pour éviter toute glissade. Enfilez vos baskets, sortez de votre zone de confort et donnez tout !",
+  "weather_string": "🌦️ Bruine légère (6.8°C / 10.3°C)",
+  "weather_stats": {
+    "temp": "10.3°C",
+    "rain": "0%",
+    "uv": "1.9"
+  },
+  "categories": [
+    {
+      "label": "Monde",
+      "emoji": "🌍",
+      "articles": [
+        {
+          "title": "Prix Nobel 2026 : Anne Carson célèbre l'art de divertir",
+          "summary": "La lauretta du Nobel de littérature se confie sur sa passion profonde pour le divertissement et la transmission.",
+          "url": "https://www.lemonde.fr/livres/article/2026/12/24/anne-carson-prix-nobel-de-litterature-2026-je-crois-que-je-suis-fondamentalement-une-personne-qui-aime-divertir-les-autres_6825119_3260.html",
+          "image": "https://img.lemde.fr/2026/12/10/640/0/7680/3840/644/322/60/0/01a6185_ftp-1-dqby0ycogpe8-2026-12-10t220428z-2011902910-rc295pa036h9-rtrmadp-3-nobel-prize-banquet-speeches.JPG"
+        },
+        {
+          "title": "Explosion mortelle d'une voiture à Damas en Syrie",
+          "summary": "Un attentat à la voiture piégée à Damas fait trois morts et sept blessés, secouant la capitale syrienne.",
+          "url": "https://www.franceinfo.fr/monde/revolte-en-syrie/en-syrie-l-explosion-d-une-voiture-a-damas-fait-trois-morts-et-sept-blesses_8343326.html",
+          "image": "https://www.franceinfo.fr/pictures/1Xrj8JKNt-03AgAhztADf46ZmrQ/0x93:1024x669/432x243/filters:format(jpg)/2026/12/24/6b2d5af72157c072938001.jpg"
+        },
+        {
+          "title": "Les Pays-Bas englués dans un épais brouillard persistant",
+          "summary": "Le pays subit des conditions météorologiques brumeuses exceptionnelles qui impactent durablement le quotidien des habitants.",
+          "url": "https://www.courrierinternational.com/article/climat-les-pays-bas-plonges-dans-le-brouillard-pour-combien-de-temps-encore_294444",
+          "image": "https://focus.courrierinternational.com/2026/12/24/0/0/8256/5504/644/0/60/0/8a0be7a_upload-1-emapcfxoc6zu-afp-20251205-543932796-v1-highres-codeyellowduetofoginrandstadandnorthbrabant.jpg"
+        }
+      ]
+    },
+    {
+      "label": "France",
+      "emoji": "🇫🇷",
+      "articles": [
+        {
+          "title": "Jeux de société politiques pour la présidentielle 2027",
+          "summary": "À l'approche des fêtes, les candidats s'invitent à vos tables en lançant leurs propres jeux de société stratégiques.",
+          "url": "https://www.rfi.fr/fr/europe/20261224-pr%C3%A9sidentielle-2027-pour-s-inviter-dans-les-repas-des-f%C3%AAtes-les-candidat-lancent-leurs-jeux-de-soci%C3%A9t%C3%A9",
+          "image": "https://s.rfi.fr/media/display/285816ca-ffc4-11f1-ae12-216aed18483f/w:1024/p:16x9/AFP-20261217-HL-AMORCILLO-3423716-v1-HighRes-FranceIllustrationChristmasEveFami.jpg"
+        },
+        {
+          "title": "Tragédie en Bretagne : deux personnes emportées par une vague",
+          "summary": "La vigilance est de mise après la mort tragique de deux personnes happées par une vague géante en Bretagne sud.",
+          "url": "https://actu.fr/bretagne/ploemeur_56162/deux-personnes-decedent-emportees-par-une-vague-la-veille-de-noel-en-bretagne-sud_65222328.html",
+          "image": "https://static.actu.fr/uploads/2026/12/df1238ce85516b32238ce855187223v-1024x557.jpg"
+        },
+        {
+          "title": "Première veillée de Noël avec crèche vivante à Remiremont",
+          "summary": "L'abbé Meyer innove pour sa première messe de Noël en présentant une crèche avec un véritable nouveau-né.",
+          "url": "https://www.vosgesmatin.fr/societe/2026/12/24/remiremont-une-creche-vivante-avec-un-vrai-bebe-pour-la-premiere-veillee-de-noel-de-l-abbe-meyer",
+          "image": "https://cdn-s-www.vosgesmatin.fr/images/7C0FFF10-6ED9-43E8-A443-F3DBF5BCE9A8/NW_listB/remiremont-une-creche-vivante-avec-un-vrai-bebe-pour-la-premiere-veillee-de-noel-de-l-abbe-meyer-1798136417.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Tech & Innovation",
+      "emoji": "💻",
+      "articles": [
+        {
+          "title": "Quand la Silicon Valley s'en remet à l'ésotérisme et l'IA",
+          "summary": "Face aux bouleversements technologiques de l'IA, la Silicon Valley se tourne curieusement vers l'astrologie et la sorcellerie.",
+          "url": "https://www.presse-citron.net/sorciers-astrologues-et-voyants-completement-chamboulee-par-lia-la-silicon-valley-sen-remet-au-surnaturel/",
+          "image": "https://www.presse-citron.net/app/uploads/2026/12/silicon-valley-esoterisme-880x587.jpg"
+        },
+        {
+          "title": "Cyberattaque contre le ministère de l'Intérieur",
+          "summary": "Une cyberattaque a visé les services du ministère de l'Intérieur, entraînant des suspensions de systèmes de contravention.",
+          "url": "https://www.01net.com/actualites/une-cyberattaque-frappe-le-ministere-de-linterieur-la-veille-de-noel-que-sest-il-passe.html",
+          "image": "https://www.01net.com/app/uploads/2025/09/Ordinateur-Apple-phishing-cyberattaque-1344x896.jpg"
+        },
+        {
+          "title": "Une amende salée pour un réveil intempestif",
+          "summary": "En Autriche, un homme écope de 150 euros d'amende à cause de son alarme matinale qui refusait de s'arrêter.",
+          "url": "https://www.tf1info.fr/societe/je-me-suis-dit-que-ca-devait-etre-une-blague-son-reveil-sonne-sans-arret-il-ecope-de-150-euros-d-amende-en-autriche-2484542.html",
+          "image": "https://photos.tf1info.fr/images/1024/683/reveil-matinal-11e6b3-0@1x.jpeg"
+        }
+      ]
+    },
+    {
+      "label": "Business & Économie",
+      "emoji": "📈",
+      "articles": [
+        {
+          "title": "Scandale NVIDIA : Megaspeed visée par une inculpation",
+          "summary": "La société d'Alice Huang à Singapour fait face à de lourdes accusations dans le cadre d'un scandale impliquant NVIDIA.",
+          "url": "https://www.clubic.com/actualite-645748-scandale-nvidia-megaspeed-la-societe-d-alice-huang-inculpee-a-singapour.html",
+          "image": "https://pic.clubic.com/v1/images/2488339/raw"
+        },
+        {
+          "title": "Miser sur l'humain et l'ultra-local face aux machines",
+          "summary": "À Morières-lès-Avignon, Emma Loiseau choisit de valoriser le lien humain et l'ancrage local en réponse à l'essor de l'IA.",
+          "url": "https://www.ledauphine.com/economie/2026/12/24/emma-loiseau-mise-sur-l-ultra-local-et-l-humain-face-a-l-ia",
+          "image": "https://cdn-s-www.ledauphine.com/images/FF166470-43F2-4304-80C9-6198B6D95D84/NW_listB/emma-loiseau-mise-sur-l-ultra-local-et-l-humain-face-a-l-ia-1798135339.jpg"
+        },
+        {
+          "title": "Soutien actif aux entrepreneurs à Thiès",
+          "summary": "Une initiative locale offre un appui concret aux femmes et aux jeunes entrepreneurs de Thiès pour dynamiser l'économie.",
+          "url": "https://lepetitjournal.com/dakar/soutien-concret-aux-femmes-et-jeunes-entrepreneurs-de-thies-463729",
+          "image": "https://backoffice.lepetitjournal.com/sites/default/files/2026-12/Golden-Hour%20Horned%20Sheep%20Herd_11zon.png"
+        }
+      ]
+    },
+    {
+      "label": "Culture & Geek",
+      "emoji": "🎬",
+      "articles": [
+        {
+          "title": "Harry Potter : la série événement se dévoile",
+          "summary": "Le Journal du Geek révèle les dates et les plateformes de diffusion de la très attendue série télévisée Harry Potter.",
+          "url": "https://www.journaldugeek.com/2026/12/24/la-serie-harry-potter-fait-une-jolie-surprise-noel/",
+          "image": "https://www.journaldugeek.com/app/uploads/2026/12/harry-potter-serie-deux-episodes-lancement-1280x853.jpg"
+        },
+        {
+          "title": "Dites adieu aux résumés IA sur Google",
+          "summary": "Une extension de navigateur ingénieuse permet de retrouver l'expérience de navigation d'avant les résumés générés par intelligence artificielle.",
+          "url": "https://www.journaldugeek.com/2026/12/24/cette-excellente-extension-vous-permet-de-revenir-a-linternet-davant-quand-les-resumes-ia-de-google-nexistaient-pas/",
+          "image": "https://www.journaldugeek.com/app/uploads/2026/02/DSC04845-1280x853.jpg"
+        },
+        {
+          "title": "Perceval de retour pour Kaamelott - Deuxième Volet ?",
+          "summary": "Le point sur le retour potentiel du chevalier le plus loufoque du royaume dans la suite de l'œuvre d'Alexandre Astier.",
+          "url": "https://www.journaldugeek.com/2026/12/24/perceval-revient-il-pour-kaamelott-deuxieme-volet-partie-2/",
+          "image": "https://www.journaldugeek.com/app/uploads/2025/10/perceval-kaamelott-franck-pitiot-1280x853.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Sport & Performance",
+      "emoji": "⚡",
+      "articles": [
+        {
+          "title": "Terrible accident de musculation pour un athlète",
+          "summary": "L'athlète espagnol Adrian Ben frôle le pire après avoir reçu une lourde charge de 180 kg lors d'une séance de musculation.",
+          "url": "https://rmcsport.bfmtv.com/athletisme/180kg-qui-lui-tombent-dessus-le-terrible-accident-de-musculation-d-un-athlete-espagnol_AN-202612240410.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/cvkUKOpBZkWIeHi6dkTLWjJCtiY=/0x155:2032x1298/800x0/images/Adrian-Ben-en-2023-2406987.jpg"
+        },
+        {
+          "title": "Chute terrifiante d'un basketteur en Euroligue",
+          "summary": "Le joueur milanais Leandro Bolmaro a été évacué sur civière, inconscient, après une lourde chute face au Paris Basket.",
+          "url": "https://rmcsport.bfmtv.com/basket/euroligue/basket-la-chute-terrifiante-d-un-joueur-de-milan-inconscient-apres-un-dunk-contre-le-paris-basket_AV-202612240065.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/kmRp6C1cOK-COdo49jJiWWZvlhU=/0x75:2048x1227/800x0/images/Leandro-Bolmaro-evacue-sur-civiere-apres-sa-chute-lors-du-match-contre-Paris-Basket-103-94-Euroligue-le-23-decembre-2026-2406722.jpg"
+        },
+        {
+          "title": "Bronson Hearn-Smith : le nouveau prodige du sprint",
+          "summary": "Le jeune sprinteur britannique impressionne les pistes en claquant un 10\"42 sur 100m avec une aisance déconcertante.",
+          "url": "https://rmcsport.bfmtv.com/athletisme/10-42-au-100m-en-semblant-trottiner-qui-est-bronson-hearn-smith-le-jeune-ovni-du-sprint-britannique_AV-202612240365.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/5SfjCYpC4REzBVYovOMrAzjOxjs=/0x31:608x373/800x0/images/Le-style-unique-du-sprinteur-britannique-Bronson-Hearn-Smith-2406938.jpg"
+        }
+      ]
+    }
+  ]
+}
