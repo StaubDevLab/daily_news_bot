@@ -1,0 +1,67 @@
+{
+  "ephemeride": "Saint Jean",
+  "global_summary": "En cette période de fêtes, l'actualité mondiale et nationale oscille entre innovations technologiques fulgurantes et faits divers marquants. Tandis que l'intelligence artificielle s'immisce dans notre quotidien – du réfrigérateur connecté aux nouveaux métiers d'Hollywood –, le monde du sport vibre au rythme des performances XXL en NBA, avec un Victor Wembanyama étincelant et un duel historique entre LeBron et Bronny James. Côté météo, préparez vos imperméables car les averses dictent le tempo de ce week-end.",
+  "running_advice": "Avec 8.6°C à 12.1°C au thermomètre, les conditions thermiques sont idéales pour l'effort, mais attention aux 70% de risques d'averses ! Enfilez une veste déperlante et visez une fenêtre de tir en milieu de journée, entre 11h00 et 14h00, pour esquiver les plus grosses averses. Pas besoin de crème solaire avec un indice UV à 0.7. Bougez-vous, la sueur n'a jamais tué personne, alors sortez en découdre !",
+  "weather_string": "🌦️ Averses (8.6°C / 12.1°C)",
+  "weather_stats": {
+    "temp": "12.1°C",
+    "rain": "70%",
+    "uv": "0.7"
+  },
+  "categories": [
+    {
+      "label": "Sport",
+      "emoji": "🏅",
+      "articles": [
+        {
+          "title": "Wembanyama enflamme la NBA !",
+          "summary": "Auteur de 41 points face aux Knicks, le prodige français offre la victoire aux Spurs avec un show monumental.",
+          "url": "https://rmcsport.bfmtv.com/basket/nba/spurs-knicks-de-la-petite-frayeur-au-show-dans-le-money-time-wembanyama-et-ses-41-points-offrent-la-victoire-aux-spurs_AV-202612250304.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/08JQXCtcKZSMFPyQcU4bA-Kj1Bw=/0x106:2048x1258/800x0/images/Victor-Wembanyama-tres-clutch-face-aux-Knicks-lors-du-Christmas-Day-2407325.jpg"
+        },
+        {
+          "title": "Premier duel père-fils en NBA",
+          "summary": "LeBron et Bronny James marquent l'histoire du basketball en disputant un match mémorable sous les yeux du monde entier.",
+          "url": "https://rmcsport.bfmtv.com/basket/nba/l-impression-d-etre-dans-le-jardin-de-la-maison-le-bron-et-bronny-james-le-premier-duel-pere-fils-de-l-histoire-de-la-nba_AV-202612260211.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/n8w-p2eFkR3HioCm4FTBroXiCF8=/10x82:2042x1225/800x0/images/LeBron-et-Bronny-James-lors-du-match-entre-les-Lakers-et-les-76ers-le-25-decembre-2026-2407482.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Tech",
+      "emoji": "💻",
+      "articles": [
+        {
+          "title": "Samsung intègre l'IA dans la cuisine",
+          "summary": "Le géant coréen pousse l'innovation au maximum en plaçant de l'intelligence artificielle dans les frigos et pour surveiller l'eau des pâtes.",
+          "url": "https://www.journaldugeek.com/2026/12/26/samsung-met-de-lia-dans-le-frigo-et-surveille-leau-des-pates/",
+          "image": "https://www.journaldugeek.com/app/uploads/2026/12/samsung2-1280x853.jpg"
+        },
+        {
+          "title": "L'IA s'invite dans les studios hollywoodiens",
+          "summary": "Face à l'émergence de l'intelligence artificielle, Disney, Netflix et d'autres s'arrachent de nouveaux profils à prix d'or.",
+          "url": "https://www.lefigaro.fr/medias/a-hollywood-ces-nouveaux-metiers-que-disney-netflix-et-d-autres-studios-s-arrachent-a-prix-d-or-avec-l-emergence-de-l-ia-20261226",
+          "image": "https://i.f1g.fr/media/cms/3000x1682_crop/2026/12/24/bf4a5a681e6ec348103b05119c36c7487ba57db853eda852a3a5866e4c73f57b.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Business & Insolite",
+      "emoji": "📈",
+      "articles": [
+        {
+          "title": "Une facture de parking astronomique !",
+          "summary": "En Italie, un automobiliste se gare pour une modique somme avant qu'une borne ne lui réclame plus de 7 000 euros.",
+          "url": "https://www.autojournal.fr/actu/insolites-actu/fiat-punto-parking-facture-7080-euros-italie-435643.html",
+          "image": "https://www.autojournal.fr/wp-content/uploads/autojournal/2026/09/borne-ticket-parking.jpg"
+        },
+        {
+          "title": "Chèque énergie : attention au compte à rebours",
+          "summary": "Le site ferme ses portes pour les retardataires, ne manquez pas la toute dernière opportunité pour faire valoir vos droits.",
+          "url": "https://www.capital.fr/economie-politique/cheque-energie-2026-non-recu-le-site-est-ferme-jusquau-28-decembre-il-ne-vous-restera-que-trois-jours-et-demi-1532904",
+          "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~26~beb49f58-37b9-481a-9aec-6ad96833179f.jpeg/1200x900/quality/80/cheque-energie-2026-non-recu-le-site-est-ferme-jusqu-au-28-decembre-il-ne-vous-restera-que-trois-jours-et-demi.jpg"
+        }
+      ]
+    }
+  ]
+}

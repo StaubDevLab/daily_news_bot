@@ -1,0 +1,285 @@
+
+    <!DOCTYPE html>
+    <html lang="fr">
+    <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Votre Brief Matinal - 27/12/2026</title>
+      <style>
+        /* Reset & Base */
+        body { 
+          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+          line-height: 1.6; 
+          color: #374151; 
+          margin: 0; 
+          padding: 0; 
+          background-color: #f3f4f6; 
+        }
+        .wrapper { padding: 40px 20px; }
+        .container { 
+          max-width: 640px; 
+          margin: 0 auto; 
+          background-color: #ffffff; 
+          border-radius: 24px; 
+          overflow: hidden;
+          box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Header */
+        .header { 
+          padding: 50px 30px; 
+          text-align: center; 
+          background: linear-gradient(135deg, #4f46e5 0%, #3b82f6 100%); 
+          color: white; 
+        }
+        .header h1 { 
+          margin: 0; 
+          font-size: 32px; 
+          font-weight: 800;
+          letter-spacing: -1px; 
+        }
+        .header .date { 
+          margin: 10px 0 0; 
+          opacity: 0.9; 
+          font-size: 16px; 
+          font-weight: 500;
+          text-transform: capitalize; 
+        }
+        .weather-badge { 
+          margin-top: 25px; 
+          background: rgba(255,255,255,0.2); 
+          padding: 10px 20px; 
+          border-radius: 9999px; 
+          display: inline-block; 
+          font-weight: 600; 
+          font-size: 14px; 
+          border: 1px solid rgba(255,255,255,0.3); 
+        }
+        
+        /* Highlight Cards (Coach & Summary) */
+        .highlights {
+          padding: 30px 30px 10px;
+          background-color: #fafbfc;
+          border-bottom: 1px solid #f3f4f6;
+        }
+        .card { 
+          border-radius: 16px; 
+          padding: 24px; 
+          margin-bottom: 20px; 
+        }
+        .card-summary { 
+          background: linear-gradient(to right bottom, #f0fdf4, #dcfce7); 
+          border: 1px solid #bbf7d0; 
+          color: #166534;
+        }
+        .card-summary h2 { color: #15803d; }
+        
+        .card-coach { 
+          background: linear-gradient(to right bottom, #fffbeb, #fef3c7); 
+          border: 1px solid #fde68a; 
+          color: #92400e;
+        }
+        .card-coach h2 { color: #b45309; }
+        
+        .card h2 { 
+          margin: 0 0 10px 0; 
+          font-size: 15px; 
+          text-transform: uppercase; 
+          letter-spacing: 1.5px; 
+        }
+        .card p { 
+          margin: 0; 
+          font-size: 16px; 
+          line-height: 1.6;
+        }
+        .card-coach p { font-style: italic; font-weight: 500; }
+
+        /* Categories & Articles */
+        .news-section { padding: 20px 0 30px; }
+        .category-title { 
+          font-size: 22px; 
+          font-weight: 800; 
+          color: #111827; 
+          padding: 0 30px;
+          margin: 30px 0 20px; 
+        }
+        .article-card { 
+          margin: 0 30px 25px;
+          border-radius: 16px;
+          border: 1px solid #e5e7eb;
+          background: #ffffff;
+          overflow: hidden;
+          box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+        }
+        .article-img { 
+          width: 100%; 
+          height: 220px; 
+          object-fit: cover; 
+          background-color: #f3f4f6; 
+          display: block;
+        }
+        .article-content { 
+          padding: 24px; 
+        }
+        .article-title { 
+          font-size: 20px; 
+          font-weight: 700; 
+          margin: 0 0 12px 0; 
+          color: #111827; 
+          line-height: 1.3; 
+        }
+        .article-title a {
+          color: inherit;
+          text-decoration: none;
+        }
+        .article-summary { 
+          color: #4b5563; 
+          font-size: 16px; 
+          margin-bottom: 20px; 
+          line-height: 1.6;
+        }
+        .read-more { 
+          display: inline-block;
+          background-color: #eff6ff;
+          color: #2563eb; 
+          font-weight: 600; 
+          font-size: 14px; 
+          text-decoration: none; 
+          padding: 10px 20px;
+          border-radius: 8px;
+        }
+        
+        /* Footer */
+        .footer { 
+          padding: 40px 30px; 
+          text-align: center; 
+          font-size: 13px; 
+          color: #9ca3af; 
+          background-color: #f9fafb; 
+          border-top: 1px solid #f3f4f6; 
+        }
+        .footer p { margin: 5px 0; }
+        .footer b { color: #6b7280; }
+        
+        /* Web specific for the archive page */
+        .archives-link { margin-top: 15px; color: #6366f1; font-weight: bold; text-decoration: none; display: inline-block; }
+        .archives-link:hover { text-decoration: underline; }
+      </style>
+    </head>
+    <body>
+      <div class="wrapper">
+        <div class="container">
+          <div style="text-align: center; margin-bottom: 15px;">
+            <a href="https://staubdevlab.github.io/daily_news_bot/" style="color: #6b7280; font-size: 13px; text-decoration: underline;">Visionner le contenu sur une page web</a>
+          </div>
+          <div class="header">
+            <h1>🗞️ Votre Brief Matinal</h1>
+            <p class="date">dimanche 27 décembre • Saint Jean</p>
+            <div class="weather-badge">
+              🌦️ Averses (8.6°C / 12.1°C) &nbsp;|&nbsp; ☀️ UV: 0.7 &nbsp;|&nbsp; 💧 70%
+            </div>
+          </div>
+
+          <div class="highlights">
+            <div class="card card-summary">
+              <h2>☕ L'essentiel du jour</h2>
+              <p>En cette période de fêtes, l'actualité mondiale et nationale oscille entre innovations technologiques fulgurantes et faits divers marquants. Tandis que l'intelligence artificielle s'immisce dans notre quotidien – du réfrigérateur connecté aux nouveaux métiers d'Hollywood –, le monde du sport vibre au rythme des performances XXL en NBA, avec un Victor Wembanyama étincelant et un duel historique entre LeBron et Bronny James. Côté météo, préparez vos imperméables car les averses dictent le tempo de ce week-end.</p>
+            </div>
+            
+            <div class="card card-coach">
+              <h2>🏃‍♂️ Le Conseil du Coach</h2>
+              <p>"Avec 8.6°C à 12.1°C au thermomètre, les conditions thermiques sont idéales pour l'effort, mais attention aux 70% de risques d'averses ! Enfilez une veste déperlante et visez une fenêtre de tir en milieu de journée, entre 11h00 et 14h00, pour esquiver les plus grosses averses. Pas besoin de crème solaire avec un indice UV à 0.7. Bougez-vous, la sueur n'a jamais tué personne, alors sortez en découdre !"</p>
+            </div>
+          </div>
+
+          <div class="news-section">
+            
+              <div class="category-title">🏅 Sport</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/08JQXCtcKZSMFPyQcU4bA-Kj1Bw=/0x106:2048x1258/800x0/images/Victor-Wembanyama-tres-clutch-face-aux-Knicks-lors-du-Christmas-Day-2407325.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://rmcsport.bfmtv.com/basket/nba/spurs-knicks-de-la-petite-frayeur-au-show-dans-le-money-time-wembanyama-et-ses-41-points-offrent-la-victoire-aux-spurs_AV-202612250304.html" target="_blank">Wembanyama enflamme la NBA !</a>
+                    </h3>
+                    <p class="article-summary">Auteur de 41 points face aux Knicks, le prodige français offre la victoire aux Spurs avec un show monumental.</p>
+                    <a href="https://rmcsport.bfmtv.com/basket/nba/spurs-knicks-de-la-petite-frayeur-au-show-dans-le-money-time-wembanyama-et-ses-41-points-offrent-la-victoire-aux-spurs_AV-202612250304.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/n8w-p2eFkR3HioCm4FTBroXiCF8=/10x82:2042x1225/800x0/images/LeBron-et-Bronny-James-lors-du-match-entre-les-Lakers-et-les-76ers-le-25-decembre-2026-2407482.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://rmcsport.bfmtv.com/basket/nba/l-impression-d-etre-dans-le-jardin-de-la-maison-le-bron-et-bronny-james-le-premier-duel-pere-fils-de-l-histoire-de-la-nba_AV-202612260211.html" target="_blank">Premier duel père-fils en NBA</a>
+                    </h3>
+                    <p class="article-summary">LeBron et Bronny James marquent l'histoire du basketball en disputant un match mémorable sous les yeux du monde entier.</p>
+                    <a href="https://rmcsport.bfmtv.com/basket/nba/l-impression-d-etre-dans-le-jardin-de-la-maison-le-bron-et-bronny-james-le-premier-duel-pere-fils-de-l-histoire-de-la-nba_AV-202612260211.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">💻 Tech</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://www.journaldugeek.com/app/uploads/2026/12/samsung2-1280x853.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.journaldugeek.com/2026/12/26/samsung-met-de-lia-dans-le-frigo-et-surveille-leau-des-pates/" target="_blank">Samsung intègre l'IA dans la cuisine</a>
+                    </h3>
+                    <p class="article-summary">Le géant coréen pousse l'innovation au maximum en plaçant de l'intelligence artificielle dans les frigos et pour surveiller l'eau des pâtes.</p>
+                    <a href="https://www.journaldugeek.com/2026/12/26/samsung-met-de-lia-dans-le-frigo-et-surveille-leau-des-pates/" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://i.f1g.fr/media/cms/3000x1682_crop/2026/12/24/bf4a5a681e6ec348103b05119c36c7487ba57db853eda852a3a5866e4c73f57b.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.lefigaro.fr/medias/a-hollywood-ces-nouveaux-metiers-que-disney-netflix-et-d-autres-studios-s-arrachent-a-prix-d-or-avec-l-emergence-de-l-ia-20261226" target="_blank">L'IA s'invite dans les studios hollywoodiens</a>
+                    </h3>
+                    <p class="article-summary">Face à l'émergence de l'intelligence artificielle, Disney, Netflix et d'autres s'arrachent de nouveaux profils à prix d'or.</p>
+                    <a href="https://www.lefigaro.fr/medias/a-hollywood-ces-nouveaux-metiers-que-disney-netflix-et-d-autres-studios-s-arrachent-a-prix-d-or-avec-l-emergence-de-l-ia-20261226" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">📈 Business & Insolite</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://www.autojournal.fr/wp-content/uploads/autojournal/2026/09/borne-ticket-parking.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.autojournal.fr/actu/insolites-actu/fiat-punto-parking-facture-7080-euros-italie-435643.html" target="_blank">Une facture de parking astronomique !</a>
+                    </h3>
+                    <p class="article-summary">En Italie, un automobiliste se gare pour une modique somme avant qu'une borne ne lui réclame plus de 7 000 euros.</p>
+                    <a href="https://www.autojournal.fr/actu/insolites-actu/fiat-punto-parking-facture-7080-euros-italie-435643.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~26~beb49f58-37b9-481a-9aec-6ad96833179f.jpeg/1200x900/quality/80/cheque-energie-2026-non-recu-le-site-est-ferme-jusqu-au-28-decembre-il-ne-vous-restera-que-trois-jours-et-demi.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.capital.fr/economie-politique/cheque-energie-2026-non-recu-le-site-est-ferme-jusquau-28-decembre-il-ne-vous-restera-que-trois-jours-et-demi-1532904" target="_blank">Chèque énergie : attention au compte à rebours</a>
+                    </h3>
+                    <p class="article-summary">Le site ferme ses portes pour les retardataires, ne manquez pas la toute dernière opportunité pour faire valoir vos droits.</p>
+                    <a href="https://www.capital.fr/economie-politique/cheque-energie-2026-non-recu-le-site-est-ferme-jusquau-28-decembre-il-ne-vous-restera-que-trois-jours-et-demi-1532904" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+          </div>
+
+          <div class="footer">
+            <p>Généré avec l'Intelligence Artificielle (<b>Gemini 2.5 Flash</b>)</p>
+            <p>Bordeaux, France • 2026</p>
+          </div>
+        </div>
+      </div>
+    </body>
+    </html>
+  
