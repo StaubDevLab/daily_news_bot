@@ -1,10 +1,10 @@
 {
   "ephemeride": "Saint Jean",
-  "global_summary": "En cette période de fêtes, l'actualité mondiale et nationale oscille entre innovations technologiques fulgurantes et faits divers marquants. Tandis que l'intelligence artificielle s'immisce dans notre quotidien – du réfrigérateur connecté aux nouveaux métiers d'Hollywood –, le monde du sport vibre au rythme des performances XXL en NBA, avec un Victor Wembanyama étincelant et un duel historique entre LeBron et Bronny James. Côté météo, préparez vos imperméables car les averses dictent le tempo de ce week-end.",
-  "running_advice": "Avec 8.6°C à 12.1°C au thermomètre, les conditions thermiques sont idéales pour l'effort, mais attention aux 70% de risques d'averses ! Enfilez une veste déperlante et visez une fenêtre de tir en milieu de journée, entre 11h00 et 14h00, pour esquiver les plus grosses averses. Pas besoin de crème solaire avec un indice UV à 0.7. Bougez-vous, la sueur n'a jamais tué personne, alors sortez en découdre !",
-  "weather_string": "🌦️ Averses (8.6°C / 12.1°C)",
+  "global_summary": "En ce lendemain de Noël, l'actualité internationale et sportive bat son plein avec des performances historiques sur les parquets de NBA, à l'image du duel père-fils des LeBron James et du récital de Victor Wembanyama. Pendant ce temps, les innovations technologiques continuent de s'inviter dans notre quotidien, de la gestion intelligente de la cuisine par Samsung aux nouveaux défis éthiques et professionnels posés par l'intelligence artificielle à Hollywood.",
+  "running_advice": "Équipe-toi bien et enfile ta meilleure veste imperméable ! Avec 70 % de risques d'averses et des températures oscillantes entre 8,3°C et 12°C, la météo est capricieuse mais idéale pour se renforcer le mental. Je te conseille de chausser tes baskets autour de 13h00, entre deux passages d'averses profitant d'une légère accalmie. Pas besoin de crème solaire aujourd'hui avec un indice UV bas à 0,7, mais fonce : chaque foulée te rapproche de tes objectifs !",
+  "weather_string": "🌦️ Averses (8.3°C / 12°C)",
   "weather_stats": {
-    "temp": "12.1°C",
+    "temp": "12°C",
     "rain": "70%",
     "uv": "0.7"
   },
@@ -14,52 +14,70 @@
       "emoji": "🏅",
       "articles": [
         {
-          "title": "Wembanyama enflamme la NBA !",
-          "summary": "Auteur de 41 points face aux Knicks, le prodige français offre la victoire aux Spurs avec un show monumental.",
+          "title": "Wembanyama enflamme la NBA avec 41 points",
+          "summary": "Malgré la frustration face aux fautes des Knicks, le prodige français a offert la victoire aux Spurs avec une performance XXL.",
           "url": "https://rmcsport.bfmtv.com/basket/nba/spurs-knicks-de-la-petite-frayeur-au-show-dans-le-money-time-wembanyama-et-ses-41-points-offrent-la-victoire-aux-spurs_AV-202612250304.html",
           "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/08JQXCtcKZSMFPyQcU4bA-Kj1Bw=/0x106:2048x1258/800x0/images/Victor-Wembanyama-tres-clutch-face-aux-Knicks-lors-du-Christmas-Day-2407325.jpg"
         },
         {
-          "title": "Premier duel père-fils en NBA",
-          "summary": "LeBron et Bronny James marquent l'histoire du basketball en disputant un match mémorable sous les yeux du monde entier.",
+          "title": "Premier duel historique en famille pour les James",
+          "summary": "LeBron et Bronny James ont disputé le tout premier match père-fils de l'histoire de la NBA, un moment hors du temps.",
           "url": "https://rmcsport.bfmtv.com/basket/nba/l-impression-d-etre-dans-le-jardin-de-la-maison-le-bron-et-bronny-james-le-premier-duel-pere-fils-de-l-histoire-de-la-nba_AV-202612260211.html",
           "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/n8w-p2eFkR3HioCm4FTBroXiCF8=/10x82:2042x1225/800x0/images/LeBron-et-Bronny-James-lors-du-match-entre-les-Lakers-et-les-76ers-le-25-decembre-2026-2407482.jpg"
+        },
+        {
+          "title": "Drame en Afrique du Sud : mort de Clarence Munyai",
+          "summary": "Le détenteur du record sud-africain du 200 mètres est décédé tragiquement à l'âge de 28 ans.",
+          "url": "https://rmcsport.bfmtv.com/athletisme/athletisme-detenteur-du-record-d-afrique-du-sud-du-200m-clarence-munyai-est-mort-a-28-ans_AV-202612250196.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Q6yyCLaz_NRm5mxTZDjlCu9V3E4=/0x35:1184x701/800x0/images/Athletisme-Clarence-Munyai-aux-Enhanced-Games-le-23-mai-2026-2407261.jpg"
         }
       ]
     },
     {
-      "label": "Tech",
-      "emoji": "💻",
+      "label": "Tech & Innovation",
+      "emoji": "💡",
       "articles": [
         {
-          "title": "Samsung intègre l'IA dans la cuisine",
-          "summary": "Le géant coréen pousse l'innovation au maximum en plaçant de l'intelligence artificielle dans les frigos et pour surveiller l'eau des pâtes.",
+          "title": "L'intelligence artificielle s'invite dans vos cuisines",
+          "summary": "Samsung intègre l'IA directement dans ses réfrigérateurs pour surveiller la cuisson de l'eau des pâtes.",
           "url": "https://www.journaldugeek.com/2026/12/26/samsung-met-de-lia-dans-le-frigo-et-surveille-leau-des-pates/",
           "image": "https://www.journaldugeek.com/app/uploads/2026/12/samsung2-1280x853.jpg"
         },
         {
-          "title": "L'IA s'invite dans les studios hollywoodiens",
-          "summary": "Face à l'émergence de l'intelligence artificielle, Disney, Netflix et d'autres s'arrachent de nouveaux profils à prix d'or.",
+          "title": "Hollywood s'arrache les experts en IA à prix d'or",
+          "summary": "Les studios de cinéma créent de nouveaux métiers ultra-spécialisés pour intégrer les innovations technologiques.",
           "url": "https://www.lefigaro.fr/medias/a-hollywood-ces-nouveaux-metiers-que-disney-netflix-et-d-autres-studios-s-arrachent-a-prix-d-or-avec-l-emergence-de-l-ia-20261226",
           "image": "https://i.f1g.fr/media/cms/3000x1682_crop/2026/12/24/bf4a5a681e6ec348103b05119c36c7487ba57db853eda852a3a5866e4c73f57b.jpg"
+        },
+        {
+          "title": "Anthropic s'alarme de l'impact de l'IA sur l'éducation",
+          "summary": "L'entreprise commence à s'inquiéter de voir l'intelligence artificielle empêcher les élèves de réfléchir par eux-mêmes.",
+          "url": "https://www.journaldugeek.com/2026/12/26/lia-empeche-t-elle-les-eleves-de-reflechir-meme-anthropic-commence-a-sinquieter/",
+          "image": "https://www.journaldugeek.com/app/uploads/2026/06/Claude-Mythos-Anthropic-1-1280x853.jpg"
         }
       ]
     },
     {
-      "label": "Business & Insolite",
-      "emoji": "📈",
+      "label": "Monde",
+      "emoji": "🌍",
       "articles": [
         {
-          "title": "Une facture de parking astronomique !",
-          "summary": "En Italie, un automobiliste se gare pour une modique somme avant qu'une borne ne lui réclame plus de 7 000 euros.",
-          "url": "https://www.autojournal.fr/actu/insolites-actu/fiat-punto-parking-facture-7080-euros-italie-435643.html",
-          "image": "https://www.autojournal.fr/wp-content/uploads/autojournal/2026/09/borne-ticket-parking.jpg"
+          "title": "Tragédie en Afrique du Sud : Sbahle Mpisane assassiné",
+          "summary": "La célèbre influenceuse fitness a été retrouvée poignardée à mort à Johannesburg, suscitant une vive émotion.",
+          "url": "https://www.lalsace.fr/faits-divers-justice/2026/12/26/l-influenceuse-fitness-sbahle-mpisane-retrouvee-morte-poignardee-a-johannesburg",
+          "image": "https://cdn-s-www.lalsace.fr/images/5A182E98-5D81-4F2A-95F5-57309B69A009/NW_listB/l-influenceuse-fitness-sbahle-mpisane-retrouvee-morte-poignardee-a-johannesburg-1798306512.jpg"
         },
         {
-          "title": "Chèque énergie : attention au compte à rebours",
-          "summary": "Le site ferme ses portes pour les retardataires, ne manquez pas la toute dernière opportunité pour faire valoir vos droits.",
-          "url": "https://www.capital.fr/economie-politique/cheque-energie-2026-non-recu-le-site-est-ferme-jusquau-28-decembre-il-ne-vous-restera-que-trois-jours-et-demi-1532904",
-          "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~26~beb49f58-37b9-481a-9aec-6ad96833179f.jpeg/1200x900/quality/80/cheque-energie-2026-non-recu-le-site-est-ferme-jusqu-au-28-decembre-il-ne-vous-restera-que-trois-jours-et-demi.jpg"
+          "title": "Disparition inquiétante de Luka dans le Bas-Rhin",
+          "summary": "Le père du jeune homme déplore un manque d'accompagnement et clame son désespoir après la disparition de son fils.",
+          "url": "https://www.lalsace.fr/faits-divers-justice/2026/12/26/disparition-de-luka-on-est-livres-a-nous-memes-deplore-son-pere",
+          "image": "https://cdn-s-www.lalsace.fr/images/B5FDDBF2-8FF3-44A8-B67C-EEB237F89FFE/NW_listB/disparition-de-luka-on-est-livres-a-nous-memes-deplore-son-pere-1798308298.jpg"
+        },
+        {
+          "title": "La saga Harry Potter débarque en série TV",
+          "summary": "Après huit films cultes depuis 2001, une nouvelle adaptation sérielle est lancée pour le plus grand bonheur des fans.",
+          "url": "https://www.leprogres.fr/culture-loisirs/2026/12/26/apres-huit-films-depuis-2001-la-serie-harry-potter-a-debarque-sur-vos-ecrans-depuis-vendredi-pour-vous-est-ce",
+          "image": "https://cdn-s-www.leprogres.fr/images/D11423C2-366C-4429-825C-7046F3CCA1A1/MF_contenu/apres-huit-films-depuis-2001-la-serie-harry-potter-a-debarque-sur-vos-ecrans-depuis-vendredi-pour-vous-est-ce-1798303036.jpg"
         }
       ]
     }
