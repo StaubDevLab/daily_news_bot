@@ -1,0 +1,97 @@
+{
+  "ephemeride": "Saints Innocents",
+  "global_summary": "L'actualité internationale de ce week-end est marquée par des tensions géopolitiques persistantes, notamment autour de Cuba et en Ukraine, où les affrontements et les frappes se poursuivent intensément. Sur le plan national et sociétal, l'émotion reste vive après des drames tragiques, tandis que le monde du sport retient son souffle face aux pépins physiques de ses plus grandes stars comme Victor Wembanyama.\n\nCôté business et technologies, l'écosystème français bouge avec des opérations financières notables comme chez Alan, prouvant que l'innovation continue de tracer sa route. L'heure est donc à la résilience et à l'action, des qualités indispensables pour maintenir le cap, autant dans l'actualité mondiale que dans votre programme d'entraînement personnel !",
+  "running_advice": "Équipe, enfilez vos baskets ! Avec une météo clémente affichée entre 10°C et 12.6°C, un ciel peu nuageux et un risque de pluie minime à 3%, c'est un véritable boulevard pour aller transpirer dehors. L'indice UV étant bas (1.6), pas besoin de crème solaire. Pour profiter d'une luminosité optimale entre le lever du jour à 08h40 et le coucher à 17h27, visez une sortie en milieu de journée vers 13h00 pour choper un max d'énergie. On lâche rien, sortez vous surpasser !",
+  "weather_string": "🌤️ Peu nuageux (10.1°C / 12.6°C)",
+  "weather_stats": {
+    "temp": "12.6°C",
+    "rain": "3%",
+    "uv": "1.6"
+  },
+  "categories": [
+    {
+      "label": "Monde",
+      "emoji": "🌍",
+      "articles": [
+        {
+          "title": "Tensions géopolitiques mondiales et menaces accrues",
+          "summary": "Entre les forces américaines autour de Cuba et la menace russe, le climat international reste extrêmement tendu ce week-end.",
+          "url": "https://www.nouvelobs.com/monde/20261227.OBS318645/forces-us-autour-de-cuba-frappes-au-liban-menace-russe-presidentielle-les-cinq-infos-du-week-end.html",
+          "image": "https://focus.nouvelobs.com/2026/12/27/0/0/1023/682/0/0/60/0/1548609_ftp-1-7lyofpo3n0m9-afp-e3fp3g3-1024.jpg"
+        },
+        {
+          "title": "Japon : la mutation inquiétante du crime organisé",
+          "summary": "Les traditionnels yakuzas disparaissent peu à peu, remplacés par de nouvelles figures criminelles potentiellement beaucoup plus dangereuses.",
+          "url": "https://www.lepoint.fr/monde/au-japon-les-yakuzas-disparassent-et-ceux-qui-les-remplacent-pourraient-etre-plus-dangereux-GLFWQ2D6XJCLZDGCBNVKIQTCAY/",
+          "image": "https://www.lepoint.fr/resizer/v2/76V4RNS6GVFC5AKEHJKIK76LZ4.jpg?auth=f55fde92ed39af706adc03a19f5adab1b7e408a1cba8fac5a8450331b1670c3b&smart=true&width=1200&height=900"
+        },
+        {
+          "title": "Drame mortel au Cameroun avant un concert",
+          "summary": "Une terrible bousculade en marge d'un concert du rappeur Tiakola a tragiquement coûté la vie à plusieurs spectateurs.",
+          "url": "https://www.la-croix.com/cameroun-21-morts-et-31-blesses-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola-20261227",
+          "image": "https://i.la-croix.com/x/2026/12/27/2622696-des-spectateurs-cherchent-leurs-effets-personnels-.jpg"
+        }
+      ]
+    },
+    {
+      "label": "France",
+      "emoji": "🇫🇷",
+      "articles": [
+        {
+          "title": "Guerre en Ukraine : frappes et ripostes balistiques",
+          "summary": "Kiev revendique un tir de missile balistique en territoire russe au cœur d'une journée marquée par des frappes meurtrières.",
+          "url": "https://www.20minutes.fr/monde/ukraine/4272214-20261227-guerre-ukraine-frappes-meurtrieres-plein-jour-kiev-revendique-tir-missile-balistique-russie",
+          "image": "https://img.20mn.fr/_8uUEDFqSqyQf-P9Z0Qa1Sk/1200x768_un-missile-de-croisiere-a-longue-portee-fp-5-flamingo-de-fabrication-ukrainienne-traverse-le-ciel-nocturne-apres-avoir-ete-lance-vers-la-russie-par-la-19e-brigade-de-missiles-ukrainienne-connue-sous-le-nom-de-sainte-barbara-dans-un-lieu-tenu-secret-en-ukraine-le-samedi-26-decembre-2026-en-fin-de-journee-ap-photo-efrem-lukatsky-xel106-26361517773346-2612271535"
+        },
+        {
+          "title": "Avis de recherche lancé en Alsace",
+          "summary": "La gendarmerie a ouvert une enquête et un avis de recherche suite à la disparition inquiétante de Benjamin Hubsch.",
+          "url": "https://www.lalsace.fr/faits-divers-justice/2026/12/27/disparition-inquietante-dans-le-secteur-d-obernai-la-gendarmerie-lance-un-avis-de-recherche-pour-retrouver-benjamin-hubsch",
+          "image": "https://cdn-s-www.lalsace.fr/images/FCC3FDCB-483F-4C15-9AC7-C284817E2DEB/MF_contenu/disparition-inquietante-dans-le-secteur-d-obernai-la-gendarmerie-lance-un-avis-de-recherche-pour-retrouver-benjamin-hubsch-1798394759.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Tech & Business",
+      "emoji": "💡",
+      "articles": [
+        {
+          "title": "Alan : une opération financière massive pour les salariés",
+          "summary": "Près de 395 collaborateurs et anciens salariés de la licorne ont cédé pour 89 millions d'euros de titres.",
+          "url": "https://www.frenchweb.fr/breaking-news/chez-alan-395-salaries-et-anciens-salaries-ont-cede-pour-89-millions-d-euros-de-titres/b7dbc0e7-3a19-4484-a253-5f6544d35b26",
+          "image": "https://www.frenchweb.fr/breaking-news/images/r23/general.jpg"
+        },
+        {
+          "title": "Tourisme en hausse de 32 % à Morez",
+          "summary": "La région de Morez et Hauts-de-Bienne affiche un bilan touristique exceptionnel avec un bond spectaculaire de la fréquentation.",
+          "url": "https://www.leprogres.fr/economie/2026/12/27/une-augmentation-de-32-de-touristes-pour-le-secteur-de-morez-et-hauts-de-bienne",
+          "image": "https://cdn-s-www.leprogres.fr/images/13B7E012-8C79-4BAB-81FE-18F1610C86A8/MF_contenu/une-augmentation-de-32-de-touristes-pour-le-secteur-de-morez-et-hauts-de-bienne-1798394664.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Sport",
+      "emoji": "🏅",
+      "articles": [
+        {
+          "title": "Coup dur pour Victor Wembanyama et les Spurs",
+          "summary": "Victime d'une entorse à la cheville, la superstar française est contrainte au forfait pour les prochains matchs de San Antonio.",
+          "url": "https://rmcsport.bfmtv.com/basket/nba/les-san-antonio-spurs-sans-leur-superstar-wembanyama-forfait-apres-son-probleme-a-la-cheville_AN-202612270248.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/uic1eOz3Fdq3HK_MgZEStsaJEw4=/0x212:2048x1364/800x0/images/La-star-des-San-Antonio-Spurs-Victor-Wembanyama-sort-du-parquet-16-decembre-2026-2407722.jpg"
+        },
+        {
+          "title": "Stade Toulousain : une victoire impitoyable en Top 14",
+          "summary": "Le club toulousain s'impose avec autorité lors du choc face à Toulon et se relance pleinement dans le championnat.",
+          "url": "https://rmcsport.bfmtv.com/rugby/direct-toulouse-toulon-suivez-le-choc-de-la-13e-journee-du-top-14-en-live_LS-202612270173.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/bPppLcih3nlLzoZ33PDgkhZnd9w=/0x212:2048x1364/800x0/images/Le-tour-d-honneur-des-joueurs-du-Stade-Toulousain-au-Stadium-27-decembre-2026-2407766.jpg"
+        },
+        {
+          "title": "Exploit historique aux Mondiaux de fléchettes",
+          "summary": "L'Anglaise Beau Greaves continue d'écrire sa légende et marque l'histoire de sa discipline lors du championnat du monde.",
+          "url": "https://rmcsport.bfmtv.com/societe/mondiaux-de-flechettes-l-anglaise-beau-greaves-rentre-dans-l-histoire-de-son-sport_AV-202612270300.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Xf-JL_m0UwHu6E_JoE03XQIPgtI=/0x62:2048x1214/800x0/images/Beau-Greaves-le-27-decembre-2026-lors-des-Mondiaux-de-flechettes-2407748.jpg"
+        }
+      ]
+    }
+  ]
+}
