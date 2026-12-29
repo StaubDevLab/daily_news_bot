@@ -1,10 +1,10 @@
 {
   "ephemeride": "Saint David",
-  "global_summary": "En ce jour de Saint David, l'actualité internationale retient son souffle face aux tensions géopolitiques persistantes à Cuba et au Soudan, rappelant la fragilité de la stabilité mondiale. Sur le plan national et sportif, la résilience est de mise : entre les exploits historiques des athlètes, l'effervescence de la fin d'année et les défis technologiques, la dynamique reste tournée vers la performance.\n\nQue vous gériez vos affaires, planifiez vos loisirs ou cherchiez à repousser vos limites, l'heure est à l'action stratégique et à la concentration. Gardez le cap, restez affûtés et transformez chaque obstacle en opportunité pour faire de cette journée une victoire éclatante.",
-  "running_advice": "Équipe-toi bien, champion ! Avec une température douce oscillant entre 7°C et 12°C et un risque de pluie faible, les conditions sont tout à fait correctes pour aller en découdre sur l'asphalte. L'heure idéale pour ta session se situe en milieu de journée, autour de 13h, pour profiter d'un maximum de luminosité entre le lever (08:40) et le coucher (17:28) du soleil. Pas besoin de crème solaire avec un indice UV bas de 0.95, mais prévois une veste imperméable légère au cas où le ciel se déciderait. Enfile tes baskets, réveille le compétiteur qui sommeille en toi et va chercher ton plein d'endorphines !",
-  "weather_string": "🌧️ Pluie (7.3°C / 12.5°C)",
+  "global_summary": "L'actualité de ce jour oscille entre tensions géopolitiques persistantes, des États-Unis face à Cuba jusqu'au risque d'escalade au Soudan, et l'effervescence culturelle et sportive. Tandis que le monde du sport vibre au rythme des exploits historiques et des rebondissements en NBA ou en fléchettes, la tech et le business s'adaptent aux défis de la cybersécurité et aux bilans de fin d'année.\n\nC'est le moment idéal pour canaliser cette énergie débordante dans vos projets et vos entraînements. Restez affûtés, gardez le cap sur vos objectifs et abordez cette journée avec la rage de vaincre qui caractérise notre communauté ! Le terrain est à vous, donnez le meilleur de vous-même.",
+  "running_advice": "Avec 7.1°C à 12.4°C et un léger brouillard matinal, les conditions sont fraîches mais parfaites pour avaler les kilomètres sans surchauffer ! Pas de risque de pluie (5%) ni d'UV agressif (0.95), la voie est libre. Enfilez vos baskets autour de 13h pour profiter du pic de douceur de la journée, ou lancez-vous dès 9h00 après que le soleil a pointé le bout de son nez. En avant, on lâche rien !",
+  "weather_string": "🌫️ Brouillard (7.1°C / 12.4°C)",
   "weather_stats": {
-    "temp": "12.5°C",
+    "temp": "12.4°C",
     "rain": "5%",
     "uv": "0.95"
   },
@@ -14,14 +14,14 @@
       "emoji": "🌍",
       "articles": [
         {
-          "title": "Tensions géopolitiques : Cuba et les États-Unis sous haute surveillance",
-          "summary": "Le retour sur les archives et les déploiements militaires actuels rappellent les tensions historiques entre Washington et La Havane.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/28/cuba-et-les-etats-unis-dans-les-archives-du-monde-du-debarquement-rate-dans-la-baie-des-cochons-a-la-crise-des-missiles_6826083_3210.html",
-          "image": "https://img.lemde.fr/2026/12/28/0/0/1890/945/644/322/60/0/75d2fbe_upload-1-6rs4rbpcdwd4-18-04-1961-page-0001.jpg"
+          "title": "Tensions géopolitiques accrues entre les États-Unis et Cuba",
+          "summary": "Washington maintient la pression militaire sur Cuba, ravivant les souvenirs des heures sombres de la guerre froide.",
+          "url": "https://www.lopinion.fr/international/nous-pourrions-aller-jusquau-bout-quels-sont-les-moyens-militaires-deployes-par-les-etats-unis-face-a-cuba",
+          "image": "https://beymedias.brightspotcdn.com/3f/12/eb023aa945d6a6c5b7df7aeebf6d/sipa-ap23082842-000016.jpg"
         },
         {
-          "title": "Risque d'escalade régionale après une offensive paramilitaire au Soudan",
-          "summary": "Une nouvelle offensive depuis l'Éthiopie fait craindre l'embrasement de toute la région soudanaise.",
+          "title": "Risque d'escalade majeure au Soudan",
+          "summary": "Une offensive paramilitaire menée depuis l'Éthiopie fait redouter une extension du conflit à toute la région.",
           "url": "https://www.lemonde.fr/afrique/article/2026/12/28/apres-l-offensive-lancee-au-soudan-par-des-paramilitaires-depuis-l-ethiopie-le-risque-de-l-escalade-regionale_6826082_3212.html",
           "image": "https://img.lemde.fr/2026/12/27/633/0/3800/1900/644/322/60/0/2021d35_ftp-1-m9spstyu9ge1-afp-e3g46nq.jpg"
         }
@@ -32,50 +32,56 @@
       "emoji": "🇫🇷",
       "articles": [
         {
-          "title": "Hommage unanime à Nice pour les obsèques de Jacques Peyrat",
-          "summary": "Le monde politique azuréen se rassemble ce lundi pour dire adieu à l'ancien maire de Nice.",
+          "title": "Hommage politique à Nice pour Jacques Peyrat",
+          "summary": "Le monde politique azuréen se rassemble ce lundi à Nice pour les obsèques de l'ancien maire.",
           "url": "https://www.bfmtv.com/cote-d-azur/replay-emissions/bonsoir-cote-d-azur/video-obseques-de-jacques-peyrat-le-monde-politique-azureen-reuni-demain-a-nice_VN-202612280437.html",
-          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/US0Qa1gN7h_Nk47n7GDh4wnrntY=/0x0:1280x720/800x0/images/Obseques-de-Jacques-Peyrat-le-monde-politique-azureen-reuni-demain-a-Nice-2408080.jpg"
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/US0Qa1gN7h_Nk47n7GDh4wnrntY=/0x0:1280x720/800x0/images/Obseques-de-Jacques-Peyrat-le-monde-politique-azureen-reuni-a-Nice-2408080.jpg"
         },
         {
-          "title": "Le château fort de Sedan fait vibrer les familles pour Noël",
-          "summary": "Animations et décors féeriques attirent les foules en cette fin d'année dans les Ardennes.",
+          "title": "Succès magique pour le château de Sedan à Noël",
+          "summary": "Animations et décors féeriques attirent les foules familiales au célèbre château fort en cette fin d'année.",
           "url": "http://www.lest-eclair.fr/id849019/article/2026-12-28/photos-animations-decors-contes-le-chateau-fort-de-sedan-attire-les-familles",
           "image": "https://remeng.rosselcdn.net/sites/default/files/dpistyles_v2/ena_16_9_extra_big/2026/12/28/node_849019/15582722/public/2026/12/28/122224331.jpeg?itok=cvgaVxEE1798481013"
         }
       ]
     },
     {
-      "label": "Tech",
-      "emoji": "💻",
+      "label": "Tech & Auto",
+      "emoji": "⚡",
       "articles": [
         {
-          "title": "La Poste Mobile victime d'une cyberattaque d'envergure",
-          "summary": "Les données de clients exposées suite à un piratage, attention aux risques d'arnaques ciblées.",
+          "title": "Cyberattaque massive chez La Poste Mobile",
+          "summary": "Une faille expose les données clients, présageant une recrudescence imminente de tentatives d'arnaques.",
           "url": "https://www.01net.com/actualites/la-poste-mobile-une-cyberattaque-expose-les-donnees-de-ses-clients-une-vague-darnaques-sannonce.html",
           "image": "https://www.01net.com/app/uploads/2026/10/logo-la-poste-mobile-01net-1344x896.jpg"
         },
         {
-          "title": "Une fonctionnalité très attendue enfin déployée sur certaines Tesla",
-          "summary": "La marque de véhicules électriques intègre enfin une option réclamée par de nombreux conducteurs.",
+          "title": "Toyota officialise ses nouvelles Celica et Yaris en WRC",
+          "summary": "Une annonce très attendue par les passionnés de sport automobile pour la prochaine saison du championnat.",
+          "url": "https://sports.auto-moto.com/wrc/wrc-toyota-fait-une-annonce-tres-attendue-pour-ses-nouvelles-celica-et-yaris-45535",
+          "image": "https://static.wui.fr/28/2026/12/photo_article/45535/394215/1200-L-wrc-toyota-fait-une-annonce-trs-attendue-pour-ses-nouvelles-celica-et-yaris.jpg"
+        },
+        {
+          "title": "Une fonctionnalité inédite débarque enfin sur Tesla",
+          "summary": "L'un des grands absents technologiques du constructeur automobile arrive enfin sur une sélection de modèles.",
           "url": "https://www.autojournal.fr/actu/cetait-lune-des-grandes-absentes-des-tesla-cette-fonctionnalite-tres-pratique-arrive-enfin-mais-pas-pour-toutes-les-voitures-438166.html",
           "image": "https://www.autojournal.fr/wp-content/uploads/autojournal/2026/12/3-8.jpg"
         }
       ]
     },
     {
-      "label": "Business",
+      "label": "Business & Économie",
       "emoji": "📈",
       "articles": [
         {
-          "title": "Épargne : quand allez-vous toucher vos intérêts bancaires ?",
-          "summary": "Le calendrier de versement des intérêts varie selon les établissements bancaires en fin d'année.",
+          "title": "Calendrier variable pour les intérêts de votre épargne",
+          "summary": "Chaque établissement bancaire applique son propre calendrier pour le versement des intérêts annuels.",
           "url": "https://www.midilibre.fr/2026/12/28/la-date-varie-en-fonction-de-chaque-banque-voici-a-quel-moment-vous-allez-pouvoir-toucher-les-interets-de-votre-epargne-13721685.php",
           "image": "https://images.midilibre.fr/api/v1/images/view/6b314080a4c8a54331000752/standard/image.jpg?v=1"
         },
         {
-          "title": "Après Noël, les commerçants prolongent les facilités d'échange",
-          "summary": "Retours et échanges battent leur plein dans les boutiques pour satisfaire la clientèle post-fêtes.",
+          "title": "Prolongations post-Noël pour les commerçants du Calaisis",
+          "summary": "Entre retours et échanges massifs, les boutiques locales jouent les prolongations pour satisfaire leur clientèle.",
           "url": "http://www.nordlittoral.fr/307947/article/2026-12-28/echanges-retours-apres-noel-les-commercants-du-calaisis-jouent-les-prolongations",
           "image": "https://phrnleng.rosselcdn.net/sites/default/files/dpistyles_v2/ena_16_9_extra_big/2026/12/28/node_307947/3820447/public/2026/12/28/122199961.jpeg?itok=Z7ghf2Vb1798480927"
         }
@@ -83,23 +89,23 @@
     },
     {
       "label": "Sport",
-      "emoji": "🏆",
+      "emoji": "🔥",
       "articles": [
         {
-          "title": "Exploit historique : Beau Greaves aux 8es des Mondiaux de fléchettes",
-          "summary": "L'Anglaise devient la première femme de l'histoire à atteindre ce stade de la compétition.",
-          "url": "https://rmcsport.bfmtv.com/societe/elle-peut-gagner-les-mondiaux-qui-est-beau-greaves-premiere-femme-de-l-histoire-a-se-qualifier-pour-les-huitiemes-de-finale-des-championnats-du-monde-de-flechettes_AV-202612280243.html",
-          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/ozvp8oNMl5CoE7Sae8um_Y0C7B8=/0x172:2048x1324/800x0/images/Beau-Greaves-lors-des-Championnats-du-monde-de-flechettes-le-27-12-2026-2407911.jpg"
-        },
-        {
-          "title": "NBA : Les Spurs surmontent l'absence de Wembanyama face à Atlanta",
-          "summary": "Privés de leur prodige français blessé à la cheville, San Antonio s'impose brillamment.",
+          "title": "Les Spurs triomphent en NBA malgré l'absence de Wemby",
+          "summary": "Privé de sa superstar touchée à la cheville, San Antonio étrille Atlanta avec autorité.",
           "url": "https://rmcsport.bfmtv.com/basket/nba/pas-de-wemby-pas-de-probleme-prives-de-wembanyama-les-spurs-ne-font-qu-une-bouchee-d-atlanta_AV-202612280127.html",
           "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Zj1A5q8br4Rz8s-A_xxiN3IBG3A=/0x106:2048x1258/800x0/images/Victor-Wembanyama-en-septembre-2026-2405767.jpg"
         },
         {
-          "title": "Top 14 : Pau confirme et décroche le titre honorifique de champion d'automne",
-          "summary": "Les Béarnais dominent la première partie de saison malgré la prudence affichée par leurs rivaux.",
+          "title": "Exploit historique aux Mondiaux de fléchettes",
+          "summary": "L'Anglaise Beau Greaves devient la première femme à atteindre les huitièmes de finale du tournoi mondial.",
+          "url": "https://rmcsport.bfmtv.com/societe/elle-peut-gagner-les-mondiaux-qui-est-beau-greaves-premiere-femme-de-l-histoire-a-se-qualifier-pour-les-huitiemes-de-finale-des-championnats-du-monde-de-flechettes_AV-202612280243.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/ozvp8oNMl5CoE7Sae8um_Y0C7B8=/0x172:2048x1324/800x0/images/Beau-Greaves-lors-des-Championnats-du-monde-de-flechettes-le-27-12-2026-2407911.jpg"
+        },
+        {
+          "title": "Pau sacré brillant champion d'automne en Top 14",
+          "summary": "Portés par l'éclosion d'Attissogbe, les Béarnais savourent leur place de leader à mi-saison.",
           "url": "https://rmcsport.bfmtv.com/rugby/top-14/l-objectif-numero-un-c-est-premiere-ou-deuxieme-place-pau-un-champion-d-automne-plein-de-promesses_AV-202612280336.html",
           "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/EEk1NgnRGnYEcQ2dbBhUHkJs89Q=/0x93:2048x1245/800x0/images/Theo-Attissogbe-lors-du-match-de-Top-14-entre-Pau-et-Clermont-le-27-12-2026-2407979.jpg"
         }
