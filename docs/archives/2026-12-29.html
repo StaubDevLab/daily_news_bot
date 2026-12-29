@@ -1,0 +1,350 @@
+
+    <!DOCTYPE html>
+    <html lang="fr">
+    <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Votre Brief Matinal - 29/12/2026</title>
+      <style>
+        /* Reset & Base */
+        body { 
+          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+          line-height: 1.6; 
+          color: #374151; 
+          margin: 0; 
+          padding: 0; 
+          background-color: #f3f4f6; 
+        }
+        .wrapper { padding: 40px 20px; }
+        .container { 
+          max-width: 640px; 
+          margin: 0 auto; 
+          background-color: #ffffff; 
+          border-radius: 24px; 
+          overflow: hidden;
+          box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Header */
+        .header { 
+          padding: 50px 30px; 
+          text-align: center; 
+          background: linear-gradient(135deg, #4f46e5 0%, #3b82f6 100%); 
+          color: white; 
+        }
+        .header h1 { 
+          margin: 0; 
+          font-size: 32px; 
+          font-weight: 800;
+          letter-spacing: -1px; 
+        }
+        .header .date { 
+          margin: 10px 0 0; 
+          opacity: 0.9; 
+          font-size: 16px; 
+          font-weight: 500;
+          text-transform: capitalize; 
+        }
+        .weather-badge { 
+          margin-top: 25px; 
+          background: rgba(255,255,255,0.2); 
+          padding: 10px 20px; 
+          border-radius: 9999px; 
+          display: inline-block; 
+          font-weight: 600; 
+          font-size: 14px; 
+          border: 1px solid rgba(255,255,255,0.3); 
+        }
+        
+        /* Highlight Cards (Coach & Summary) */
+        .highlights {
+          padding: 30px 30px 10px;
+          background-color: #fafbfc;
+          border-bottom: 1px solid #f3f4f6;
+        }
+        .card { 
+          border-radius: 16px; 
+          padding: 24px; 
+          margin-bottom: 20px; 
+        }
+        .card-summary { 
+          background: linear-gradient(to right bottom, #f0fdf4, #dcfce7); 
+          border: 1px solid #bbf7d0; 
+          color: #166534;
+        }
+        .card-summary h2 { color: #15803d; }
+        
+        .card-coach { 
+          background: linear-gradient(to right bottom, #fffbeb, #fef3c7); 
+          border: 1px solid #fde68a; 
+          color: #92400e;
+        }
+        .card-coach h2 { color: #b45309; }
+        
+        .card h2 { 
+          margin: 0 0 10px 0; 
+          font-size: 15px; 
+          text-transform: uppercase; 
+          letter-spacing: 1.5px; 
+        }
+        .card p { 
+          margin: 0; 
+          font-size: 16px; 
+          line-height: 1.6;
+        }
+        .card-coach p { font-style: italic; font-weight: 500; }
+
+        /* Categories & Articles */
+        .news-section { padding: 20px 0 30px; }
+        .category-title { 
+          font-size: 22px; 
+          font-weight: 800; 
+          color: #111827; 
+          padding: 0 30px;
+          margin: 30px 0 20px; 
+        }
+        .article-card { 
+          margin: 0 30px 25px;
+          border-radius: 16px;
+          border: 1px solid #e5e7eb;
+          background: #ffffff;
+          overflow: hidden;
+          box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+        }
+        .article-img { 
+          width: 100%; 
+          height: 220px; 
+          object-fit: cover; 
+          background-color: #f3f4f6; 
+          display: block;
+        }
+        .article-content { 
+          padding: 24px; 
+        }
+        .article-title { 
+          font-size: 20px; 
+          font-weight: 700; 
+          margin: 0 0 12px 0; 
+          color: #111827; 
+          line-height: 1.3; 
+        }
+        .article-title a {
+          color: inherit;
+          text-decoration: none;
+        }
+        .article-summary { 
+          color: #4b5563; 
+          font-size: 16px; 
+          margin-bottom: 20px; 
+          line-height: 1.6;
+        }
+        .read-more { 
+          display: inline-block;
+          background-color: #eff6ff;
+          color: #2563eb; 
+          font-weight: 600; 
+          font-size: 14px; 
+          text-decoration: none; 
+          padding: 10px 20px;
+          border-radius: 8px;
+        }
+        
+        /* Footer */
+        .footer { 
+          padding: 40px 30px; 
+          text-align: center; 
+          font-size: 13px; 
+          color: #9ca3af; 
+          background-color: #f9fafb; 
+          border-top: 1px solid #f3f4f6; 
+        }
+        .footer p { margin: 5px 0; }
+        .footer b { color: #6b7280; }
+        
+        /* Web specific for the archive page */
+        .archives-link { margin-top: 15px; color: #6366f1; font-weight: bold; text-decoration: none; display: inline-block; }
+        .archives-link:hover { text-decoration: underline; }
+      </style>
+    </head>
+    <body>
+      <div class="wrapper">
+        <div class="container">
+          <div style="text-align: center; margin-bottom: 15px;">
+            <a href="https://staubdevlab.github.io/daily_news_bot/" style="color: #6b7280; font-size: 13px; text-decoration: underline;">Visionner le contenu sur une page web</a>
+          </div>
+          <div class="header">
+            <h1>🗞️ Votre Brief Matinal</h1>
+            <p class="date">mardi 29 décembre • Saint David</p>
+            <div class="weather-badge">
+              🌧️ Pluie (7.3°C / 12.5°C) &nbsp;|&nbsp; ☀️ UV: 0.95 &nbsp;|&nbsp; 💧 5%
+            </div>
+          </div>
+
+          <div class="highlights">
+            <div class="card card-summary">
+              <h2>☕ L'essentiel du jour</h2>
+              <p>En ce jour de Saint David, l'actualité internationale retient son souffle face aux tensions géopolitiques persistantes à Cuba et au Soudan, rappelant la fragilité de la stabilité mondiale. Sur le plan national et sportif, la résilience est de mise : entre les exploits historiques des athlètes, l'effervescence de la fin d'année et les défis technologiques, la dynamique reste tournée vers la performance.
+
+Que vous gériez vos affaires, planifiez vos loisirs ou cherchiez à repousser vos limites, l'heure est à l'action stratégique et à la concentration. Gardez le cap, restez affûtés et transformez chaque obstacle en opportunité pour faire de cette journée une victoire éclatante.</p>
+            </div>
+            
+            <div class="card card-coach">
+              <h2>🏃‍♂️ Le Conseil du Coach</h2>
+              <p>"Équipe-toi bien, champion ! Avec une température douce oscillant entre 7°C et 12°C et un risque de pluie faible, les conditions sont tout à fait correctes pour aller en découdre sur l'asphalte. L'heure idéale pour ta session se situe en milieu de journée, autour de 13h, pour profiter d'un maximum de luminosité entre le lever (08:40) et le coucher (17:28) du soleil. Pas besoin de crème solaire avec un indice UV bas de 0.95, mais prévois une veste imperméable légère au cas où le ciel se déciderait. Enfile tes baskets, réveille le compétiteur qui sommeille en toi et va chercher ton plein d'endorphines !"</p>
+            </div>
+          </div>
+
+          <div class="news-section">
+            
+              <div class="category-title">🌍 Monde</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://img.lemde.fr/2026/12/28/0/0/1890/945/644/322/60/0/75d2fbe_upload-1-6rs4rbpcdwd4-18-04-1961-page-0001.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.lemonde.fr/international/article/2026/12/28/cuba-et-les-etats-unis-dans-les-archives-du-monde-du-debarquement-rate-dans-la-baie-des-cochons-a-la-crise-des-missiles_6826083_3210.html" target="_blank">Tensions géopolitiques : Cuba et les États-Unis sous haute surveillance</a>
+                    </h3>
+                    <p class="article-summary">Le retour sur les archives et les déploiements militaires actuels rappellent les tensions historiques entre Washington et La Havane.</p>
+                    <a href="https://www.lemonde.fr/international/article/2026/12/28/cuba-et-les-etats-unis-dans-les-archives-du-monde-du-debarquement-rate-dans-la-baie-des-cochons-a-la-crise-des-missiles_6826083_3210.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://img.lemde.fr/2026/12/27/633/0/3800/1900/644/322/60/0/2021d35_ftp-1-m9spstyu9ge1-afp-e3g46nq.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.lemonde.fr/afrique/article/2026/12/28/apres-l-offensive-lancee-au-soudan-par-des-paramilitaires-depuis-l-ethiopie-le-risque-de-l-escalade-regionale_6826082_3212.html" target="_blank">Risque d'escalade régionale après une offensive paramilitaire au Soudan</a>
+                    </h3>
+                    <p class="article-summary">Une nouvelle offensive depuis l'Éthiopie fait craindre l'embrasement de toute la région soudanaise.</p>
+                    <a href="https://www.lemonde.fr/afrique/article/2026/12/28/apres-l-offensive-lancee-au-soudan-par-des-paramilitaires-depuis-l-ethiopie-le-risque-de-l-escalade-regionale_6826082_3212.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">🇫🇷 France</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/US0Qa1gN7h_Nk47n7GDh4wnrntY=/0x0:1280x720/800x0/images/Obseques-de-Jacques-Peyrat-le-monde-politique-azureen-reuni-demain-a-Nice-2408080.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.bfmtv.com/cote-d-azur/replay-emissions/bonsoir-cote-d-azur/video-obseques-de-jacques-peyrat-le-monde-politique-azureen-reuni-demain-a-nice_VN-202612280437.html" target="_blank">Hommage unanime à Nice pour les obsèques de Jacques Peyrat</a>
+                    </h3>
+                    <p class="article-summary">Le monde politique azuréen se rassemble ce lundi pour dire adieu à l'ancien maire de Nice.</p>
+                    <a href="https://www.bfmtv.com/cote-d-azur/replay-emissions/bonsoir-cote-d-azur/video-obseques-de-jacques-peyrat-le-monde-politique-azureen-reuni-demain-a-nice_VN-202612280437.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://remeng.rosselcdn.net/sites/default/files/dpistyles_v2/ena_16_9_extra_big/2026/12/28/node_849019/15582722/public/2026/12/28/122224331.jpeg?itok=cvgaVxEE1798481013" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="http://www.lest-eclair.fr/id849019/article/2026-12-28/photos-animations-decors-contes-le-chateau-fort-de-sedan-attire-les-familles" target="_blank">Le château fort de Sedan fait vibrer les familles pour Noël</a>
+                    </h3>
+                    <p class="article-summary">Animations et décors féeriques attirent les foules en cette fin d'année dans les Ardennes.</p>
+                    <a href="http://www.lest-eclair.fr/id849019/article/2026-12-28/photos-animations-decors-contes-le-chateau-fort-de-sedan-attire-les-familles" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">💻 Tech</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://www.01net.com/app/uploads/2026/10/logo-la-poste-mobile-01net-1344x896.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.01net.com/actualites/la-poste-mobile-une-cyberattaque-expose-les-donnees-de-ses-clients-une-vague-darnaques-sannonce.html" target="_blank">La Poste Mobile victime d'une cyberattaque d'envergure</a>
+                    </h3>
+                    <p class="article-summary">Les données de clients exposées suite à un piratage, attention aux risques d'arnaques ciblées.</p>
+                    <a href="https://www.01net.com/actualites/la-poste-mobile-une-cyberattaque-expose-les-donnees-de-ses-clients-une-vague-darnaques-sannonce.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://www.autojournal.fr/wp-content/uploads/autojournal/2026/12/3-8.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.autojournal.fr/actu/cetait-lune-des-grandes-absentes-des-tesla-cette-fonctionnalite-tres-pratique-arrive-enfin-mais-pas-pour-toutes-les-voitures-438166.html" target="_blank">Une fonctionnalité très attendue enfin déployée sur certaines Tesla</a>
+                    </h3>
+                    <p class="article-summary">La marque de véhicules électriques intègre enfin une option réclamée par de nombreux conducteurs.</p>
+                    <a href="https://www.autojournal.fr/actu/cetait-lune-des-grandes-absentes-des-tesla-cette-fonctionnalite-tres-pratique-arrive-enfin-mais-pas-pour-toutes-les-voitures-438166.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">📈 Business</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://images.midilibre.fr/api/v1/images/view/6b314080a4c8a54331000752/standard/image.jpg?v=1" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.midilibre.fr/2026/12/28/la-date-varie-en-fonction-de-chaque-banque-voici-a-quel-moment-vous-allez-pouvoir-toucher-les-interets-de-votre-epargne-13721685.php" target="_blank">Épargne : quand allez-vous toucher vos intérêts bancaires ?</a>
+                    </h3>
+                    <p class="article-summary">Le calendrier de versement des intérêts varie selon les établissements bancaires en fin d'année.</p>
+                    <a href="https://www.midilibre.fr/2026/12/28/la-date-varie-en-fonction-de-chaque-banque-voici-a-quel-moment-vous-allez-pouvoir-toucher-les-interets-de-votre-epargne-13721685.php" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://phrnleng.rosselcdn.net/sites/default/files/dpistyles_v2/ena_16_9_extra_big/2026/12/28/node_307947/3820447/public/2026/12/28/122199961.jpeg?itok=Z7ghf2Vb1798480927" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="http://www.nordlittoral.fr/307947/article/2026-12-28/echanges-retours-apres-noel-les-commercants-du-calaisis-jouent-les-prolongations" target="_blank">Après Noël, les commerçants prolongent les facilités d'échange</a>
+                    </h3>
+                    <p class="article-summary">Retours et échanges battent leur plein dans les boutiques pour satisfaire la clientèle post-fêtes.</p>
+                    <a href="http://www.nordlittoral.fr/307947/article/2026-12-28/echanges-retours-apres-noel-les-commercants-du-calaisis-jouent-les-prolongations" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">🏆 Sport</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/ozvp8oNMl5CoE7Sae8um_Y0C7B8=/0x172:2048x1324/800x0/images/Beau-Greaves-lors-des-Championnats-du-monde-de-flechettes-le-27-12-2026-2407911.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://rmcsport.bfmtv.com/societe/elle-peut-gagner-les-mondiaux-qui-est-beau-greaves-premiere-femme-de-l-histoire-a-se-qualifier-pour-les-huitiemes-de-finale-des-championnats-du-monde-de-flechettes_AV-202612280243.html" target="_blank">Exploit historique : Beau Greaves aux 8es des Mondiaux de fléchettes</a>
+                    </h3>
+                    <p class="article-summary">L'Anglaise devient la première femme de l'histoire à atteindre ce stade de la compétition.</p>
+                    <a href="https://rmcsport.bfmtv.com/societe/elle-peut-gagner-les-mondiaux-qui-est-beau-greaves-premiere-femme-de-l-histoire-a-se-qualifier-pour-les-huitiemes-de-finale-des-championnats-du-monde-de-flechettes_AV-202612280243.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/Zj1A5q8br4Rz8s-A_xxiN3IBG3A=/0x106:2048x1258/800x0/images/Victor-Wembanyama-en-septembre-2026-2405767.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://rmcsport.bfmtv.com/basket/nba/pas-de-wemby-pas-de-probleme-prives-de-wembanyama-les-spurs-ne-font-qu-une-bouchee-d-atlanta_AV-202612280127.html" target="_blank">NBA : Les Spurs surmontent l'absence de Wembanyama face à Atlanta</a>
+                    </h3>
+                    <p class="article-summary">Privés de leur prodige français blessé à la cheville, San Antonio s'impose brillamment.</p>
+                    <a href="https://rmcsport.bfmtv.com/basket/nba/pas-de-wemby-pas-de-probleme-prives-de-wembanyama-les-spurs-ne-font-qu-une-bouchee-d-atlanta_AV-202612280127.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/EEk1NgnRGnYEcQ2dbBhUHkJs89Q=/0x93:2048x1245/800x0/images/Theo-Attissogbe-lors-du-match-de-Top-14-entre-Pau-et-Clermont-le-27-12-2026-2407979.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://rmcsport.bfmtv.com/rugby/top-14/l-objectif-numero-un-c-est-premiere-ou-deuxieme-place-pau-un-champion-d-automne-plein-de-promesses_AV-202612280336.html" target="_blank">Top 14 : Pau confirme et décroche le titre honorifique de champion d'automne</a>
+                    </h3>
+                    <p class="article-summary">Les Béarnais dominent la première partie de saison malgré la prudence affichée par leurs rivaux.</p>
+                    <a href="https://rmcsport.bfmtv.com/rugby/top-14/l-objectif-numero-un-c-est-premiere-ou-deuxieme-place-pau-un-champion-d-automne-plein-de-promesses_AV-202612280336.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+          </div>
+
+          <div class="footer">
+            <p>Généré avec l'Intelligence Artificielle (<b>Gemini 2.5 Flash</b>)</p>
+            <p>Bordeaux, France • 2026</p>
+          </div>
+        </div>
+      </div>
+    </body>
+    </html>
+  
