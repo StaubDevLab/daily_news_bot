@@ -1,10 +1,10 @@
 {
   "ephemeride": "Saint Roger",
-  "global_summary": "L'actualité de ce jour oscille entre innovations technologiques, exploits sportifs et enjeux de société majeurs. Tandis que le monde digital fait face à de nouvelles vagues de cyberattaques, la sphère sportive vibre au rythme des performances hors normes de nos athlètes, de Wembanyama à l'histoire s'écrivant aux championnats du monde de fléchettes. Une journée sous le signe de la résilience, où chaque défi, qu'il soit numérique ou physique, nous pousse à repousser nos limites.\n\nSur le plan international et sociétal, la jeunesse se mobilise et insuffle un vent de renouveau inattendu, prouvant que la voix des nouvelles générations compte plus que jamais. C'est le moment idéal pour canaliser cette énergie débordante, chasser la grisaille extérieure et enclencher la vitesse supérieure dans vos projets personnels comme professionnels. Restez affûtés, la victoire appartient à ceux qui ne lâchent rien !",
-  "running_advice": "Équipe-toi bien, champion ! Avec 95% de risque d'averses et des températures fraîches entre 6.9°C et 11.7°C, la météo teste ton mental. Ce n'est pas le moment de flancher : enfile ta veste imperméable et va dompter les éléments. L'heure idéale pour ta session se situe en milieu de journée, vers 13h00, pour profiter d'une accalmie lumineuse (indice UV doux de 1.5). Pas d'excuse, on chausse les baskets et on y va !",
-  "weather_string": "🌦️ Averses (6.9°C / 11.7°C)",
+  "global_summary": "L'actualité de ce jour est marquée par des contrastes saisis entre la résilience humaine, les soubresauts de la tech et les performances sportives d'exception. Alors que la menace invisible des cyberattaques continue de frapper de grands groupes en France, la société civile et le monde du sport rivalisent d'exploits face à l'adversité, portés par des figures inspirantes prêtes à bousculer les codes.\n\nSur la scène internationale comme sur les parquets de NBA, la performance et le dépassement de soi restent les meilleurs remparts contre les crises. C'est le moment idéal pour puiser dans cette énergie collective, chausser vos baskets malgré la météo capricieuse et aller chercher vos propres victoires quotidiennes. Restez concentrés, affûtez votre mental et visez l'excellence !",
+  "running_advice": "Attention, équipe ! Avec 95% de probabilité de pluie et des températures oscillantes entre 6.9°C et 11.8°C, la météo ne nous fait pas de cadeaux aujourd'hui. Ce n'est pas une raison pour lâcher l'affaire : enfilez une bonne veste imperméable et des chaussures avec un max d'adhérence ! L'heure idéale pour avaler les kilomètres se situe entre 12h00 et 14h00, profitant d'une légère accalmie lumineuse (UV 1.5, pas besoin de crème solaire). Sortez de votre zone de confort, le bitume vous attend !",
+  "weather_string": "🌧️ Pluie (6.9°C / 11.8°C)",
   "weather_stats": {
-    "temp": "11.7°C",
+    "temp": "11.8°C",
     "rain": "95%",
     "uv": "1.5"
   },
@@ -14,32 +14,32 @@
       "emoji": "🌍",
       "articles": [
         {
-          "title": "La jeunesse française réveille la Gen Z européenne",
-          "summary": "La jeunesse tricolore insuffle un vent de dynamisme inédit à l'échelle européenne. Le réveil est en marche.",
-          "url": "https://www.france24.com/fr/france/20261229-images-comment-jeunesse-fran%C3%A7aise-r%C3%A9veill%C3%A9-gen-z-europ%C3%A9enne-r%C3%A9tro-2026",
-          "image": "https://s.france24.com/media/display/cb3a25c8-e506-11f1-980f-13439ca2fe89/w:1024/p:16x9/000-D84M9LL.jpg"
+          "title": "Un geste salvateur contre les violences",
+          "summary": "Un simple geste de la main a permis de sauver une vie, illustrant la force de la solidarité.",
+          "url": "https://www.franceinfo.fr/societe/violences-faites-aux-femmes/un-geste-de-la-main-qui-lui-a-sauve-la-vie_8348762.html",
+          "image": "https://www.franceinfo.fr/pictures/b4EJByfdki8QVITBYqhgQpSjT0Y/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/29/6b33d8615754d234853595.png"
         }
       ]
     },
     {
-      "label": "Tech",
+      "label": "Tech & Cybersécurité",
       "emoji": "💻",
       "articles": [
         {
-          "title": "Vague de cyberattaques : Canal+ et Monoprix ciblés",
-          "summary": "Les géants de la distribution et des médias sous pression après des failles de sécurité majeures.",
-          "url": "https://www.midilibre.fr/2026/12/29/attention-si-vous-etes-client-chez-canal-noms-adresses-telephones-les-donnees-des-abonnes-potentiellement-exposees-par-une-cyberattaque-13724281.php",
-          "image": "https://images.midilibre.fr/api/v1/images/view/6b33f51290e9e692ac0068d5/standard/image.jpg?v=1"
+          "title": "Monoprix visé par une cyberattaque",
+          "summary": "Après E. Leclerc, c'est au tour du distributeur Monoprix de faire les frais d'une cyberattaque majeure.",
+          "url": "https://www.sudouest.fr/economie/cybersecurite/apres-e-leclerc-le-distributeur-monoprix-victime-d-une-cyberattaque-32060375.php",
+          "image": ""
         }
       ]
     },
     {
       "label": "Sport",
-      "emoji": "🔥",
+      "emoji": "⚡",
       "articles": [
         {
-          "title": "Beau Greaves frappe un grand coup aux Mondiaux",
-          "summary": "Première femme de l'histoire en huitièmes des Mondiaux de fléchettes, l'Anglaise réécrit les règles du jeu.",
+          "title": "Beau Greaves entre dans l'histoire",
+          "summary": "Première femme à se hisser en huitièmes des Mondiaux de fléchettes, Beau Greaves marque son sport.",
           "url": "https://rmcsport.bfmtv.com/societe/elle-peut-gagner-les-mondiaux-qui-est-beau-greaves-premiere-femme-de-l-histoire-a-se-qualifier-pour-les-huitiemes-de-finale-des-championnats-du-monde-de-flechettes_AV-202612280243.html",
           "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/ozvp8oNMl5CoE7Sae8um_Y0C7B8=/0x172:2048x1324/800x0/images/Beau-Greaves-lors-des-Championnats-du-monde-de-flechettes-le-27-12-2026-2407911.jpg"
         }
