@@ -1,0 +1,254 @@
+
+    <!DOCTYPE html>
+    <html lang="fr">
+    <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Votre Brief Matinal - 30/12/2026</title>
+      <style>
+        /* Reset & Base */
+        body { 
+          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+          line-height: 1.6; 
+          color: #374151; 
+          margin: 0; 
+          padding: 0; 
+          background-color: #f3f4f6; 
+        }
+        .wrapper { padding: 40px 20px; }
+        .container { 
+          max-width: 640px; 
+          margin: 0 auto; 
+          background-color: #ffffff; 
+          border-radius: 24px; 
+          overflow: hidden;
+          box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Header */
+        .header { 
+          padding: 50px 30px; 
+          text-align: center; 
+          background: linear-gradient(135deg, #4f46e5 0%, #3b82f6 100%); 
+          color: white; 
+        }
+        .header h1 { 
+          margin: 0; 
+          font-size: 32px; 
+          font-weight: 800;
+          letter-spacing: -1px; 
+        }
+        .header .date { 
+          margin: 10px 0 0; 
+          opacity: 0.9; 
+          font-size: 16px; 
+          font-weight: 500;
+          text-transform: capitalize; 
+        }
+        .weather-badge { 
+          margin-top: 25px; 
+          background: rgba(255,255,255,0.2); 
+          padding: 10px 20px; 
+          border-radius: 9999px; 
+          display: inline-block; 
+          font-weight: 600; 
+          font-size: 14px; 
+          border: 1px solid rgba(255,255,255,0.3); 
+        }
+        
+        /* Highlight Cards (Coach & Summary) */
+        .highlights {
+          padding: 30px 30px 10px;
+          background-color: #fafbfc;
+          border-bottom: 1px solid #f3f4f6;
+        }
+        .card { 
+          border-radius: 16px; 
+          padding: 24px; 
+          margin-bottom: 20px; 
+        }
+        .card-summary { 
+          background: linear-gradient(to right bottom, #f0fdf4, #dcfce7); 
+          border: 1px solid #bbf7d0; 
+          color: #166534;
+        }
+        .card-summary h2 { color: #15803d; }
+        
+        .card-coach { 
+          background: linear-gradient(to right bottom, #fffbeb, #fef3c7); 
+          border: 1px solid #fde68a; 
+          color: #92400e;
+        }
+        .card-coach h2 { color: #b45309; }
+        
+        .card h2 { 
+          margin: 0 0 10px 0; 
+          font-size: 15px; 
+          text-transform: uppercase; 
+          letter-spacing: 1.5px; 
+        }
+        .card p { 
+          margin: 0; 
+          font-size: 16px; 
+          line-height: 1.6;
+        }
+        .card-coach p { font-style: italic; font-weight: 500; }
+
+        /* Categories & Articles */
+        .news-section { padding: 20px 0 30px; }
+        .category-title { 
+          font-size: 22px; 
+          font-weight: 800; 
+          color: #111827; 
+          padding: 0 30px;
+          margin: 30px 0 20px; 
+        }
+        .article-card { 
+          margin: 0 30px 25px;
+          border-radius: 16px;
+          border: 1px solid #e5e7eb;
+          background: #ffffff;
+          overflow: hidden;
+          box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+        }
+        .article-img { 
+          width: 100%; 
+          height: 220px; 
+          object-fit: cover; 
+          background-color: #f3f4f6; 
+          display: block;
+        }
+        .article-content { 
+          padding: 24px; 
+        }
+        .article-title { 
+          font-size: 20px; 
+          font-weight: 700; 
+          margin: 0 0 12px 0; 
+          color: #111827; 
+          line-height: 1.3; 
+        }
+        .article-title a {
+          color: inherit;
+          text-decoration: none;
+        }
+        .article-summary { 
+          color: #4b5563; 
+          font-size: 16px; 
+          margin-bottom: 20px; 
+          line-height: 1.6;
+        }
+        .read-more { 
+          display: inline-block;
+          background-color: #eff6ff;
+          color: #2563eb; 
+          font-weight: 600; 
+          font-size: 14px; 
+          text-decoration: none; 
+          padding: 10px 20px;
+          border-radius: 8px;
+        }
+        
+        /* Footer */
+        .footer { 
+          padding: 40px 30px; 
+          text-align: center; 
+          font-size: 13px; 
+          color: #9ca3af; 
+          background-color: #f9fafb; 
+          border-top: 1px solid #f3f4f6; 
+        }
+        .footer p { margin: 5px 0; }
+        .footer b { color: #6b7280; }
+        
+        /* Web specific for the archive page */
+        .archives-link { margin-top: 15px; color: #6366f1; font-weight: bold; text-decoration: none; display: inline-block; }
+        .archives-link:hover { text-decoration: underline; }
+      </style>
+    </head>
+    <body>
+      <div class="wrapper">
+        <div class="container">
+          <div style="text-align: center; margin-bottom: 15px;">
+            <a href="https://staubdevlab.github.io/daily_news_bot/" style="color: #6b7280; font-size: 13px; text-decoration: underline;">Visionner le contenu sur une page web</a>
+          </div>
+          <div class="header">
+            <h1>🗞️ Votre Brief Matinal</h1>
+            <p class="date">mercredi 30 décembre • Saint Roger</p>
+            <div class="weather-badge">
+              🌦️ Averses (6.9°C / 11.7°C) &nbsp;|&nbsp; ☀️ UV: 1.5 &nbsp;|&nbsp; 💧 95%
+            </div>
+          </div>
+
+          <div class="highlights">
+            <div class="card card-summary">
+              <h2>☕ L'essentiel du jour</h2>
+              <p>L'actualité de ce jour oscille entre innovations technologiques, exploits sportifs et enjeux de société majeurs. Tandis que le monde digital fait face à de nouvelles vagues de cyberattaques, la sphère sportive vibre au rythme des performances hors normes de nos athlètes, de Wembanyama à l'histoire s'écrivant aux championnats du monde de fléchettes. Une journée sous le signe de la résilience, où chaque défi, qu'il soit numérique ou physique, nous pousse à repousser nos limites.
+
+Sur le plan international et sociétal, la jeunesse se mobilise et insuffle un vent de renouveau inattendu, prouvant que la voix des nouvelles générations compte plus que jamais. C'est le moment idéal pour canaliser cette énergie débordante, chasser la grisaille extérieure et enclencher la vitesse supérieure dans vos projets personnels comme professionnels. Restez affûtés, la victoire appartient à ceux qui ne lâchent rien !</p>
+            </div>
+            
+            <div class="card card-coach">
+              <h2>🏃‍♂️ Le Conseil du Coach</h2>
+              <p>"Équipe-toi bien, champion ! Avec 95% de risque d'averses et des températures fraîches entre 6.9°C et 11.7°C, la météo teste ton mental. Ce n'est pas le moment de flancher : enfile ta veste imperméable et va dompter les éléments. L'heure idéale pour ta session se situe en milieu de journée, vers 13h00, pour profiter d'une accalmie lumineuse (indice UV doux de 1.5). Pas d'excuse, on chausse les baskets et on y va !"</p>
+            </div>
+          </div>
+
+          <div class="news-section">
+            
+              <div class="category-title">🌍 Monde</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://s.france24.com/media/display/cb3a25c8-e506-11f1-980f-13439ca2fe89/w:1024/p:16x9/000-D84M9LL.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.france24.com/fr/france/20261229-images-comment-jeunesse-fran%C3%A7aise-r%C3%A9veill%C3%A9-gen-z-europ%C3%A9enne-r%C3%A9tro-2026" target="_blank">La jeunesse française réveille la Gen Z européenne</a>
+                    </h3>
+                    <p class="article-summary">La jeunesse tricolore insuffle un vent de dynamisme inédit à l'échelle européenne. Le réveil est en marche.</p>
+                    <a href="https://www.france24.com/fr/france/20261229-images-comment-jeunesse-fran%C3%A7aise-r%C3%A9veill%C3%A9-gen-z-europ%C3%A9enne-r%C3%A9tro-2026" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">💻 Tech</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://images.midilibre.fr/api/v1/images/view/6b33f51290e9e692ac0068d5/standard/image.jpg?v=1" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://www.midilibre.fr/2026/12/29/attention-si-vous-etes-client-chez-canal-noms-adresses-telephones-les-donnees-des-abonnes-potentiellement-exposees-par-une-cyberattaque-13724281.php" target="_blank">Vague de cyberattaques : Canal+ et Monoprix ciblés</a>
+                    </h3>
+                    <p class="article-summary">Les géants de la distribution et des médias sous pression après des failles de sécurité majeures.</p>
+                    <a href="https://www.midilibre.fr/2026/12/29/attention-si-vous-etes-client-chez-canal-noms-adresses-telephones-les-donnees-des-abonnes-potentiellement-exposees-par-une-cyberattaque-13724281.php" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+              <div class="category-title">🔥 Sport</div>
+              
+              
+                <div class="article-card">
+                  <img src="https://io-fsly-bfmtv.cdn.nextradiotv.com/ozvp8oNMl5CoE7Sae8um_Y0C7B8=/0x172:2048x1324/800x0/images/Beau-Greaves-lors-des-Championnats-du-monde-de-flechettes-le-27-12-2026-2407911.jpg" class="article-img" alt="Illustration">
+                  <div class="article-content">
+                    <h3 class="article-title">
+                      <a href="https://rmcsport.bfmtv.com/societe/elle-peut-gagner-les-mondiaux-qui-est-beau-greaves-premiere-femme-de-l-histoire-a-se-qualifier-pour-les-huitiemes-de-finale-des-championnats-du-monde-de-flechettes_AV-202612280243.html" target="_blank">Beau Greaves frappe un grand coup aux Mondiaux</a>
+                    </h3>
+                    <p class="article-summary">Première femme de l'histoire en huitièmes des Mondiaux de fléchettes, l'Anglaise réécrit les règles du jeu.</p>
+                    <a href="https://rmcsport.bfmtv.com/societe/elle-peut-gagner-les-mondiaux-qui-est-beau-greaves-premiere-femme-de-l-histoire-a-se-qualifier-pour-les-huitiemes-de-finale-des-championnats-du-monde-de-flechettes_AV-202612280243.html" class="read-more" target="_blank">Lire l'article →</a>
+                  </div>
+                </div>
+              
+            
+          </div>
+
+          <div class="footer">
+            <p>Généré avec l'Intelligence Artificielle (<b>Gemini 2.5 Flash</b>)</p>
+            <p>Bordeaux, France • 2026</p>
+          </div>
+        </div>
+      </div>
+    </body>
+    </html>
+  
