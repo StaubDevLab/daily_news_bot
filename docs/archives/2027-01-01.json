@@ -1,0 +1,85 @@
+{
+  "ephemeride": "Jour de l'An",
+  "global_summary": "En ce premier jour de l'année, la rédaction vous livre une édition taillée pour les battants. Entre les ambitions politiques affichées pour 2027 et les tensions géopolitiques mondiales, l'actualité ne prend pas de vacances. Côté sport, l'inarrêtable Victor Wembanyama continue d'écrire sa légende en NBA avec une nouvelle masterclass.\n\nPendant que la tech s'agite autour de nouvelles régulations sur les paris et que la culture célèbre la bataille des chiffres au box-office, le moment est venu de faire le point. Pas question de se laisser abattre par une météo capricieuse : enfilez vos baskets, canalisez l'énergie de nos champions et commencez l'année avec un temps d'avance !",
+  "running_advice": "Équipe-toi bien, champion ! Avec 100 % de risque de pluie et des températures oscillant entre 7°C et 14°C, c'est une sortie sous le signe de l'endurance mentale. L'heure idéale ? Entre 12h00 et 14h00 pour éviter les grosses averses du matin et profiter d'une légère accalmie. Pas besoin de crème solaire avec un UV à 0.2, mais sors couvert et imperméable. Rien ne peut t'arrêter !",
+  "weather_string": "🌧️ Pluie (7.1°C / 13.6°C)",
+  "weather_stats": {
+    "temp": "13.6°C",
+    "rain": "100%",
+    "uv": "0.2"
+  },
+  "categories": [
+    {
+      "label": "Monde",
+      "emoji": "🌍",
+      "articles": [
+        {
+          "title": "Vœux 2027 : Marine Le Pen mise sur l'espérance",
+          "summary": "À l'occasion de ses vœux, Marine Le Pen se projette déjà vers l'élection présidentielle de 2027.",
+          "url": "https://www.lalsace.fr/politique/2026/12/31/pour-que-vive-la-france-vive-2027-pour-ses-voeux-marine-le-pen-convoque-l-esperance",
+          "image": "https://cdn-s-www.lalsace.fr/images/A442BD69-81AF-4C8F-A80A-06F3EC2D1110/NW_listB/pour-que-vive-la-france-vive-2027-pour-ses-voeux-marine-le-pen-convoque-l-esperance-1798740034.jpg"
+        },
+        {
+          "title": "Derniers vœux du Nouvel An pour Emmanuel Macron",
+          "summary": "Le président s'adresse aux Français pour une dernière allocution de fin d'année placée sous le signe de l'action.",
+          "url": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-il-sera-dans-l-action-suivez-les-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351732.html",
+          "image": "https://www.franceinfo.fr/pictures/6sMkOzsP6LTi85c0xhap5fMwqpg/0x110:1200x785/432x243/filters:format(jpg)/2026/12/31/6b36963963a7a945717598.jpg"
+        },
+        {
+          "title": "Démonstration de force pour Kim Jong-un",
+          "summary": "Le leader nord-coréen pose fièrement au milieu d'un parterre de milliers de soldats.",
+          "url": "https://www.franceinfo.fr/monde/coree-du-nord/kim-jong-un/kim-jong-un-pose-entoure-de-milliers-de-soldats_8351426.html",
+          "image": "https://www.franceinfo.fr/pictures/936oUAe8T61xLn1CtTxvc8abphk/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/31/6b365fc5cabf8119692951.png"
+        }
+      ]
+    },
+    {
+      "label": "Sport",
+      "emoji": "🏆",
+      "articles": [
+        {
+          "title": "Wembanyama enflamme encore les parquets NBA",
+          "summary": "San Antonio décroche sa 30e victoire de la saison grâce à un Wemby stratosphérique face à Charlotte.",
+          "url": "https://rmcsport.bfmtv.com/basket/nba/direct-nba-suivez-en-live-le-match-hornets-spurs-avec-wembanyama_LS-202612310378.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/6np0IBhvmgV0XELuWzMu0gDEnW4=/0x99:2048x1251/800x0/images/Victor-Wembanyama-lors-de-la-victoire-de-San-Antonio-a-Toronto-93-106-le-16-decembre-2026-2406705.jpg"
+        },
+        {
+          "title": "Jimmy Gressier termine l'année en trombe",
+          "summary": "Le fondeur français s'impose avec brio lors d'une course prestigieuse disputée en Espagne.",
+          "url": "https://rmcsport.bfmtv.com/athletisme/il-termine-2026-en-beaute-jimmy-gressier-remporte-une-course-prestigieuse-en-espagne_AV-202612310488.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/KlESn12krX041dzEt2i-livUoiI=/0x106:2048x1258/800x0/images/Jimmy-Gressier-avec-le-drapeau-francais-apres-sa-medaille-de-bronze-sur-10-000m-aux-championnats-d-Europe-d-athletisme-15-aout-2026-2332712.jpg"
+        },
+        {
+          "title": "La France, deuxième nation sportive mondiale",
+          "summary": "Un classement inédit place la France sur la deuxième marche du podium mondial des nations du sport.",
+          "url": "https://rmcsport.bfmtv.com/jeux-olympiques/video-la-france-deuxieme-plus-grand-pays-du-monde-le-classement-qui-rebat-les-cartes-du-sport-mondial_VN-202612300146.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/qKPqnQ52B8md4gFW9inj91nrOK8=/0x0:1280x720/800x0/images/La-France-deuxieme-plus-grand-pays-du-monde-Le-classement-qui-rebat-les-cartes-du-sport-mondial-2408601.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Tech & Culture",
+      "emoji": "🚀",
+      "articles": [
+        {
+          "title": "Trump s'attaque aux paris morbides en ligne",
+          "summary": "Donald Trump souhaite interdire les paris aberrants portant sur des frappes militaires ou des décès.",
+          "url": "https://www.01net.com/actualites/parier-sur-des-frappes-militaires-ou-la-mort-dune-personne-trump-veut-mettre-fin-a-ces-pratiques.html",
+          "image": "https://www.01net.com/app/uploads/2026/07/polymarket-1344x896.jpg"
+        },
+        {
+          "title": "Dune 3 vs Avengers : le match au sommet",
+          "summary": "Décryptage chiffré du duel cinématographique le plus attendu entre science-fiction et super-héros.",
+          "url": "https://www.journaldugeek.com/2026/12/31/dunesday-dune-3-contre-avengers-doomsday-le-vrai-match-des-chiffres-en-dit-long/",
+          "image": "https://www.journaldugeek.com/app/uploads/2026/12/dunesday-1-1280x853.jpg"
+        },
+        {
+          "title": "Nouveautés majeures pour le déblocage du PER",
+          "summary": "Un nouveau cas de déblocage anticipé du Plan d'Épargne Retraite entre en vigueur pour certains parents.",
+          "url": "https://www.capital.fr/votre-retraite/per-un-nouveau-cas-de-deblocage-anticipe-s-applique-depuis-lundi-il-concerne-certains-parents-1533002",
+          "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~31~b2583c1b-976c-4724-9570-1953a6fa1280.jpeg/1200x900/quality/80/per-un-nouveau-cas-de-deblocage-anticipe-s-applique-depuis-lundi-il-concerne-certains-parents.jpg"
+        }
+      ]
+    }
+  ]
+}
