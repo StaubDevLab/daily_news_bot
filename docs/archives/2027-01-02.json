@@ -1,8 +1,8 @@
 {
   "ephemeride": "Saint Basile",
-  "global_summary": "En ce premier jour de janvier 2027, l'actualité internationale et sportive vibre au rythme des défis et des ambitions. Entre les ambitions affirmées en NBA de Victor Wembanyama et de Nadir Hifi, et les tensions géopolitiques persistantes, le monde bascule dans une nouvelle année pleine d'énergie et de remises en question. C'est le moment idéal pour chausser vos baskets, faire le point sur vos objectifs et aborder cette année avec la hargne d'un champion.\n\nSur le plan national et technologique, la vigilance est de mise, qu'il s'agisse de la cybersécurité à Orléans ou des bilans contrastés de la transition vers 2027. Mais ne l'oubliez jamais, la réussite appartient à ceux qui se bougent. Restez concentrés, gardez la tête froide face aux intempéries et faites de chaque obstacle une marche vers votre réussite personnelle et sportive.",
-  "running_advice": "Équipe-toi bien, champion ! Avec 100% de risques d'averses et des températures oscillant entre 5.7°C et 10°C, la météo ne nous fait pas de cadeau aujourd'hui. Mais ce n'est pas une petite pluie qui va arrêter des battants comme nous ! Enfile une bonne veste imperméable et des chaussures avec un max d'adhérence. Le meilleur créneau pour ta séance se situe en milieu de journée, vers 13h00, pour grappiller un peu de luminosité entre deux averses. Pas besoin de crème solaire avec un indice UV à 1.6, par contre, sors couvert et donne tout !",
-  "weather_string": "🌦️ Averses (5.7°C / 10°C)",
+  "global_summary": "En ce premier jour de l'année 2027, l'actualité mondiale est marquée par des défis économiques et politiques majeurs, entre la question du prêt du FMI au Sénégal et les consultations stratégiques de Donald Trump face à l'Iran. En France et dans les régions, la transition se fait entre la reprise progressive des transports, comme sur le RER B, et les traditionnels bilans contrastés de la Saint-Sylvestre.\n\nSur le plan sportif et technologique, le rythme ne faiblit pas : les géants de la tech appellent à la vigilance face aux cyberattaques et aux failles de sécurité, tandis que le sport français brille à l'international, porté par les performances XXL de Victor Wembanyama et de Jimmy Gressier. Une dynamique intense qu'il va falloir maintenir malgré une météo capricieuse.",
+  "running_advice": "Équipe-toi bien, champion ! Avec 100 % de probabilité de pluie et des températures oscillant entre 5,7°C et 10°C, c'est une sortie sous le signe de la trempe et du mental d'acier. Pas besoin de crème solaire avec un UV de 1,6, mais enfile une bonne veste imperméable et des chaussures avec un max d'adhérence. L'heure idéale pour fendre les gouttes ? Fais ta séance entre 12h00 et 14h00 pour grappiller un tout petit peu de luminosité avant la tombée de la nuit à 17h32. Va chercher ta victoire !",
+  "weather_string": "🌧️ Pluie (5.7°C / 10°C)",
   "weather_stats": {
     "temp": "10°C",
     "rain": "100%",
@@ -10,74 +10,86 @@
   },
   "categories": [
     {
-      "label": "Sport",
-      "emoji": "🏅",
-      "articles": [
-        {
-          "title": "Wembanyama enflamme la NBA !",
-          "summary": "Nouvelle performance stratosphérique pour Victor Wembanyama qui continue d'écrire sa légende avec San Antonio.",
-          "url": "https://rmcsport.bfmtv.com/basket/nba/direct-nba-suivez-en-live-le-match-hornets-spurs-avec-wembanyama_LS-202612310378.html",
-          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/6np0IBhvmgV0XELuWzMu0gDEnW4=/0x99:2048x1251/800x0/images/Victor-Wembanyama-lors-de-la-victoire-de-San-Antonio-a-Toronto-93-106-le-16-decembre-2026-2406705.jpg"
-        },
-        {
-          "title": "Jimmy Gressier termine l'année en trombe",
-          "summary": "Le fondeur français s'impose avec brio sur une prestigieuse course en Espagne pour conclure 2026.",
-          "url": "https://rmcsport.bfmtv.com/athletisme/il-termine-2026-en-beaute-jimmy-gressier-remporte-une-course-prestigieuse-en-espagne_AV-202612310488.html",
-          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/KlESn12krX041dzEt2i-livUoiI=/0x106:2048x1258/800x0/images/Jimmy-Gressier-avec-le-drapeau-francais-apres-sa-medaille-de-bronze-sur-10-000m-aux-championnats-d-Europe-d-athletisme-15-aout-2026-2332712.jpg"
-        },
-        {
-          "title": "Légendes en série : ils ont pris leur retraite en 2026",
-          "summary": "Monfils, Manaudou, Lloris et Batum tournent la page : retour sur les immenses carrières de ces icônes.",
-          "url": "https://rmcsport.bfmtv.com/jeux-olympiques/monfils-manaudou-lloris-batum-ces-grands-noms-du-sport-francais-qui-ont-pris-leur-retraite-en-2026_AN-202701010228.html",
-          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/0l9DPDubU7P0RKDoDQ5mqCf_Cpc=/0x0:2000x1125/800x0/images/Gael-Monfils-Florent-Manaudou-et-Hugo-Lloris-font-parti-de-ces-grands-noms-du-sport-francais-qui-ont-pris-leur-retraite-en-2026-2409451.jpg"
-        }
-      ]
-    },
-    {
-      "label": "Tech & Geek",
-      "emoji": "💻",
-      "articles": [
-        {
-          "title": "Cyberattaque critique à Orléans Métropole",
-          "summary": "Près de 88 000 clients invités à la plus grande vigilance après une cyberattaque d'envergure.",
-          "url": "https://www.larep.fr/france-monde/economie/les-quelque-88-000-clients-de-leau-dorleans-metropole-appeles-a-la-vigilance-apres-une-cyberattaque_15121069/",
-          "image": "https://www.larep.fr/photoSRC/VVZTJ19dUTgIDAVOBQwd/7895510.jpeg"
-        },
-        {
-          "title": "iPhone menacés : mettez à jour !",
-          "summary": "Plus de 2 000 sites internet capables de pirater votre iPhone s'il n'est pas à jour.",
-          "url": "https://www.journaldugeek.com/2027/01/01/plus-de-2-000-sites-peuvent-pirater-votre-iphone-sil-nest-pas-a-jour/",
-          "image": "https://www.journaldugeek.com/app/uploads/2026/04/iPhone-securite-1280x698.jpg"
-        },
-        {
-          "title": "Avengers Doomsday détrône Titanic",
-          "summary": "Le rouleau compresseur Marvel fait couler le chef-d'œuvre de James Cameron juste avant son anniversaire.",
-          "url": "https://www.journaldugeek.com/2027/01/01/avengers-doomsday-fait-couler-titanic-avant-son-30e-anniversaire/",
-          "image": "https://www.journaldugeek.com/app/uploads/2026/12/titanic-detrone-1280x853.jpg"
-        }
-      ]
-    },
-    {
-      "label": "Monde & Actu",
+      "label": "Monde",
       "emoji": "🌍",
       "articles": [
         {
-          "title": "Sénégal : Diomaye Faye évoque le FMI",
-          "summary": "Le président sénégalais aborde le sujet crucial du prêt du FMI dans son message officiel à la Nation.",
+          "title": "Sénégal : Diomaye Faye aborde le prêt du FMI",
+          "summary": "Le président sénégalais s'est exprimé sur l'accord crucial du FMI lors de son message à la Nation.",
           "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-s%C3%A9n%C3%A9gal-diomaye-faye-%C3%A9voque-le-pr%C3%Aat-du-fmi-dans-son-message-%C3%A0-la-nation",
           "image": "https://s.france24.com/media/display/e33e2658-060b-11f2-a8d5-b345180e84f4/w:1024/p:16x9/Couv-SENEGAL-Discours-Diomaye.jpg"
         },
         {
-          "title": "Bilan sombre pour la Saint-Sylvestre",
-          "summary": "Plus de 800 véhicules brûlés et des centaines d'arrestations dressent un bilan agité du réveillon.",
+          "title": "Iran : Trump consulte en vue d'une possible escalade",
+          "summary": "Donald Trump prépare le terrain stratégique à la veille d'une réunion cruciale sur le dossier iranien.",
+          "url": "https://www.i24news.tv/fr/actu/international/moyen-orient/artc-iran-trump-consulte-eisenkot-a-la-veille-d-une-reunion-sur-une-eventuelle-reprise-de-la-guerre-axios",
+          "image": "https://cdn.i24news.tv/uploads/c3/2c/18/73/6e/dd/9b/b3/af/a7/95/a9/06/90/c9/19/c32c18736edd9bb3afa795a90690c919.jpeg"
+        }
+      ]
+    },
+    {
+      "label": "France",
+      "emoji": "🇫🇷",
+      "articles": [
+        {
+          "title": "Bilan du réveillon : plus de 800 véhicules brûlés",
+          "summary": "La nuit de la Saint-Sylvestre s'est soldée par des violences urbaines et plus de 500 interpellations en France.",
           "url": "https://www.sudouest.fr/justice/bilan-de-la-saint-sylvestre-821-vehicules-brules-et-1-100-tirs-de-mortiers-plus-de-500-arrestations-32083001.php",
-          "image": ""
+          "image": "https://img.lemde.fr/2026/12/20/1188/0/7223/3611/644/322/60/0/6671bed_upload-1-d7mvm5iqjk56-afp-20231218-34874xw-v1-highres-francetransportstrike.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Tech & Web",
+      "emoji": "💻",
+      "articles": [
+        {
+          "title": "iPhone menacés : mettez à jour votre appareil !",
+          "summary": "Plus de 2 000 sites internet exploitent des failles pour pirater les iPhone non mis à jour.",
+          "url": "https://www.journaldugeek.com/2027/01/01/plus-de-2-000-sites-peuvent-pirater-votre-iphone-sil-nest-pas-a-jour/",
+          "image": "https://www.journaldugeek.com/app/uploads/2026/04/iPhone-securite-1280x698.jpg"
         },
         {
-          "title": "Cisco au sommet, Nike en difficulté",
-          "summary": "Cisco termine 2026 comme la meilleure action du Dow Jones, tandis que Nike ferme la marche.",
+          "title": "Cyberattaque majeure sur L’Eau d’Orléans Métropole",
+          "summary": "Près de 88 000 clients sont appelés à la plus grande vigilance après une cyberattaque d'envergure.",
+          "url": "https://www.larep.fr/france-monde/economie/les-quelque-88-000-clients-de-leau-dorleans-metropole-appeles-a-la-vigilance-apres-une-cyberattaque_15121069/",
+          "image": "https://www.larep.fr/photoSRC/VVZTJ19dUTgIDAVOBQwd/7895510.jpeg"
+        }
+      ]
+    },
+    {
+      "label": "Business & Économie",
+      "emoji": "📈",
+      "articles": [
+        {
+          "title": "Le trafic du RER B reprend enfin au sud de Paris",
+          "summary": "La ligne retrouve des couleurs après deux semaines d'interruption totale consécutives à un incendie.",
+          "url": "https://www.lemonde.fr/economie/article/2027/01/01/le-trafic-du-rer-b-reprend-samedi-au-sud-de-paris-apres-deux-semaines-d-interruption-a-la-suite-d-un-incendie_6827334_3234.html",
+          "image": "https://img.lemde.fr/2026/12/20/1188/0/7223/3611/644/322/60/0/6671bed_upload-1-d7mvm5iqjk56-afp-20231218-34874xw-v1-highres-francetransportstrike.jpg"
+        },
+        {
+          "title": "Cisco au sommet du Dow Jones, Nike dégringole en 2026",
+          "summary": "Bilan boursier contrasté pour les géants américains avec Cisco en tête et Nike lanterne rouge.",
           "url": "https://fr.investing.com/news/stock-market-news/cisco-est-la-meilleure-action-du-dow-en-2026-nike-la-pire-3748916",
           "image": "https://content-media.investing.com/news/LYNXMPEA7507W_M.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Sport",
+      "emoji": "⚡",
+      "articles": [
+        {
+          "title": "Wembanyama affole les compteurs et rencontre Muggsy Bogues",
+          "summary": "Le prodige français enchaîne les performances historiques en NBA, immortalisé aux côtés du plus petit joueur de l'histoire.",
+          "url": "https://rmcsport.bfmtv.com/basket/nba/2-24-m-vs-1-60m-l-image-folle-de-la-rencontre-entre-wembanyama-et-l-ancien-joueur-muggsy-bogues_AV-202701010186.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/KsW-c5QquJMy1asvtUjtbVChM8Y=/0x0:752x423/800x0/images/2-24-m-vs-1-60m-l-image-folle-de-la-rencontre-entre-Wembanyama-et-l-ancien-joueur-Muggsy-Bogues-le-31-12-2026-2409427.jpg"
+        },
+        {
+          "title": "Jimmy Gressier conclut 2026 par une victoire prestigieuse",
+          "summary": "Le fondeur tricolore s'impose brillamment sur une course de renom en Espagne pour finir l'année en beauté.",
+          "url": "https://rmcsport.bfmtv.com/athletisme/il-termine-2026-en-beaute-jimmy-gressier-remporte-une-course-prestigieuse-en-espagne_AV-202612310488.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/KlESn12krX041dzEt2i-livUoiI=/0x106:2048x1258/800x0/images/Jimmy-Gressier-avec-le-drapeau-francais-apres-sa-medaille-de-bronze-sur-10-000m-aux-championnats-d-Europe-d-athletisme-15-aout-2026-2332712.jpg"
         }
       ]
     }
