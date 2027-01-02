@@ -1,0 +1,85 @@
+{
+  "ephemeride": "Saint Basile",
+  "global_summary": "En ce premier jour de janvier 2027, l'actualité internationale et sportive vibre au rythme des défis et des ambitions. Entre les ambitions affirmées en NBA de Victor Wembanyama et de Nadir Hifi, et les tensions géopolitiques persistantes, le monde bascule dans une nouvelle année pleine d'énergie et de remises en question. C'est le moment idéal pour chausser vos baskets, faire le point sur vos objectifs et aborder cette année avec la hargne d'un champion.\n\nSur le plan national et technologique, la vigilance est de mise, qu'il s'agisse de la cybersécurité à Orléans ou des bilans contrastés de la transition vers 2027. Mais ne l'oubliez jamais, la réussite appartient à ceux qui se bougent. Restez concentrés, gardez la tête froide face aux intempéries et faites de chaque obstacle une marche vers votre réussite personnelle et sportive.",
+  "running_advice": "Équipe-toi bien, champion ! Avec 100% de risques d'averses et des températures oscillant entre 5.7°C et 10°C, la météo ne nous fait pas de cadeau aujourd'hui. Mais ce n'est pas une petite pluie qui va arrêter des battants comme nous ! Enfile une bonne veste imperméable et des chaussures avec un max d'adhérence. Le meilleur créneau pour ta séance se situe en milieu de journée, vers 13h00, pour grappiller un peu de luminosité entre deux averses. Pas besoin de crème solaire avec un indice UV à 1.6, par contre, sors couvert et donne tout !",
+  "weather_string": "🌦️ Averses (5.7°C / 10°C)",
+  "weather_stats": {
+    "temp": "10°C",
+    "rain": "100%",
+    "uv": "1.6"
+  },
+  "categories": [
+    {
+      "label": "Sport",
+      "emoji": "🏅",
+      "articles": [
+        {
+          "title": "Wembanyama enflamme la NBA !",
+          "summary": "Nouvelle performance stratosphérique pour Victor Wembanyama qui continue d'écrire sa légende avec San Antonio.",
+          "url": "https://rmcsport.bfmtv.com/basket/nba/direct-nba-suivez-en-live-le-match-hornets-spurs-avec-wembanyama_LS-202612310378.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/6np0IBhvmgV0XELuWzMu0gDEnW4=/0x99:2048x1251/800x0/images/Victor-Wembanyama-lors-de-la-victoire-de-San-Antonio-a-Toronto-93-106-le-16-decembre-2026-2406705.jpg"
+        },
+        {
+          "title": "Jimmy Gressier termine l'année en trombe",
+          "summary": "Le fondeur français s'impose avec brio sur une prestigieuse course en Espagne pour conclure 2026.",
+          "url": "https://rmcsport.bfmtv.com/athletisme/il-termine-2026-en-beaute-jimmy-gressier-remporte-une-course-prestigieuse-en-espagne_AV-202612310488.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/KlESn12krX041dzEt2i-livUoiI=/0x106:2048x1258/800x0/images/Jimmy-Gressier-avec-le-drapeau-francais-apres-sa-medaille-de-bronze-sur-10-000m-aux-championnats-d-Europe-d-athletisme-15-aout-2026-2332712.jpg"
+        },
+        {
+          "title": "Légendes en série : ils ont pris leur retraite en 2026",
+          "summary": "Monfils, Manaudou, Lloris et Batum tournent la page : retour sur les immenses carrières de ces icônes.",
+          "url": "https://rmcsport.bfmtv.com/jeux-olympiques/monfils-manaudou-lloris-batum-ces-grands-noms-du-sport-francais-qui-ont-pris-leur-retraite-en-2026_AN-202701010228.html",
+          "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/0l9DPDubU7P0RKDoDQ5mqCf_Cpc=/0x0:2000x1125/800x0/images/Gael-Monfils-Florent-Manaudou-et-Hugo-Lloris-font-parti-de-ces-grands-noms-du-sport-francais-qui-ont-pris-leur-retraite-en-2026-2409451.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Tech & Geek",
+      "emoji": "💻",
+      "articles": [
+        {
+          "title": "Cyberattaque critique à Orléans Métropole",
+          "summary": "Près de 88 000 clients invités à la plus grande vigilance après une cyberattaque d'envergure.",
+          "url": "https://www.larep.fr/france-monde/economie/les-quelque-88-000-clients-de-leau-dorleans-metropole-appeles-a-la-vigilance-apres-une-cyberattaque_15121069/",
+          "image": "https://www.larep.fr/photoSRC/VVZTJ19dUTgIDAVOBQwd/7895510.jpeg"
+        },
+        {
+          "title": "iPhone menacés : mettez à jour !",
+          "summary": "Plus de 2 000 sites internet capables de pirater votre iPhone s'il n'est pas à jour.",
+          "url": "https://www.journaldugeek.com/2027/01/01/plus-de-2-000-sites-peuvent-pirater-votre-iphone-sil-nest-pas-a-jour/",
+          "image": "https://www.journaldugeek.com/app/uploads/2026/04/iPhone-securite-1280x698.jpg"
+        },
+        {
+          "title": "Avengers Doomsday détrône Titanic",
+          "summary": "Le rouleau compresseur Marvel fait couler le chef-d'œuvre de James Cameron juste avant son anniversaire.",
+          "url": "https://www.journaldugeek.com/2027/01/01/avengers-doomsday-fait-couler-titanic-avant-son-30e-anniversaire/",
+          "image": "https://www.journaldugeek.com/app/uploads/2026/12/titanic-detrone-1280x853.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Monde & Actu",
+      "emoji": "🌍",
+      "articles": [
+        {
+          "title": "Sénégal : Diomaye Faye évoque le FMI",
+          "summary": "Le président sénégalais aborde le sujet crucial du prêt du FMI dans son message officiel à la Nation.",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-s%C3%A9n%C3%A9gal-diomaye-faye-%C3%A9voque-le-pr%C3%Aat-du-fmi-dans-son-message-%C3%A0-la-nation",
+          "image": "https://s.france24.com/media/display/e33e2658-060b-11f2-a8d5-b345180e84f4/w:1024/p:16x9/Couv-SENEGAL-Discours-Diomaye.jpg"
+        },
+        {
+          "title": "Bilan sombre pour la Saint-Sylvestre",
+          "summary": "Plus de 800 véhicules brûlés et des centaines d'arrestations dressent un bilan agité du réveillon.",
+          "url": "https://www.sudouest.fr/justice/bilan-de-la-saint-sylvestre-821-vehicules-brules-et-1-100-tirs-de-mortiers-plus-de-500-arrestations-32083001.php",
+          "image": ""
+        },
+        {
+          "title": "Cisco au sommet, Nike en difficulté",
+          "summary": "Cisco termine 2026 comme la meilleure action du Dow Jones, tandis que Nike ferme la marche.",
+          "url": "https://fr.investing.com/news/stock-market-news/cisco-est-la-meilleure-action-du-dow-en-2026-nike-la-pire-3748916",
+          "image": "https://content-media.investing.com/news/LYNXMPEA7507W_M.jpg"
+        }
+      ]
+    }
+  ]
+}
